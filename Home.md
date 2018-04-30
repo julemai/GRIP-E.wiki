@@ -10,7 +10,7 @@ The main scopes of the GRIP-E project are:
 * Identify respective strengths of models, i.e., learning which models perform best under certain conditions
 * Generating multi-model ensembles to quantify uncertainty of model outputs
 
-## Participating Models and Responsibilities
+## Models and Partners
 
 There are several models participating in the model inter comparison. The setup is made such that models can be added easily as long as they are setup with the below mentioned input data over the modelling domain. Details on the models can be found here.
 
