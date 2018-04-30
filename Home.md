@@ -12,7 +12,7 @@ The main scopes of the GRIP-E project are:
 
 ## Models and Partners
 
-There are several models participating in the model inter comparison. The setup is made such that models can be added easily as long as they are setup with the below mentioned input data over the modelling domain. Details on the models can be found here.
+There are several models participating in the model inter comparison. The setup is made such that models can be added easily as long as they are setup with the below mentioned input data over the modelling domain. Details on the models can be found [here](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners).
 
 ## Shared Datasets
 
