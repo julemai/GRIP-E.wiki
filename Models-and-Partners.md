@@ -1,4 +1,3 @@
-# Models and Partners
 
 The participating models are listed below. The partners responsible for setting up the models and performing the model runs are:
 
