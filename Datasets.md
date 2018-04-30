@@ -1,9 +1,16 @@
-
 ## Modelling domain
 
 We used the modelling domain of Lake Erie as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org)). It the domain is shown in the figure below. It is a ??? km<sup>2</sup> domain including the lake area and ??? km<sup>2</sup> excluding all the water bodies.
 
-FIGURE
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_great-lakes.png" width="50%" height="50%" />
+    </p>
+    <font size="2">
+    <figcaption width="50%"> <b>Figure 1</b>: The location of the five color-coded Great Lakes (red: Lake Erie, dark-orange: Lake Huron, orange: Lake Michigan, light-orange: Lake Ontario, yellow: Lake Superior) as (a) an overview and (b) a close-up. (c) This study focuses on the domain of Lake Erie. (d) The domain of Lake Erie is cropped from the reforecast dataset provided by ECCC- CMC (Gasset et al., 2017, in prep.). The last panel shows the temperature (TT 40m) of a randomly selected time step (2012-01-01 12:00 UTC noon).
+    </figcaption>
+    </font>
+</figure>
 
 ## Static inputs
 
