@@ -50,6 +50,6 @@ Precipitation Rate        | PR0   | Quantity of precipitation  | [m]            
 Air Temperature           | TT    | Air temperature            | [°C]               | 40m 
 Wind Speed                | UU,VV | U/V-component of wind      | [kts]              | 40m 
 Atmospheric Pressure      | P0    | Surface pressure           | [mb]               | SFC 
-Specific Humidity         | HU.   | Specific humidity          | [kg/kg]            | 40m
+Specific Humidity         | HU    | Specific humidity          | [kg/kg]            | 40m
 
 The full details of the product are available as a <a href="https://github.com/julemai/GRIP-E/wiki/data/doc_RDRS.pdf" download="documentation_RDRS.pdf">PDF</a>.
