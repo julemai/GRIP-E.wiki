@@ -1,6 +1,6 @@
 ## Modelling domain
 
-We used the modelling domain of Lake Erie as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org)). It the domain is shown in the figure below. It is a ??? km<sup>2</sup> domain including the lake area and ??? km<sup>2</sup> excluding all the water bodies.
+We used the modelling domain of Lake Erie as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org)). It the domain is shown in the figure below. It is a 103,666 km<sup>2</sup> domain including the lake area and 76,352 km<sup>2</sup> excluding all the water bodies.
 
 <figure>
     <p align="center">
