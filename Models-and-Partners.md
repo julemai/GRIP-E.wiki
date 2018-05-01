@@ -3,12 +3,12 @@ The participating models are listed below. The partners responsible for setting 
 
 Model     | Partner         | Institution
 :-------  | :-------------  | :-------- 
-GEM-Hydro | <a href="etienne.gaborit@canada.ca">Etienne Gaborit</a> | ECCC
-[HYPE](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-predictions-for-the-environment--hype-model) | <a href="juliane.mai@uwaterloo.ca">Juliane Mai </a>    | UWaterloo 
-LBRM      | <a href="lauren.m.fry@usace.army.mil">Lauren Fry</a>      | USACE     
+GEM-Hydro | <a href="mailto:etienne.gaborit@canada.ca">Etienne Gaborit</a> | ECCC
+[HYPE](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-predictions-for-the-environment--hype-model) | <a href="mailto:juliane.mai@uwaterloo.ca">Juliane Mai </a>    | UWaterloo 
+LBRM      | <a href="mailto:lauren.m.fry@usace.army.mil">Lauren Fry</a>      | USACE     
 [MESH](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | ??              | ??       
 [VIC](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)  | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a>  <br> <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari</a>  | UWaterloo <br> USask   
-WRF-Hydro | <a href="drew.gronewold@noaa.gov">Drew Gronewold</a>  | NOAA      
+WRF-Hydro | <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a>  | NOAA      
 
 The details on the models can be found in the following sections. At least the version and a download link of model source code should be given. The specification of example data to test the model can be given as well.
 
@@ -127,6 +127,5 @@ Notes:
 * distributed inputs possible
 * version has no routing
 * compiles and runs under Unix
-
 
 
