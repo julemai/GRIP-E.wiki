@@ -42,14 +42,14 @@ The dataset we use here is the regional deterministic reforecast system (RDRS) p
 
 The data have an hourly temporal resolution and a spatial resolution of about 15 km. It is available for the 5 years of 2010 to 2014. The dataset originally covers North and Central America. The domain of Lake Erie was cropped for this project. The variables available in the dataset are:
 
-Variable  | Var.<br>name     | Long name                | Unit               | Level
-:-------  | :-------------   | :----------------------- | :----------------- | :---
-Inc. Shortwave Rad.  | FB    | Downward solar flux      | [W/m<sup>2</sup>]  | SFC 
-Inc. Longwave Rad.   | FI    | Surf. inc. infrared flux | [W/m<sup>2</sup>]  | SFC 
-Precipitation Rate   | PR0   | Quantity of precip.      | [m]                | SFC 
-Air Temperature      | TT    | Air temperature          | [°C]               | 40m 
-Wind Speed           | UU,VV | U/V-comp. of wind        | [kts]              | 40m 
-Atmospheric Pressure | P0    | Surface pressure         | [mb]               | SFC 
-Specific Humidity    | HU.   | Specific humidity        | [kg/kg]            | 40m
+Variable          | Var.<br>name  | Long name                  | Unit               | Level
+:---------------  | :------------ | :------------------------- | :----------------- | :---
+Inc. Shortwave Radiation  | FB    | Downward solar flux        | [W/m<sup>2</sup>]  | SFC 
+Inc. Longwave Radiation   | FI    | Surface inc. infrared flux | [W/m<sup>2</sup>]  | SFC 
+Precipitation Rate        | PR0   | Quantity of precipitation  | [m]                | SFC 
+Air Temperature           | TT    | Air temperature            | [°C]               | 40m 
+Wind Speed                | UU,VV | U/V-component of wind      | [kts]              | 40m 
+Atmospheric Pressure      | P0    | Surface pressure           | [mb]               | SFC 
+Specific Humidity         | HU.   | Specific humidity          | [kg/kg]            | 40m
 
 The full details of the product are available as a <a href="https://github.com/julemai/GRIP-E/wiki/data/doc_RDRS.pdf" download="documentation_RDRS.pdf">PDF</a>.
