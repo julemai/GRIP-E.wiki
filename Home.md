@@ -14,7 +14,7 @@ There are several models participating in the model inter comparison. The setup 
 
 ## Datasets
 
-The modelling domain is set as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org/data/)). The intention of the GRIP-E project is to setup the models with as many common datasets as possible. Inputs and setups shared between the models are the digital elevation model (DEM), the soil data taken from the FAO Harmonized World Soil Database and the land use from 2010 (Landsat, 30m) from the Commission for Environmental Cooperation ([CEC](http://www.cec.org/tools-and-resources/map-files/land-cover-2010-landsat-30m)). Details can be found [here](https://github.com/julemai/GRIP-E/wiki/Datasets).
+The modelling domain is set as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org/data/)). The intention of the GRIP-E project is to setup the models with as many common datasets as possible. Shared inputs and setups between the models are the digital elevation model (DEM), the soil data and the land use data. Details can be found [here](https://github.com/julemai/GRIP-E/wiki/Datasets).
 
 ## Scripts
 
