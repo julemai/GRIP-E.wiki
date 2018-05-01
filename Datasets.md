@@ -50,8 +50,8 @@ Inc. Shortwave Radiation  | FB      | Downward solar flux                       
 Inc. Longwave Radiation   | FI      | Surface inc. infrared flux                    | [W/m<sup>2</sup>]  | SFC 
 Atmospheric Pressure      | P0      | Surface pressure                              | [mb]               | SFC 
 Specific Humidity         | HU      | Specific humidity                             | [kg/kg]            | 40m
-Wind Components           | UU,VV   | U/V-component of wind (along grid X/Y)        | [kts]              | 40m 
-Corrected Wind Components | UUC,VVC | U/V-component of wind (along W-E/S-N direct.) | [kts]              | 40m 
+Wind Components           | UU,VV   | U/V-component of wind<br>(along grid X/Y)        | [kts]              | 40m 
+Corrected Wind Components | UUC,VVC | U/V-component of wind<br>(along W-E/S-N direct.) | [kts]              | 40m 
 Wind Speed                | UVC     | Wind Modulus                                  | [kts]              | 40m 
 Wind Direction            | WDC     | Meteorol. wind direction                      | [degree]           | 40m 
 
