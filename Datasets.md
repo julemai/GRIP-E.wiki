@@ -12,16 +12,14 @@ We used the modelling domain of Lake Erie as specified by the Great Lakes Aquati
     </font>
 </figure>
 
-## Static inputs
-
-### Digital elevation model
+## Digital elevation model
 
 **Under discussion between Hongren Shen and Lacey Mason...**
 Either 90m DEM consistent across US and Canadian border or 30m DEM which is inconsistent across national borders.
 
 FIGURE
 
-### Soil data
+## Soil data
 
 We took the FAO Harmonized World Soil Database (HWSD) v1.2 as our soil data source. 
 As their [website](http://webarchive.iiasa.ac.at/Research/LUC/External-World-soil-database/HTML/) states:
@@ -30,7 +28,7 @@ _The HWSD is a 30 arc-second raster database with over 16000 different soil mapp
 
 FIGURE
 
-### Land use data
+## Land use data
 
 The land use data set is the Landsat dataset from 2010 that can be downloaded [here](http://www.cec.org/tools-and-resources/map-files/land-cover-2010-landsat-30m). It has a 30 m spatial resolution. As their website states:
 
