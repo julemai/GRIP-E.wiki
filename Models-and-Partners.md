@@ -5,10 +5,10 @@ Model     | Partner         | Institution
 :-------  | :-------------  | :-------- 
 [GEM-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#global-environmental-multi-scale-hydrology---gem-hydro-model) | <a href="mailto:etienne.gaborit@canada.ca">Étienne Gaborit</a> (Setup and Watroute)<br> <a href="mailto:etienne.gaborit@canada.ca">??</a> (GEM)<br> <a href="mailto:etienne.gaborit@canada.ca">??</a> (SPS)<br> <a href="mailto:maria.abrahamowicz@canada.ca">Maria Abrahamowicz</a> (SVS) <br> <a href="mailto:dorothy.durnford@canada.ca">Dorothy Durnford</a> (Watroute) <br> <a href="mailto:younglan.shin@canada.ca">Shin Young</a> (Watroute) <br>| ECCC <br> ?? <br> ?? <br> ECCC <br> ECCC <br> ECCC
 [HYPE](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-predictions-for-the-environment--hype-model) | <a href="mailto:juliane.mai@uwaterloo.ca">Juliane Mai </a>    | UWaterloo 
-LBRM      | <a href="mailto:lauren.m.fry@usace.army.mil">Lauren Fry</a>      | USACE     
+[LBRM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#large-basin-runoff-model--lbrm)      | <a href="mailto:lauren.m.fry@usace.army.mil">Lauren Fry</a><br><a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a><br><a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a>      | USACE <br> NOAA-GLERL <br> NOAA-GLERL
 [MESH](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | ??              | ??       
 [VIC](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)  | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a>  <br> <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari</a>  | UWaterloo <br> USask   
-WRF-Hydro | <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a>  | NOAA      
+WRF-Hydro | <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a>  | NOAA-GLERL      
 
 The details on the models can be found in the following sections. At least the version and a download link of model source code should be given. The specification of example data to test the model can be given as well.
 
@@ -198,6 +198,46 @@ Notes:
 Notes: 
 * lumped model
 * compiles and runs under Unix after minor revision of file units and line termination
+
+## Large Basin Runoff Model – LBRM
+
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="https://www.glerl.noaa.gov/pubs/fulltext/2002/20020030.pdf">Webpage link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Version </td>
+        <td align="left">No version number assigned. (Feb 08, 2016)</td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left">Not public</td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left">Fortran</td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left">Tim Hunter will assemble one</td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left">??</td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left"><a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a> <br> <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a></td>
+    </tr>
+</table>
+
+Notes: 
+* contact <a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a> to obtain code
+* latest version has not yet been tested outside the larger modeling framework that it typically is operated within (GLSHFS - Great Lakes Hydrological Forecasting System, which integrates the LBRM runoff forecast into a forecast of Net Basin Supply)
+* DLBRM is the distributed version of LBRM and is not used in any operational forecasting framework
+* input is daily air temperature (max/min) and total precipitation depth. 
+* output is daily watershed outflow and end-of-day moisture storage in five conceptual tanks.
 
 ## Modélisation Environnementale communautaire - Surface Hydrology – MESH model
 
