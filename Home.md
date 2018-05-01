@@ -16,8 +16,8 @@ There are several models participating in the model inter comparison. The setup 
 
 ## Datasets
 
-The modelling domain is set as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org/data/)). The intention of the GRIP-E project is to setup the models with as many common datasets as possible. Inputs and setups shared between the models are the digital elevation model (DEM), the soil data taken from the FAO Harmonized World Soil Database and the land use from 2010 (Landsat, 30m) from the Commission for Environmental Cooperation ([CEC](http://www.cec.org/tools-and-resources/map-files/land-cover-2010-landsat-30m)). Details can be found here.
+The modelling domain is set as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org/data/)). The intention of the GRIP-E project is to setup the models with as many common datasets as possible. Inputs and setups shared between the models are the digital elevation model (DEM), the soil data taken from the FAO Harmonized World Soil Database and the land use from 2010 (Landsat, 30m) from the Commission for Environmental Cooperation ([CEC](http://www.cec.org/tools-and-resources/map-files/land-cover-2010-landsat-30m)). Details can be found [here](https://github.com/julemai/GRIP-E/wiki/Datasets).
 
 ## Scripts
 
-One main contribution of the GRIP-E project is to develop scripts that convert the different input data into the file format the different models require them. These scripts can generically used for each domain and are not specific to Lake Erie. The scripts are all coded in Python and hence are platform-independent and open-source. Details can be found here.
+One main contribution of the GRIP-E project is to develop scripts that convert the different input data into the file format the different models require them. These scripts can generically used for each domain and are not specific to Lake Erie. The scripts are all coded in Python and hence are platform-independent and open-source. Details can be found [here](https://github.com/julemai/GRIP-E/wiki/Scripts).
