@@ -212,19 +212,19 @@ Notes:
     </tr>
     <tr>
         <td align="left">Source </td>
-        <td align="left">Not public</td>
+        <td align="left">Not public. Personal communication with <a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a></td>
     </tr>
     <tr>
         <td align="left">Language </td>
-        <td align="left">Fortran</td>
+        <td align="left">Fortran 2003 (small amount C++ code)</td>
     </tr>
     <tr>
         <td align="left">Sample data </td>
-        <td align="left">Tim Hunter will assemble one</td>
+        <td align="left">Not public. Personal communication with <a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a><br>Lake Erie sub basin #1 </td>
     </tr>
     <tr>
         <td align="left">Forcings/ output </td>
-        <td align="left">??</td>
+        <td align="left">ASCII files (*.txt) with lumped inputs for sub-basins</td>
     </tr>
     <tr>
         <td align="left">Contact </td>
@@ -234,6 +234,7 @@ Notes:
 
 Notes: 
 * contact <a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a> to obtain code
+* contact <a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a> to obtain sample data and setup
 * latest version has not yet been tested outside the larger modeling framework that it typically is operated within (GLSHFS - Great Lakes Hydrological Forecasting System, which integrates the LBRM runoff forecast into a forecast of Net Basin Supply)
 * DLBRM is the distributed version of LBRM and is not used in any operational forecasting framework
 * input is daily air temperature (max/min) and total precipitation depth. 
