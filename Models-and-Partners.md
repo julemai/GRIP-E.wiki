@@ -3,7 +3,7 @@ The participating models are listed below. The partners responsible for setting 
 
 Model     | Partner         | Institution
 :-------  | :-------------  | :-------- 
-GEM-Hydro | <a href="mailto:etienne.gaborit@canada.ca">Etienne Gaborit</a> | ECCC
+[GEM-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#global-environmental-multi-scale-hydrology---gem-hydro-model) | <a href="mailto:etienne.gaborit@canada.ca">Étienne Gaborit</a> (Setup and Watroute)<br> <a href="mailto:etienne.gaborit@canada.ca">??</a> (GEM)<br> <a href="mailto:etienne.gaborit@canada.ca">??</a> (SPS)<br> <a href="mailto:maria.abrahamowicz@canada.ca">Maria Abrahamowicz</a> (SVS) <br> <a href="mailto:dorothy.durnford@canada.ca">Dorothy Durnford</a> (Watroute) <br> <a href="mailto:younglan.shin@canada.ca">Shin Young</a> (Watroute) <br>| ECCC <br> ?? <br> ?? <br> ECCC <br> ECCC <br> ECCC
 [HYPE](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-predictions-for-the-environment--hype-model) | <a href="mailto:juliane.mai@uwaterloo.ca">Juliane Mai </a>    | UWaterloo 
 LBRM      | <a href="mailto:lauren.m.fry@usace.army.mil">Lauren Fry</a>      | USACE     
 [MESH](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | ??              | ??       
@@ -11,6 +11,156 @@ LBRM      | <a href="mailto:lauren.m.fry@usace.army.mil">Lauren Fry</a>      | U
 WRF-Hydro | <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a>  | NOAA      
 
 The details on the models can be found in the following sections. At least the version and a download link of model source code should be given. The specification of example data to test the model can be given as well.
+
+## Global Environmental Multi-scale Hydrology - GEM-Hydro model
+
+GEM-Hydro consists of taking the GEM model outputs to force the SPS system (surface prediction system), which calls different routines for each surface type such as inland water, sea water, glaciers, sea ice, and land.
+For land, the SVS land-surface scheme (or ISBA, but it is meant to be deprecated eventually and for hydrology SVS is preferred anyway) is used. This will then force the Watroute routing scheme. Therefore, we need these 4 systems: GEM, SPS, SVS, and Watroute.
+
+### a) Global Environmental Multi-scale model - GEM
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="https://wiki.cmc.ec.gc.ca/wiki/GEM/5.0">Webpage link (CMC internal)</a></td>
+    </tr>
+    <tr>
+        <td align="left">Version </td>
+        <td align="left">5.0 (Date ??)</td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left">Not public</td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left">Fortran 90 (mostly)</td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left">Not available</td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left">Binary files (*.fst) with gridded values per variable, level and time-step</td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left">See <a href="https://wiki.cmc.ec.gc.ca/wiki/GEM/5.0">Webpage (CMC internal)</a></td>
+    </tr>
+</table>
+
+### b) Surface Prediction System - SPS
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="https://wiki.cmc.ec.gc.ca/wiki/SPS">Webpage link (CMC internal)</a></td>
+    </tr>
+    <tr>
+        <td align="left">Version </td>
+        <td align="left">5.8 (Date ??)</td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left">Follow instruction on <a href="https://wiki.cmc.ec.gc.ca/wiki/Hydrology">webpage (CMC internal)</a></td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left">Fortran 90 (mostly)</td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left">Available on Pegasus</td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left">Binary files (*.fst) with gridded values per variable, level and time-step</td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left">See <a href="https://wiki.cmc.ec.gc.ca/wiki/SPS">Webpage (CMC internal)</a></td>
+    </tr>
+</table>
+
+Notes: 
+* example data on Pegasus are under:<br>
+  `/users/dor/armn/ega/data2/sps/experiments/GRIPO_CAPA4/pilot_aggr5_done`<br>
+  `/users/dor/armn/ega/data2/sps/experiments/Champlain`
+* for source code follow instructions on hydrology wiki page to download, compile and use the SPS code, but refer to the SPS webpage and SVS source code <a href="https://wiki.cmc.ec.gc.ca/wiki/Hydrology#Additional_available_Land_Surface_Schemes_.28LSS.29">Webpage (CMC internal)</a> to use the latest versions of both
+
+### c) Land-surface scheme - SVS
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="https://wiki.cmc.ec.gc.ca/wiki/SPS">Webpage link (CMC internal)</a></td>
+    </tr>
+    <tr>
+        <td align="left">Version </td>
+        <td align="left">1.0 (Date ??)</td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left"><a href="svn://mrbsvn/mesh/sps/branches/svs_GEM_v5.8.rc2/">SVN access</a></td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left">Fortran 90</td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left">Same as SPS; SPS and SVS run together</td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left">Binary files (*.fst) with gridded values per variable, level and time-step</td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left"><a href="mailto:maria.abrahamowicz@canada.ca">Maria Abrahamowicz</a></td>
+    </tr>
+</table>
+
+Notes: 
+* example data on Pegasus are under:<br>
+  `/users/dor/armn/ega/data2/sps/experiments/GRIPO_CAPA4/pilot_aggr5_done`<br>
+  `/users/dor/armn/ega/data2/sps/experiments/Champlain`
+* see <a href="https://wiki.cmc.ec.gc.ca/wiki/Hydrology">hydrology wiki page (CMC internal)</a> to download and compile at the same time as SPS 
+
+### d) Routing model - Watroute
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="https://wiki.cmc.ec.gc.ca/wiki/Hydrology#Additional_available_Land_Surface_Schemes_.28LSS.29">Webpage link (CMC internal)</a></td>
+    </tr>
+    <tr>
+        <td align="left">Version </td>
+        <td align="left">No version number</td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left"><a href="svn://mrbsvn/mesh/watroute/trunk/">SVN access</a></td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left">Fortran 90</td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left">Available on Pegasus</td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left">Binary files (*.fst) with gridded values per variable, level and time-step</td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left"><a href="mailto:dorothy.durnford@canada.ca">Dorothy Durnford</a><br><a href="mailto:etienne.gaborit@canada.ca">Étienne Garborit</a><br><a href="mailto:younglan.shin@canada.ca">Shin Young</a><br></td>
+    </tr>
+</table>
+
+Notes: 
+* working experiment setup to use SVS forcing files on Pegasus are under:<br>
+  `/users/dor/armn/ega/data2/dataloc2/watr_exp/Champlain`
+* see <a href="https://wiki.cmc.ec.gc.ca/wiki/Hydrology#Additional_available_Land_Surface_Schemes_.28LSS.29">hydrology wiki page (CMC internal)</a> to compile 
 
 ## HYdrological Predictions for the Environment – HYPE model
 
@@ -127,5 +277,3 @@ Notes:
 * distributed inputs possible
 * version has no routing
 * compiles and runs under Unix
-
-
