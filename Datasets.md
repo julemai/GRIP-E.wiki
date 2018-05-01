@@ -6,7 +6,7 @@ We used the modelling domain of Lake Erie as specified by the Great Lakes Aquati
     <p align="center">
     <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_great-lakes.png" width="50%" height="50%" />
     </p>
-    <font size="2">
+    <font size="1">
     <figcaption width="50%"> <b>Figure 1</b>: The location of the five color-coded Great Lakes (red: Lake Erie, dark-orange: Lake Huron, orange: Lake Michigan, light-orange: Lake Ontario, yellow: Lake Superior) as (a) an overview and (b) a close-up. (c) This study focuses on the domain of Lake Erie. (d) The domain of Lake Erie is cropped from the reforecast dataset provided by ECCC- CMC (Gasset et al., 2017, in prep.). The last panel shows the temperature (TT 40m) of a randomly selected time step (2012-01-01 12:00 UTC noon).
     </figcaption>
     </font>
@@ -39,3 +39,19 @@ _This map of North American land cover at a spatial resolution of 30 meters prov
 FIGURE
 
 ## Meteorologic forcings
+
+The dataset we use here is the regional deterministic reforecast system (RDRS) product. To this date this dataset is unpublished and we ask everybody to keep the dataset **confidential**. In case you want to share the data please contact <a href="vincent.fortin@canada.ca">Vincent Fortin</a> and <a href="nicolas.gasset@canada.ca">Nicolas Gasset</a> at ECCC.
+
+The data have an hourly temporal resolution and a spatial resolution of about 15km. It is available for the 5 years of 2010 to 2014. The dataset originally covers North and Central America. The domain of Lake Erie was cropped for this project. The variables available in the dataset are:
+
+Variable  | Var.<br>name     | Long name                | Unit               | Level
+:-------  | :-------------   | :----------------------- | :----------------- | :---
+Inc. Shortwave Rad.  | FB    | Downward solar flux      | [W/m<sup>2</sup>]  | SFC 
+Inc. Longwave Rad.   | FI    | Surf. inc. infrared flux | [W/m<sup>2</sup>]  | SFC 
+Precipitation Rate   | PR0   | Quantity of precip.      | [m]                | SFC 
+Air Temperature      | TT    | Air temperature          | [°C]               | 40m 
+Wind Speed           | UU,VV | U/V-comp. of wind        | [kts]              | 40m 
+Atmospheric Pressure | P0    | Surface pressure         | [mb]               | SFC 
+Specific Humidity    | HU.   | Specific humidity        | [kg/kg]            | 40m
+
+The full details of the product are available as a <a href="https://github.com/julemai/GRIP-E/wiki/data/doc_RDRS.pdf" download="documentation_RDRS.pdf">PDF</a>.
