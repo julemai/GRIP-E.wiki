@@ -1,6 +1,4 @@
-# Great Lakes Runoff Inter-comparison Project for Lake Erie
-
-This is the project documentation of the model inter-comparison project for Lake Erie.
+This is the project documentation of the Great Lakes Runoff Inter-comparison Project for Lake Erie GRIP-E.
 
 ## Aim of the project
 
