@@ -19,6 +19,12 @@ Either 90m DEM consistent across US and Canadian border or 30m DEM which is inco
 
 FIGURE
 
+## Flow direction and accumulation
+
+The flow direction and accumulation are derived using the above mentioned DEM using ArcGIS... Hongren, do you have a script for that?
+
+FIGURE
+
 ## Soil data
 
 We took the FAO Harmonized World Soil Database (HWSD) v1.2 as our soil data source. 
