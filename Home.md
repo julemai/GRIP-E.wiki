@@ -1,4 +1,4 @@
-This is the project documentation of the Great Lakes Runoff Inter-comparison Project for Lake Erie GRIP-E.
+This is the project documentation of the Great Lakes Runoff Inter-comparison Project for Lake Erie GRIP-E funded under IMPC project of Global Water Futures program.
 
 ## Aim of the project
 

@@ -1,6 +1,6 @@
 ## Modelling domain
 
-We used the modelling domain of Lake Erie as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org)). It the domain is shown in the figure below. It is a ??? km<sup>2</sup> domain including the lake area and ??? km<sup>2</sup> excluding all the water bodies.
+We used the modelling domain of Lake Erie as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org)). It the domain is shown in the figure below. It is a 103,666 km<sup>2</sup> domain including the lake area and 76,352 km<sup>2</sup> excluding all the water bodies.
 
 <figure>
     <p align="center">
@@ -12,16 +12,20 @@ We used the modelling domain of Lake Erie as specified by the Great Lakes Aquati
     </font>
 </figure>
 
-## Static inputs
-
-### Digital elevation model
+## Digital elevation model
 
 **Under discussion between Hongren Shen and Lacey Mason...**
 Either 90m DEM consistent across US and Canadian border or 30m DEM which is inconsistent across national borders.
 
 FIGURE
 
-### Soil data
+## Flow direction and accumulation
+
+The flow direction and accumulation are derived using the above mentioned DEM using ArcGIS... Hongren, do you have a script for that?
+
+FIGURE
+
+## Soil data
 
 We took the FAO Harmonized World Soil Database (HWSD) v1.2 as our soil data source. 
 As their [website](http://webarchive.iiasa.ac.at/Research/LUC/External-World-soil-database/HTML/) states:
@@ -30,7 +34,7 @@ _The HWSD is a 30 arc-second raster database with over 16000 different soil mapp
 
 FIGURE
 
-### Land use data
+## Land use data
 
 The land use data set is the Landsat dataset from 2010 that can be downloaded [here](http://www.cec.org/tools-and-resources/map-files/land-cover-2010-landsat-30m). It has a 30 m spatial resolution. As their website states:
 
@@ -44,14 +48,17 @@ The dataset we use here is the regional deterministic reforecast system (RDRS) p
 
 The data have an hourly temporal resolution and a spatial resolution of about 15 km. It is available for the 5 years of 2010 to 2014. The dataset originally covers North and Central America. The domain of Lake Erie was cropped for this project. The variables available in the dataset are:
 
-Variable  | Var.<br>name     | Long name                | Unit               | Level
-:-------  | :-------------   | :----------------------- | :----------------- | :---
-Inc. Shortwave Rad.  | FB    | Downward solar flux      | [W/m<sup>2</sup>]  | SFC 
-Inc. Longwave Rad.   | FI    | Surf. inc. infrared flux | [W/m<sup>2</sup>]  | SFC 
-Precipitation Rate   | PR0   | Quantity of precip.      | [m]                | SFC 
-Air Temperature      | TT    | Air temperature          | [°C]               | 40m 
-Wind Speed           | UU,VV | U/V-comp. of wind        | [kts]              | 40m 
-Atmospheric Pressure | P0    | Surface pressure         | [mb]               | SFC 
-Specific Humidity    | HU.   | Specific humidity        | [kg/kg]            | 40m
+Variable          | Var.<br>name    | Long name                                     | Unit               | Level
+:---------------  | :-------------- | :-------------------------------------------- | :----------------- | :---
+Precipitation Rate        | PR0     | Quantity of precipitation                     | [m]                | SFC 
+Air Temperature           | TT      | Air temperature                               | [°C]               | 40m 
+Inc. Shortwave Radiation  | FB      | Downward solar flux                           | [W/m<sup>2</sup>]  | SFC 
+Inc. Longwave Radiation   | FI      | Surface inc. infrared flux                    | [W/m<sup>2</sup>]  | SFC 
+Atmospheric Pressure      | P0      | Surface pressure                              | [mb]               | SFC 
+Specific Humidity         | HU      | Specific humidity                             | [kg/kg]            | 40m
+Wind Components           | UU,VV   | U/V-component of wind<br>(along grid X/Y)        | [kts]              | 40m 
+Corrected Wind Components | UUC,VVC | U/V-component of wind<br>(along W-E/S-N direct.) | [kts]              | 40m 
+Wind Speed                | UVC     | Wind Modulus                                  | [kts]              | 40m 
+Wind Direction            | WDC     | Meteorol. wind direction                      | [degree]           | 40m 
 
 The full details of the product are available as a <a href="https://github.com/julemai/GRIP-E/wiki/data/doc_RDRS.pdf" download="documentation_RDRS.pdf">PDF</a>.
