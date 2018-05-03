@@ -4,7 +4,7 @@ We used the modelling domain of Lake Erie as specified by the Great Lakes Aquati
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_lake-erie.png" width="50%" height="50%" />
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_lake-erie.png" width="70%" height="70%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 1</b>: (a) The location and basin outline of the Lake Erie watershed used in this study. (b) The domain of Lake Erie is cropped from the reforecast dataset provided by ECCC- CMC (Gasset et al., 2017, in prep.). The last panel shows the temperature (TT 40m) of a randomly selected time step (2012-01-01 12:00 UTC noon).
