@@ -2,6 +2,8 @@
 
 We used the modelling domain of Lake Erie as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org)). It the domain is shown in the figure below. It is a 103,666 km<sup>2</sup> domain including the lake area and 76,352 km<sup>2</sup> excluding all the water bodies.
 
+LACEY MASON certainly wants to revise that since she did not use GLAHF but HydroSHEDS and did some post-processing....
+
 <figure>
     <p align="center">
     <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_lake-erie.png" width="70%" height="70%" />
@@ -14,14 +16,13 @@ We used the modelling domain of Lake Erie as specified by the Great Lakes Aquati
 
 ## Digital elevation model
 
-**Under discussion between Hongren Shen and Lacey Mason...**
-Either 90m DEM consistent across US and Canadian border or 30m DEM which is inconsistent across national borders.
+LACEY MASON certainly wants to write that since she did some post-processing if the HydroSHEDS data to get the DEM ...
 
 FIGURE
 
 ## Flow direction and accumulation
 
-The flow direction and accumulation are derived using the above mentioned DEM using ArcGIS... Hongren, do you have a script for that?
+LACEY MASON certainly wants to write that since she did some post-processing if the HydroSHEDS data to get the flow direction and accumulation ...
 
 FIGURE
 
