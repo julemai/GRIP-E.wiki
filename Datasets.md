@@ -30,7 +30,7 @@ FIGURE
 We took the FAO Harmonized World Soil Database (HWSD) v1.2 as our soil data source. 
 As their [website](http://webarchive.iiasa.ac.at/Research/LUC/External-World-soil-database/HTML/) states:
 
-_The HWSD is a 30 arc-second raster database with over 16000 different soil mapping units that combines existing regional and national updates of soil information worldwide (SOTER, ESD, Soil Map of China, WISE) with the information contained within the 1:5,000,000 scale FAO-UNESCO Soil Map of the World (FAO, 19711981)._
+> The HWSD is a 30 arc-second raster database with over 16000 different soil mapping units that combines existing regional and national updates of soil information worldwide (SOTER, ESD, Soil Map of China, WISE) with the information contained within the 1:5,000,000 scale FAO-UNESCO Soil Map of the World (FAO, 19711981).
 
 FIGURE
 
@@ -38,7 +38,7 @@ FIGURE
 
 The land use data set is the Landsat dataset from 2010 that can be downloaded [here](http://www.cec.org/tools-and-resources/map-files/land-cover-2010-landsat-30m). It has a 30 m spatial resolution. As their website states:
 
-_This map of North American land cover at a spatial resolution of 30 meters provides a harmonized view of the physical cover of Earth's surface across the continent based on 2010 Landsat satellite imagery. Nineteen Level II land cover classes were defined using the Land Cover Classification System (LCCS) standard developed by the Food and Agriculture Organization (FAO) of United Nations._
+> This map of North American land cover at a spatial resolution of 30 meters provides a harmonized view of the physical cover of Earth's surface across the continent based on 2010 Landsat satellite imagery. Nineteen Level II land cover classes were defined using the Land Cover Classification System (LCCS) standard developed by the Food and Agriculture Organization (FAO) of United Nations.
 
 FIGURE
 
