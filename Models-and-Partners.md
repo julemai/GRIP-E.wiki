@@ -328,7 +328,7 @@ Notes:
     </tr>
     <tr>
         <td align="left">Version </td>
-        <td align="left">5 beta (will be released in May 2018)</td>
+        <td align="left">5 (public release end of May 2018)</td>
     </tr>
     <tr>
         <td align="left">Source </td>
