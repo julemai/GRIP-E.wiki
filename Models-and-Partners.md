@@ -8,7 +8,7 @@ Model     | Partner         | Institution
 [LBRM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#large-basin-runoff-model--lbrm)      | <a href="mailto:lauren.m.fry@usace.army.mil">Lauren Fry</a><br><a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a><br><a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a>      | USACE <br> NOAA-GLERL <br> NOAA-GLERL
 [MESH](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | ??              | ??       
 [VIC](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)  | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a>  <br> <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari</a>  | UWaterloo <br> USask   
-WRF-Hydro | <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a>  | NOAA-GLERL      
+[WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#wrf-hydro-model) | <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a>  | NOAA-GLERL      
 
 The details on the models can be found in the following sections. At least the version and a download link of model source code should be given. The specification of example data to test the model can be given as well.
 
