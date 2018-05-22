@@ -340,7 +340,7 @@ Notes:
     </tr>
     <tr>
         <td align="left">Sample data </td>
-        <td align="left">Will be made available on webpage with May 2018 release <a href="https://ral.ucar.edu/projects/wrf_hydro/model-code">Sample data link</a></td>
+        <td align="left"><a href="https://ral.ucar.edu/projects/wrf_hydro/model-code">Sample data link</a> (will be made available with public release of version 5)</td>
     </tr>
     <tr>
         <td align="left">Forcings/ output </td>
