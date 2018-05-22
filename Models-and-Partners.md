@@ -318,3 +318,41 @@ Notes:
 * distributed inputs possible
 * version has no routing
 * compiles and runs under Unix
+
+## WRF-HYDRO model
+
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="https://ral.ucar.edu/projects/wrf_hydro/overview">Webpage link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Version </td>
+        <td align="left">5 beta (will be released in May 2018)</td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left"><a href="https://ral.ucar.edu/projects/wrf_hydro/model-code">Source code link (after May 2018)</a></td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left">Fortran</td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left">Will be made available on webpage with May 2018 release <a href="https://ral.ucar.edu/projects/wrf_hydro/model-code">Sample data link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left">Input and output in CF-compliant NetCDF format</td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left"><a href="mailto:wrfhydro@ucar.edu">Support</a> for general technical support <br> <a href="mailto:lread@ucar.edu">Lauren Read</a> for setup of WFR-Hydro and code development<br> <a href="mailto:katelynw@ucar.edu">Katelyn Fitzgerald</a> for setup of WFR-Hydro and code development<br> <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a> for setup of WFR-Hydro</td>
+    </tr>
+</table>
+
+Notes: 
+* beta version of source code has been made available to beta users only (e.g., GLERL)
+* public release of the version 5 code will occur by the end of May
+* code will be available on the webpage linked above
