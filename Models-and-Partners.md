@@ -319,7 +319,7 @@ Notes:
 * version has no routing
 * compiles and runs under Unix
 
-## WRF-HYDRO model
+## WRF-Hydro model
 
 <table align="left">
     <tr>
