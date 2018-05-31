@@ -2,46 +2,74 @@
 
 We used the modelling domain of Lake Erie as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org)). It the domain is shown in the figure below. It is a 103,666 km<sup>2</sup> domain including the lake area and 76,352 km<sup>2</sup> excluding all the water bodies.
 
-LACEY MASON certainly wants to revise that since she did not use GLAHF but HydroSHEDS and did some post-processing....
-
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_lake-erie.png" width="70%" height="70%" />
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_lake-erie_cities_rivers.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 1</b>: (a) The location and basin outline of the Lake Erie watershed used in this study. (b) The domain of Lake Erie is cropped from the reforecast dataset provided by ECCC- CMC (Gasset et al., 2017, in prep.). The last panel shows the temperature (TT 40m) of a randomly selected time step (2012-01-01 12:00 UTC noon).
+    <figcaption width="50%"> <b>Figure 1</b>: The modelling domain of the Lake Erie watershed is displayed in grey together with major cities.
     </figcaption>
     </font>
 </figure>
 
 ## Digital elevation model
 
-LACEY MASON certainly wants to write that since she did some post-processing if the HydroSHEDS data to get the DEM ...
+We used the conditioned SRTM Digital Elevation Model (DEM) from <a href="https://hydrosheds.cr.usgs.gov/index.php"> HydroSHEDS</a>. It has a 3'' resolution which corresponds to about 90 m at the equator. 
 
-FIGURE
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_dem.png" width="50%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 2</b>: The Digital Elevation Model used in this study highlighting the Lake Erie watershed modelling domain.<br>
+    </figcaption>
+    </font>
+</figure>
 
 ## Flow direction and accumulation
 
-LACEY MASON certainly wants to write that since she did some post-processing if the HydroSHEDS data to get the flow direction and accumulation ...
+The DEM was used to derive the flow direction and accumulation using ArcGIS.
 
-FIGURE
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_flowdir.png" width="45%" height="45%" />
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_flowacc.png" width="45%" height="45%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 3</b>: The ArcGIS derived flow direction (left) and flow accumulation (right) used in this study highlighting the Lake Erie watershed modelling domain.<br>
+    </figcaption>
+    </font>
+</figure>
 
 ## Soil data
 
-We took the FAO Harmonized World Soil Database (HWSD) v1.2 as our soil data source. 
-As their [website](http://webarchive.iiasa.ac.at/Research/LUC/External-World-soil-database/HTML/) states:
 
-> The HWSD is a 30 arc-second raster database with over 16000 different soil mapping units that combines existing regional and national updates of soil information worldwide (SOTER, ESD, Soil Map of China, WISE) with the information contained within the 1:5,000,000 scale FAO-UNESCO Soil Map of the World (FAO, 19711981).
 
-FIGURE
+We took the FAO Harmonized World Soil Database (<a href="http://www.fao.org/soils-portal/soil-survey/soil-maps-and-databases/harmonized-world-soil-database-v12/en/">HWSD</a>) v1.2 as our soil database. This data are at a 30'' resolution which corresponds to about 1km at the equator. 
 
-## Land use data
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_soil.png" width="50%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 4</b>: The soil classes based on the Harmonized World Soil Database are shown highlighting the Lake Erie watershed modelling domain.<br>
+    </figcaption>
+    </font>
+</figure>
 
-The land use data set is the Landsat dataset from 2010 that can be downloaded [here](http://www.cec.org/tools-and-resources/map-files/land-cover-2010-landsat-30m). It has a 30 m spatial resolution. As their website states:
+## Land cover data
 
-> This map of North American land cover at a spatial resolution of 30 meters provides a harmonized view of the physical cover of Earth's surface across the continent based on 2010 Landsat satellite imagery. Nineteen Level II land cover classes were defined using the Land Cover Classification System (LCCS) standard developed by the Food and Agriculture Organization (FAO) of United Nations.
+The land cover classes were derived from the MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V006 (MCD12Q1_006) provided by the <a href="https://lpdaac.usgs.gov/dataset_discovery/modis/modis_products_table/mcd12q1_v006">USGS</a>. This global product has a 500 m resolution. 
 
-FIGURE
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_landcover.png" width="50%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 5</b>: The soil classes based on the Harmonized World Soil Database are shown highlighting the Lake Erie watershed modelling domain.<br>
+    </figcaption>
+    </font>
+</figure>
 
 ## Meteorologic forcings
 
@@ -62,4 +90,14 @@ Corrected Wind Components | UUC,VVC | U/V-component of wind<br>(along W-E/S-N di
 Wind Speed                | UVC     | Wind Modulus                                  | [kts]              | 40m 
 Wind Direction            | WDC     | Meteorol. wind direction                      | [degree]           | 40m 
 
-The full details of the product are available as a <a href="https://github.com/julemai/GRIP-E/wiki/data/doc_RDRS.pdf" download="documentation_RDRS.pdf">PDF</a>.
+The full details of the product are available as a <a href="https://github.com/julemai/GRIP-E/wiki/data/meteo_forcing_RDRS/documentation_RDRS/documentation_RDRS.pdf" download="documentation_RDRS.pdf">PDF</a>.
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_lake-erie_two_RDRS_variables.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 6</b>: The domain of Lake Erie is cropped from the reforecast dataset provided by ECCC- CMC (Gasset et al., 2017, in prep.). The panel (a) shows the temperature (TT 40m) and panel (b) shows the precipitation (PR0_SFC) of a randomly selected time step (2012-01-01 12:00 UTC noon).<br>
+    </figcaption>
+    </font>
+</figure>
