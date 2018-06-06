@@ -319,7 +319,7 @@ Notes:
 * version has no routing
 * compiles and runs under Unix
 
-## WRF-Hydro model
+## Weather Research and Forecasting Model Hydrological modeling system - WRF-Hydro model
 
 <table align="left">
     <tr>
