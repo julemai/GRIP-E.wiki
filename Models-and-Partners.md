@@ -192,7 +192,7 @@ Notes:
     </tr>
     <tr>
         <td align="left">Contact </td>
-        <td align="left"><a href="mailto:y536liu@uwaterloo.ca">Joy Liu</a> for setting up Grand River <br> <a href="mailto:juliane.mai@uwaterloo.ca">Juliane Mai</a> for setting up Lake Erie</td>
+        <td align="left"><a href="mailto:y536liu@uwaterloo.ca">Joy Liu</a> for setting up Grand River <br> <a href="mailto:Tricia.Stadnyk@umanitoba.ca">Tricia Stadnyk </a> for setting up Lake Erie (major support) <br> <a href="mailto:juliane.mai@uwaterloo.ca">Juliane Mai</a> for setting up Lake Erie (minor support) </td>
     </tr>
 </table>
 
