@@ -9,7 +9,7 @@ Model     | Partner         | Institution
 [MESH](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | <a href="mailto:amin.haghnegahdar@usask.ca">Amin Haghnegahdar</a><br><a href="mailto:daniel.princz@usask.ca">Daniel Princz</a>            | USask<br>USask       
 [VIC](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)  | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a>  <br> <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari</a>  | UWaterloo <br> USask   
 WATFLOOD | ?? | ??
-[WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#wrf-hydro-model) | <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a><br><a href="mailto:lread@ucar.edu">Lauren Read</a><br><a href="mailto:katelynw@ucar.edu">Katelyn Fitzgerald</a> | NOAA-GLERL <br> NCAR <br> NCAR
+[WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#weather-research-and-forecasting-model-hydrological-modeling-system---wrf-hydro-model) | <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a><br><a href="mailto:lread@ucar.edu">Lauren Read</a><br><a href="mailto:katelynw@ucar.edu">Katelyn Fitzgerald</a> | NOAA-GLERL <br> NCAR <br> NCAR
 
 The details on the models can be found in the following sections. At least the version and a download link of model source code should be given. The specification of example data to test the model can be given as well.
 
@@ -349,7 +349,7 @@ Notes:
     </tr>
     <tr>
         <td align="left">Contact </td>
-        <td align="left"><a href="mailto:wrfhydro@ucar.edu">Support</a> for general technical support <br> <a href="mailto:lread@ucar.edu">Lauren Read</a> for setup of WFR-Hydro and code development<br> <a href="mailto:katelynw@ucar.edu">Katelyn Fitzgerald</a> for setup of WFR-Hydro and code development<br> <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a> for setup of WFR-Hydro</td>
+        <td align="left"><a href="mailto:wrfhydro@ucar.edu">Support</a> for general technical support <br> <a href="mailto:lread@ucar.edu">Lauren Read</a> for setup of WRF-Hydro and code development<br> <a href="mailto:katelynw@ucar.edu">Katelyn Fitzgerald</a> for setup of WRF-Hydro and code development<br> <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a> for setup of WRF-Hydro</td>
     </tr>
 </table>
 
