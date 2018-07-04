@@ -8,7 +8,7 @@ Model     | Partner         | Institution
 [LBRM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#large-basin-runoff-model--lbrm)      | <a href="mailto:lauren.m.fry@usace.army.mil">Lauren Fry</a><br><a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a><br><a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a>      | USACE <br> NOAA-GLERL <br> NOAA-GLERL
 [MESH](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | <a href="mailto:amin.haghnegahdar@usask.ca">Amin Haghnegahdar</a><br><a href="mailto:daniel.princz@usask.ca">Daniel Princz</a>            | USask<br>USask       
 [VIC](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)  | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a>  <br> <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari</a>  | UWaterloo <br> USask   
-WATFLOOD | ?? | ??
+WATFLOOD | <a href="mailto:frank.seglenieks@canada.ca">Frank Seglenieks</a> | ECCC
 [WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#weather-research-and-forecasting-model-hydrological-modeling-system---wrf-hydro-model) | <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a><br><a href="mailto:lread@ucar.edu">Lauren Read</a><br><a href="mailto:katelynw@ucar.edu">Katelyn Fitzgerald</a> | NOAA-GLERL <br> NCAR <br> NCAR
 
 The details on the models can be found in the following sections. At least the version and a download link of model source code should be given. The specification of example data to test the model can be given as well.
