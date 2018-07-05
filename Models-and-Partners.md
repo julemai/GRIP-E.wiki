@@ -320,6 +320,43 @@ Notes:
 * version has no routing
 * compiles and runs under Unix
 
+## WATFLOOD model
+
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="	
+www.watflood.ca">Webpage link</a></td>
+    </tr>
+    <tr>
+        <td align="left">No Version. (Frank has to update) </td>
+        <td align="left">5.0.1 (Feb 1, 2017)</td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left">Not public. Personal communication with <a href="mailto:frank.seglenieks@canada.ca">Frank Seglenieks</a></td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left">Fortran 90</td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left"><a href="http://www.civil.uwaterloo.ca/watflood/downloads/gr10k.zip">Sample data link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left">ASCII files (*.r2c) with gridded inputs per variable</td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left"><a href="mailto:frank.seglenieks@canada.ca">Frank Seglenieks</a> for WATFLOOD GRIP-E <br> <a href="mailto:kouwen@uwaterloo.ca">Nick Kouwen</a> for general WATFLOOD questions</td>
+    </tr>
+</table>
+
+Notes: 
+* None.
+
 ## Weather Research and Forecasting Model Hydrological modeling system - WRF-Hydro model
 
 <table align="left">
