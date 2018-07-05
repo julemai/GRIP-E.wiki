@@ -66,7 +66,7 @@ The land cover classes were derived from the MODIS/Terra+Aqua Land Cover Type Ye
     <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_landcover.png" width="50%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 5</b>: The soil classes based on the Harmonized World Soil Database are shown highlighting the Lake Erie watershed modelling domain.<br>
+    <figcaption width="50%"> <b>Figure 5</b>: The land cover classes based on a 500m resolved MODIS product.<br>
     </figcaption>
     </font>
 </figure>
