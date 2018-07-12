@@ -90,7 +90,7 @@ Corrected Wind Components | UUC,VVC | U/V-component of wind<br>(along W-E/S-N di
 Wind Speed                | UVC     | Wind Modulus                                  | [kts]              | 40m 
 Wind Direction            | WDC     | Meteorol. wind direction                      | [degree]           | 40m 
 
-The full details of the product are available as a <a href="https://github.com/julemai/GRIP-E/wiki/data/meteo_forcing_RDRS/documentation_RDRS/documentation_RDRS.pdf" download="documentation_RDRS.pdf">PDF</a>.
+The full details of the product are available as a <a href="https://github.com/julemai/GRIP-E/wiki/data/doc_RDRS.pdf" download="documentation_RDRS.pdf">PDF</a>.
 
 <figure>
     <p align="center">
