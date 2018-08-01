@@ -43,7 +43,7 @@ We used the conditioned SRTM Digital Elevation Model (DEM) from <a href="https:/
     <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_dem.png" width="50%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 2</b>: The Digital Elevation Model used in this study highlighting the Lake Erie watershed modelling domain.<br>
+    <figcaption width="50%"> <b>Figure 3</b>: The Digital Elevation Model used in this study highlighting the Lake Erie watershed modelling domain.<br>
     </figcaption>
     </font>
 </figure>
@@ -58,7 +58,7 @@ The DEM was used to derive the flow direction and accumulation using ArcGIS.
     <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_flowacc.png" width="45%" height="45%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 3</b>: The ArcGIS derived flow direction (left) and flow accumulation (right) used in this study highlighting the Lake Erie watershed modelling domain.<br>
+    <figcaption width="50%"> <b>Figure 4</b>: The ArcGIS derived flow direction (left) and flow accumulation (right) used in this study highlighting the Lake Erie watershed modelling domain.<br>
     </figcaption>
     </font>
 </figure>
@@ -72,7 +72,7 @@ We took the FAO Harmonized World Soil Database (<a href="http://www.fao.org/soil
     <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_soil.png" width="50%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 4</b>: The soil classes based on the Harmonized World Soil Database are shown highlighting the Lake Erie watershed modelling domain.<br>
+    <figcaption width="50%"> <b>Figure 5</b>: The soil classes based on the Harmonized World Soil Database are shown highlighting the Lake Erie watershed modelling domain.<br>
     </figcaption>
     </font>
 </figure>
@@ -86,7 +86,7 @@ The land cover classes were derived from the MODIS/Terra+Aqua Land Cover Type Ye
     <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_landcover.png" width="50%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 5</b>: The land cover classes based on a 500m resolved MODIS product.<br>
+    <figcaption width="50%"> <b>Figure 6</b>: The land cover classes based on a 500m resolved MODIS product.<br>
     </figcaption>
     </font>
 </figure>
@@ -117,7 +117,7 @@ The full details of the product are available as a <a href="https://github.com/j
     <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_lake-erie_two_RDRS_variables.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 6</b>: The domain of Lake Erie is cropped from the reforecast dataset provided by ECCC- CMC (Gasset et al., 2017, in prep.). The panel (a) shows the temperature (TT 40m) and panel (b) shows the precipitation (PR0_SFC) of a randomly selected time step (2012-01-01 12:00 UTC noon).<br>
+    <figcaption width="50%"> <b>Figure 7</b>: The domain of Lake Erie is cropped from the reforecast dataset provided by ECCC- CMC (Gasset et al., 2017, in prep.). The panel (a) shows the temperature (TT 40m) and panel (b) shows the precipitation (PR0_SFC) of a randomly selected time step (2012-01-01 12:00 UTC noon).<br>
     </figcaption>
     </font>
 </figure>
