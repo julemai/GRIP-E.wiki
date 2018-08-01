@@ -20,7 +20,7 @@ There are several shape files available for your convenience.
 3. Shapefile of only lake area (1 shape: Lake Erie and St. Clair combined) <br> 
    <a href="https://github.com/julemai/GRIP-E/data/shapefiles/3_LEB_boundary_lake_only.zip" download="3_LEB_boundary_lake_only.zip">data/shapefiles/3_LEB_boundary_lake_only.zip</a>
 4. Shapefile of subwatersheds (621 shapes: 621 subwatersheds) <br>
-   <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/4_LEB_boundary_subwatershed.zip" download="4_LEB_boundary_subwatershed.zip">data/shapefiles/4_LEB_boundary_subwatershed.zip</a>
+   <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/4_LEB_boundary_subwatershed.zip" download="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/4_LEB_boundary_subwatershed.zip">data/shapefiles/4_LEB_boundary_subwatershed.zip</a>
 
 <figure>
     <p align="center">
