@@ -12,7 +12,9 @@ We used the modelling domain of Lake Erie as specified by the Great Lakes Aquati
     </font>
 </figure>
 
-There are several shape files available for your convenience.
+
+
+<br>There are several shape files available for your convenience [here](https://github.com/julemai/GRIP-E/tree/master/data/shapefiles).
 1. Shapefile of whole modeling domain (1 shape: land and lake together) <br> 
    <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/1_LEB_boundary_mainland+lake.zip" download="1_LEB_boundary_mainland+lake.zip">data/shapefiles/1_LEB_boundary_mainland+lake.zip</a>
 2. Shapefile of only land area (2 shapes: land split into US and Canadian portion) <br>
@@ -62,8 +64,6 @@ The DEM was used to derive the flow direction and accumulation using ArcGIS.
 </figure>
 
 ## Soil data
-
-
 
 We took the FAO Harmonized World Soil Database (<a href="http://www.fao.org/soils-portal/soil-survey/soil-maps-and-databases/harmonized-world-soil-database-v12/en/">HWSD</a>) v1.2 as our soil database. This data are at a 30'' resolution which corresponds to about 1km at the equator. 
 
