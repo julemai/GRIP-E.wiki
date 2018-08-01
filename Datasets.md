@@ -27,7 +27,7 @@ There are several shape files available for your convenience.
     <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_shapes_lake-erie_github.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 2</b>: The visualization of the four shape files available under `data`. Different coloured domain indicated separate shapes within one file. The title of each subplot indicates the filename.
+    <figcaption width="50%"> <b>Figure 2</b>: The visualization of the four shape files available in the data directory. Different coloured domain indicated separate shapes within one file. The title of each subplot indicates the filename.
     </figcaption>
     </font>
 </figure>
