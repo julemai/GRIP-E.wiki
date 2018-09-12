@@ -14,7 +14,7 @@ There are several models participating in the model inter comparison. The setup 
 
 ## Objectives
 
-Model setups depend on the modelling objective. Not every model is appropriate for every objective. We therefore have defined several [objectives](https://github.com/julemai/GRIP-E/wiki/Objectives) the partners can choose from. Models with the same objective will be compared at the end.
+Model setups depend on the modelling objective. Not every model is appropriate for every objective. We therefore have defined several objectives the partners can choose from. Models with the same objective will be compared at the end. The objectives can be found [here](https://github.com/julemai/GRIP-E/wiki/Objectives).
 
 ## Datasets
 
