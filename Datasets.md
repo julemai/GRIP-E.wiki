@@ -126,6 +126,12 @@ The full details of the product are available as a <a href="https://github.com/j
 
 ### Daily discharge
 
+Julie is currently working on this...
+
+[Objective #1](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points) used only stations monitoring daily discharge of naturalized watersheds. This is in total 15 Canadian and 13 US American stations.
+
+[Objective #2](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-2-modelling-only-inflows-to-lake-erie-watershed) is focussing only on getting the inflows to Lake Erie correct. Therefore stations of either naturalized or managed watersheds are used. Only the most downstream gauging stations are considered here. This is 10 Canadian and 21 US American stations.
+
 ### Monthly inflows and net basin supplies to Lake Erie and Lake St. Clair
 
 The monthly inflow and net basin supply data were provided by <a href="mailto:joeseph@umich.edu">Joeseph Smith</a> (University of Michigan). They can be found <a href="https://github.com/julemai/GRIP-E/tree/master/data/objective_3"> here</a>. The data are used for modelling [objective #3](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-3-modelling-inflows-and-net-basin-supply-to-lake-erie-and-st-clair). The description of the post processing of the data received from Joeseph can also be found there.
