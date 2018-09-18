@@ -26,6 +26,7 @@ Data provided for calibration<sup>1)</sup> [here](https://github.com/julemai/GRI
 * monthly net basin supply to Lake St Clair
 * monthly inflows to Lake Erie
 * monthly inflows to Lake St Clair
+
 All of the above will be available as 3000 ensemble members each or as four time series of summary statistics (mean, 2.5 and 97.5 percentile).
 
 Models participating:
