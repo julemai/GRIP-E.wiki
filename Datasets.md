@@ -128,7 +128,7 @@ The full details of the product are available as a <a href="https://github.com/j
 
 ### Monthly inflows and net basin supplies to Lake Erie and Lake St. Clair
 
-The monthly inflow and net basin supply data were provided by <a href="mailto:joeseph@umich.edu">Joeseph Smith</a> (University of Michigan). They can be found <a href="https://github.com/julemai/GRIP-E/tree/master/data/objective_3"> here</a>. The description of the post processing of the data received from Joeseph can also be found there.
+The monthly inflow and net basin supply data were provided by <a href="mailto:joeseph@umich.edu">Joeseph Smith</a> (University of Michigan). They can be found <a href="https://github.com/julemai/GRIP-E/tree/master/data/objective_3"> here</a>. The data are used for modelling [objective #3](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-3-modelling-inflows-and-net-basin-supply-to-lake-erie-and-st-clair). The description of the post processing of the data received from Joeseph can also be found there.
 
 Two types of data are provided: 
 1. The 3000 individual MCMC samples describing the posterior distribution of the inflows and net basin supply (NBS) and 
