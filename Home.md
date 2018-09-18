@@ -12,6 +12,10 @@ The main scopes of the GRIP-E project are:
 
 There are several models participating in the model inter comparison. The setup is made such that models can be added easily as long as they are setup with the below mentioned input data over the modelling domain. Details on the models can be found [here](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners).
 
+## Objectives
+
+Model setups depend on the modelling objective. Not every model is appropriate for every objective. We therefore have defined several objectives the partners can choose from. Models with the same objective will be compared at the end. The objectives can be found [here](https://github.com/julemai/GRIP-E/wiki/Objectives).
+
 ## Datasets
 
 The modelling domain is set as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org/data/)). The intention of the GRIP-E project is to setup the models with as many common datasets as possible. Shared inputs and setups between the models are the digital elevation model (DEM), the soil data and the land use data. Details can be found [here](https://github.com/julemai/GRIP-E/wiki/Datasets).
