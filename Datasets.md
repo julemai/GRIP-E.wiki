@@ -127,3 +127,31 @@ The full details of the product are available as a <a href="https://github.com/j
 ### Daily discharge
 
 ### Monthly inflows and net basin supplies to Lake Erie and Lake St. Clair
+
+The monthly inflow and net basin supply data were provided by <a href="mailto:joeseph@umich.edu">Joeseph Smith</a> (University of Michigan). They can be found <a href="https://github.com/julemai/GRIP-E/tree/master/data/monthly_posterior_distributions_Smith_Gronewold"> here</a>. The description of the post processing of the data received from Joeseph can also be found there.
+
+Two types of data are provided: 
+1. The 3000 individual MCMC samples describing the posterior distribution of the inflows and net basin supply (NBS) and 
+2. The summary statistics, i.e. median, 2.5 and 97.5 percentile, derived from those samples.
+
+The latter files are all much smaller than the files containing all samples.
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/data_monthly_nbs_inflows_samples.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 8</b>: 3000 MCMC samples of posterior distributions of net basin supply (NBS) and inflow to Lake Erie and Lake St. Clair. The monthly data are covering the time period from January 1950 to December 2015.
+    </figcaption>
+    </font>
+</figure>
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/data_monthly_nbs_inflows_summary.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 9</b>: The summary statistics (median, 2.5 percentile and 97.5 percentile) of the 3000 MCMC samples of posterior distributions of net basin supply (NBS) and inflow to Lake Erie and Lake St. Clair. The monthly data are covering the time period from January 1950 to December 2015.
+    </figcaption>
+    </font>
+</figure>
