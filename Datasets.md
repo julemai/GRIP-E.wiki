@@ -88,7 +88,11 @@ We took the FAO Harmonized World Soil Database (<a href="http://www.fao.org/soil
 
 ## Land cover data
 
-The land cover classes were derived from the MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V006 (MCD12Q1_006) provided by the <a href="https://lpdaac.usgs.gov/dataset_discovery/modis/modis_products_table/mcd12q1_v006">USGS</a>. This global product has a 500 m resolution. 
+The land cover classes were derived from the MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V006 (MCD12Q1_006) provided by the <a href="https://lpdaac.usgs.gov/dataset_discovery/modis/modis_products_table/mcd12q1_v006">USGS</a>. This global product has a 500 m resolution. Only the data images of 2016 have been used for the initial land cover parametrization.
+
+Hongren Shen (Waterloo) did a rough comparison among the MODIS land cover data set and other similar products, such as  GlobCover 2009, NALCMS 2010, UMD land cover 1990s, and GLAHF 2011-2012. The main reason why he has decided to use MODIS are two as follows:
+1. Acceptable spatial resolutions and it is the latest product, which makes it potentially available if we want to extend our study to the nearest years.
+2. MODIS provides six land cover classification schemes, making it versatile in parameterization procedures.
 
 <figure>
     <p align="center">
