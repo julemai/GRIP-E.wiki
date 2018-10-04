@@ -7,5 +7,8 @@ Funded under IMPC project of Global Water Futures program.
 
 Table of contents
 
-- [[Technical Notes]]
-- [[Project Management]]
+- [[Home]]
+- [[Objectives]]
+- [[Models and Partners]]
+- [[Datasets]]
+- [[Scripts]]
