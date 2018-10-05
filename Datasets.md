@@ -1,3 +1,12 @@
+Content:
+1. [Modelling domain](https://github.com/julemai/GRIP-E/wiki/Datasets#modelling-domain)
+2. [Digital elevation model](https://github.com/julemai/GRIP-E/wiki/Datasets#digital-elevation-model)
+3. [Flow direction and accumulation](https://github.com/julemai/GRIP-E/wiki/Datasets#flow-direction-and-accumulation)
+4. [Soil data](https://github.com/julemai/GRIP-E/wiki/Datasets#soil-data)
+5. [Land cover data](https://github.com/julemai/GRIP-E/wiki/Datasets#land-cover-data)
+6. [Meteorologic forcings](https://github.com/julemai/GRIP-E/wiki/Datasets#meteorologic-forcings)
+7. [Data to calibrate and validate models](https://github.com/julemai/GRIP-E/wiki/Datasets#data-to-calibrate-and-validate-models)
+
 ## Modelling domain
 
 We used the modelling domain of Lake Erie as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org)). It the domain is shown in the figure below. It is a 103,666 km<sup>2</sup> domain including the lake area and 76,352 km<sup>2</sup> excluding all the water bodies.
@@ -79,7 +88,11 @@ We took the FAO Harmonized World Soil Database (<a href="http://www.fao.org/soil
 
 ## Land cover data
 
-The land cover classes were derived from the MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V006 (MCD12Q1_006) provided by the <a href="https://lpdaac.usgs.gov/dataset_discovery/modis/modis_products_table/mcd12q1_v006">USGS</a>. This global product has a 500 m resolution. 
+The land cover classes were derived from the MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V006 (MCD12Q1_006) provided by the <a href="https://lpdaac.usgs.gov/dataset_discovery/modis/modis_products_table/mcd12q1_v006">USGS</a>. This global product has a 500 m resolution. Only the data images of 2016 have been used for the initial land cover parametrization.
+
+Hongren Shen (Waterloo) did a rough comparison among the MODIS land cover data set and other similar products, such as  GlobCover 2009, NALCMS 2010, UMD land cover 1990s, and GLAHF 2011-2012. The main reason why he has decided to use MODIS are two as follows:
+1. Acceptable spatial resolutions and it is the latest product, which makes it potentially available if we want to extend our study to the nearest years.
+2. MODIS provides six land cover classification schemes, making it versatile in parameterization procedures.
 
 <figure>
     <p align="center">
@@ -126,9 +139,15 @@ The full details of the product are available as a <a href="https://github.com/j
 
 ### Daily discharge
 
+Julie is currently working on this...
+
+[Objective #1](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points) used only stations monitoring daily discharge of naturalized watersheds. This is in total 15 Canadian and 13 US American stations (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/gauge_info.csv">gauge info</a>).
+
+[Objective #2](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-2-modelling-only-inflows-to-lake-erie-watershed) is focussing only on getting the inflows to Lake Erie correct. Therefore stations of either naturalized or managed watersheds are used. Only the most downstream gauging stations are considered here. This is 10 Canadian and 21 US American stations (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/gauge_info.csv">gauge info</a>).
+
 ### Monthly inflows and net basin supplies to Lake Erie and Lake St. Clair
 
-The monthly inflow and net basin supply data were provided by <a href="mailto:joeseph@umich.edu">Joeseph Smith</a> (University of Michigan). They can be found <a href="https://github.com/julemai/GRIP-E/tree/master/data/monthly_posterior_distributions_Smith_Gronewold"> here</a>. The description of the post processing of the data received from Joeseph can also be found there.
+The monthly inflow and net basin supply data were provided by <a href="mailto:joeseph@umich.edu">Joeseph Smith</a> (University of Michigan). They can be found <a href="https://github.com/julemai/GRIP-E/tree/master/data/objective_3"> here</a>. The data are used for modelling [objective #3](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-3-modelling-inflows-and-net-basin-supply-to-lake-erie-and-st-clair). The description of the post processing of the data received from Joeseph can also be found there.
 
 Two types of data are provided: 
 1. The 3000 individual MCMC samples describing the posterior distribution of the inflows and net basin supply (NBS) and 
