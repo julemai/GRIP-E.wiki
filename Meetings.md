@@ -1,19 +1,12 @@
 ## Meetings and presentations
 
-### GWF Science meeting, Hamilton -- June 4-6, 2018
+Date            | Meeting          | Location     | Document (.pdf)         
+:-------------- | :--------------- | :----------  | :----------------- 
+Jun 4-6, 2018   | GWF Science meeting | Hamilton, ON | <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2018_06_04-06_GWF_Science_Meeting_Hamilton.pdf" download="2018_06_04-06_GWF_Science_Meeting_Hamilton.pdf"> slides </a>    
+Jul 18-19, 2018 | IMPC meeting | Saskatoon, SK | <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2018_07_18-19_IMPC_Meeting_Saskatoon.pdf" download="2018_07_18-19_IMPC_Meeting_Saskatoon.pdf"> slides </a>
+Nov 6, 2018     | Conference call | n/a        | <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2018_11_06_GRIP-E_conference_call_agenda.pdf" download="2018_11_06_GRIP-E_conference_call_agenda.pdf">agenda</a> <br> <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2018_11_06_GRIP-E_conference_call.pdf" download="2018_11_06_GRIP-E_conference_call.pdf">slides</a>
+Dec 4, 2018     | Conference call | n/a        | agenda <br> slides
+Dec 12, 2018    | AGU             | Washington DC | poster
 
-Download the slides <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2018_06_04-06_GWF_Science_Meeting_Hamilton.pdf" download="2018_06_04-06_GWF_Science_Meeting_Hamilton.pdf">(.pdf)</a>
 
-### IMPC meeting, Saskatoon -- July 18-19, 2018
-
-Download the slides <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2018_07_18-19_IMPC_Meeting_Saskatoon.pdf" download="2018_07_18-19_IMPC_Meeting_Saskatoon.pdf">(.pdf)</a>
-
-### Conference call -- Nov 6, 2018
-
-Download the agenda <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2018_11_06_GRIP-E_conference_call_agenda.pdf" download="2018_11_06_GRIP-E_conference_call_agenda.pdf">(.pdf)</a>
-Download the slides <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2018_11_06_GRIP-E_conference_call.pdf" download="2018_11_06_GRIP-E_conference_call.pdf">(.pdf)</a>
-
-### Conference call -- Dec 4, 2018
-
-stay tuned ...
 
