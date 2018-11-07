@@ -137,15 +137,43 @@ The full details of the product are available as a <a href="https://github.com/j
 
 ## Data to calibrate and validate models
 
-### Daily discharge
+### Objective 1: Modelling Every Location of Lake Erie Watershed (naturalized monitoring points)
 
-Julie is currently working on this...
+[Objective #1](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points) used only stations monitoring daily discharge of naturalized watersheds. This is in total 15 Canadian and 13 US American stations (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/gauge_info.csv">gauge info</a>). 
 
-[Objective #1](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points) used only stations monitoring daily discharge of naturalized watersheds. This is in total 15 Canadian and 13 US American stations (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/gauge_info.csv">gauge info</a>).
+The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/csv">csv/txt</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/netcdf">NetCDF</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
+
+*Julie is currently working on the hourly data*
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/objective_1_daily_all_gauges.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 8</b>: Daily discharge data for all gauging stations of objective #1 for the period of 2010 to 2014.
+    </figcaption>
+    </font>
+</figure>
+
+### Objective 2: Modelling only inflows to Lake Erie watershed
 
 [Objective #2](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-2-modelling-only-inflows-to-lake-erie-watershed) is focussing only on getting the inflows to Lake Erie correct. Therefore stations of either naturalized or managed watersheds are used. Only the most downstream gauging stations are considered here. This is 10 Canadian and 21 US American stations (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/gauge_info.csv">gauge info</a>).
 
-### Monthly inflows and net basin supplies to Lake Erie and Lake St. Clair
+The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/csv">csv/txt</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/netcdf">NetCDF</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
+
+*Julie is currently working on the hourly data*
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/objective_2_daily_all_gauges.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 9</b>: Daily discharge data for all gauging stations of objective #2 for the period of 2010 to 2014.
+    </figcaption>
+    </font>
+</figure>
+
+### Objective 3: Monthly inflows and net basin supplies to Lake Erie and Lake St. Clair
 
 The monthly inflow and net basin supply data were provided by <a href="mailto:joeseph@umich.edu">Joeseph Smith</a> (University of Michigan). They can be found <a href="https://github.com/julemai/GRIP-E/tree/master/data/objective_3"> here</a>. The data are used for modelling [objective #3](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-3-modelling-inflows-and-net-basin-supply-to-lake-erie-and-st-clair). The description of the post processing of the data received from Joeseph can also be found there.
 
@@ -160,7 +188,7 @@ The latter files are all much smaller than the files containing all samples.
     <img src="https://github.com/julemai/GRIP-E/wiki/images/data_monthly_nbs_inflows_samples.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 8</b>: 3000 MCMC samples of posterior distributions of net basin supply (NBS) and inflow to Lake Erie and Lake St. Clair. The monthly data are covering the time period from January 1950 to December 2015.
+    <figcaption width="50%"> <b>Figure 10</b>: 3000 MCMC samples of posterior distributions of net basin supply (NBS) and inflow to Lake Erie and Lake St. Clair. The monthly data are covering the time period from January 1950 to December 2015.
     </figcaption>
     </font>
 </figure>
@@ -170,7 +198,7 @@ The latter files are all much smaller than the files containing all samples.
     <img src="https://github.com/julemai/GRIP-E/wiki/images/data_monthly_nbs_inflows_summary.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 9</b>: The summary statistics (median, 2.5 percentile and 97.5 percentile) of the 3000 MCMC samples of posterior distributions of net basin supply (NBS) and inflow to Lake Erie and Lake St. Clair. The monthly data are covering the time period from January 1950 to December 2015.
+    <figcaption width="50%"> <b>Figure 11</b>: The summary statistics (median, 2.5 percentile and 97.5 percentile) of the 3000 MCMC samples of posterior distributions of net basin supply (NBS) and inflow to Lake Erie and Lake St. Clair. The monthly data are covering the time period from January 1950 to December 2015.
     </figcaption>
     </font>
 </figure>
