@@ -1,4 +1,4 @@
-## Meetings and presentations
+## Meetings, presentations, and reports
 
 Date            | Meeting          | Location     | Document (.pdf)         
 :-------------- | :--------------- | :----------  | :----------------- 
