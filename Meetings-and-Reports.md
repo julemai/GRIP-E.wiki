@@ -1,4 +1,4 @@
-## Meetings, presentations, and reports
+## Meetings and presentations
 
 Date            | Meeting          | Location     | Document (.pdf)         
 :-------------- | :--------------- | :----------  | :----------------- 
@@ -10,3 +10,10 @@ Dec 12, 2018    | AGU             | Washington, DC | <a href="https://github.com
 Jan 8, 2019     | Conference call | n/a        | <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2019_01_08_GRIP-E_conference_call_agenda.pdf" download="2019_01_08_GRIP-E_conference_call_agenda.pdf">agenda</a> <br> <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2019_01_08_GRIP-E_conference_call.pdf" download="2019_01_08_GRIP-E_conference_call.pdf">slides</a>
 Feb 5, 2019     | Conference call | n/a        | agenda <br> slides
 Mar 5, 2019     | Conference call | n/a        | agenda <br> slides
+
+## Reports
+
+Date            | Report                  
+:-------------- | :--------------- 
+Sep 2018        | IMPC mid-annual progress report (<a href="https://github.com/julemai/GRIP-E/wiki/reports/IMPC_Mid-Annual-Progress-Report_Tolson_2018-Sep.pdf" download="IMPC_Mid-Annual-Progress-Report_Tolson_2018-Sep.pdf">.pdf</a>) 
+Mar 2018        | IMPC mid-annual progress report (.pdf) 
