@@ -13,7 +13,7 @@ Mar 5, 2019     | Conference call | n/a        | agenda <br> slides
 
 ## Reports
 
-The inception report (<a href="https://github.com/julemai/GRIP-E/wiki/reports/Inception-Report_IMPC_Final.pdf" download="Inception-Report_IMPC_Final.pdf">.pdf</a>) is defining the deliverables for project _"A5 - Hydrologic model inter-comparison and multi-model analysis for improved prediction"_. Reports have to be submitted bi-yearly (end of March and end of September).
+The inception report (<a href="https://github.com/julemai/GRIP-E/wiki/reports/Inception-Report_IMPC_Final.pdf" download="Inception-Report_IMPC_Final.pdf">.pdf</a>) is defining the deliverables for project _"A5 - Hydrologic model inter-comparison and multi-model analysis for improved prediction"_. Reports have to be submitted bi-yearly (end of March and end of September). The project started in February 2018. 
 
 Date            | Report                  
 :-------------- | :--------------- 
