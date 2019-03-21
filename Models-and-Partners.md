@@ -398,7 +398,7 @@ Notes:
 * public release of the version 5 code will occur by the end of May
 * code will be available on the webpage linked above
 
-## Weather Research and Forecasting Model Hydrological modeling system - WRF-Hydro model
+## Soil & Water Assessment Tool - SWAT model 
 
 <table align="left">
     <tr>
