@@ -397,3 +397,39 @@ Notes:
 * beta version of source code has been made available to beta users only (e.g., GLERL)
 * public release of the version 5 code will occur by the end of May
 * code will be available on the webpage linked above
+
+## Weather Research and Forecasting Model Hydrological modeling system - WRF-Hydro model
+
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="https://swat.tamu.edu">Webpage link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Version </td>
+        <td align="left">ArcSWAT 2012.10.21</td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left"><a href="https://swat.tamu.edu/software/arcswat/">Source code link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left">???</td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left">???</td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left">Input and output in CF-compliant NetCDF format???</td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left">??? for general technical support <br> <a href="mailto:ni.xiaojing@epa.gov">Xiaojing Ni</a> for setup of SWAT</td>
+    </tr>
+</table>
+
+Notes: 
+* ????
