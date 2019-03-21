@@ -12,7 +12,7 @@ Model     | Partner         | Institution
 [VIC-GRU](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)  | <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari</a>  | USask   
 [WATFLOOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#watflood-model) | <a href="mailto:frank.seglenieks@canada.ca">Frank Seglenieks</a> | ECCC
 [WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#weather-research-and-forecasting-model-hydrological-modeling-system---wrf-hydro-model) | <a href="mailto:drewgron@noaa.gov">Drew Gronewold</a><br><a href="mailto:lread@ucar.edu">Lauren Read</a><br><a href="mailto:katelynw@ucar.edu">Katelyn Fitzgerald</a> | UMichigan <br> NCAR <br> NCAR
-SWAT | <a href="mailto:ni.xiaojing@epa.gov">Xiaojing Ni</a><br><a href="mailto:Yuan.Yongping@epa.gov">Yuan Yongping</a>| U.S. EPA<br>U.S. EPA
+[SWAT](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model) | <a href="mailto:ni.xiaojing@epa.gov">Xiaojing Ni</a><br><a href="mailto:Yuan.Yongping@epa.gov">Yuan Yongping</a>| U.S. EPA<br>U.S. EPA
 
 The details on the models can be found in the following sections. At least the version and a download link of model source code should be given. The specification of example data to test the model can be given as well.
 
