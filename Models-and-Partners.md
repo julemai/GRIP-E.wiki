@@ -423,7 +423,7 @@ Notes:
     </tr>
     <tr>
         <td align="left">Forcings/ output </td>
-        <td align="left">Input and output in CF-compliant NetCDF format???</td>
+        <td align="left">Input and output in CF-compliant NetCDF format</td>
     </tr>
     <tr>
         <td align="left">Contact </td>
