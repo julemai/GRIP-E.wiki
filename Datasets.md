@@ -45,7 +45,7 @@ We used the modelling domain of Lake Erie as specified by the Great Lakes Aquati
 
 ## Digital elevation model
 
-We used the conditioned SRTM Digital Elevation Model (DEM) from <a href="https://hydrosheds.cr.usgs.gov/index.php"> HydroSHEDS</a>. It has a 3'' resolution which corresponds to about 90 m at the equator. 
+We used the conditioned SRTM Digital Elevation Model (DEM) from <a href="https://hydrosheds.cr.usgs.gov/index.php"> HydroSHEDS</a>. It has a 3'' resolution which corresponds to about 90 m at the equator. Data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00041580200195, 44.99958419799805) [degrees north] and longitudes between (-85.99958038330078,-77.00041961669922) [degrees east].
 
 <figure>
     <p align="center">
@@ -59,7 +59,7 @@ We used the conditioned SRTM Digital Elevation Model (DEM) from <a href="https:/
 
 ## Flow direction and accumulation
 
-The DEM was used to derive the flow direction and accumulation using ArcGIS.
+The DEM was used to derive the flow direction and accumulation using ArcGIS. Data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00041580200195, 44.99958419799805) [degrees north] and longitudes between (-85.99958038330078,-77.00041961669922) [degrees east].
 
 <figure>
     <p align="center">
@@ -74,7 +74,7 @@ The DEM was used to derive the flow direction and accumulation using ArcGIS.
 
 ## Soil data
 
-We took the FAO Harmonized World Soil Database (<a href="http://www.fao.org/soils-portal/soil-survey/soil-maps-and-databases/harmonized-world-soil-database-v12/en/">HWSD</a>) v1.2 as our soil database. This data are at a 30'' resolution which corresponds to about 1km at the equator. 
+We took the FAO Harmonized World Soil Database (<a href="http://www.fao.org/soils-portal/soil-survey/soil-maps-and-databases/harmonized-world-soil-database-v12/en/">HWSD</a>) v1.2 as our soil database. This data are at a 30'' resolution which corresponds to about 1km at the equator. Data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00416564941406,44.99583435058594) [degrees north] and longitudes between (-85.99583435058594,-77.00416564941406) [degrees east].
 
 <figure>
     <p align="center">
@@ -88,7 +88,7 @@ We took the FAO Harmonized World Soil Database (<a href="http://www.fao.org/soil
 
 ## Land cover data
 
-The land cover classes were derived from the MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V006 (MCD12Q1_006) provided by the <a href="https://lpdaac.usgs.gov/news/release-modis-version-6-land-cover-dynamics-data-product/">USGS</a>. This global product has a 500 m resolution. Only the data images of 2016 have been used for the initial land cover parametrization.
+The land cover classes were derived from the MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V006 (MCD12Q1_006) provided by the <a href="https://lpdaac.usgs.gov/news/release-modis-version-6-land-cover-dynamics-data-product/">USGS</a>. This global product has a 500 m resolution. Only the data images of 2016 have been used for the initial land cover parametrization. Data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00264358520508,44.996395111083984) [degrees north] and longitudes between (-85.99735260009766,-77.0043716430664) [degrees east].
 
 Hongren Shen (Waterloo) did a rough comparison among the MODIS land cover data set and other similar products, such as  GlobCover 2009, NALCMS 2010, UMD land cover 1990s, and GLAHF 2011-2012. The main reason why he has decided to use MODIS are two as follows:
 1. Acceptable spatial resolutions and it is the latest product, which makes it potentially available if we want to extend our study to the nearest years.
@@ -108,7 +108,7 @@ Hongren Shen (Waterloo) did a rough comparison among the MODIS land cover data s
 
 The dataset we use here is the regional deterministic reforecast system (RDRS) product. To this date this dataset is unpublished and we ask everybody to keep the dataset **confidential**. In case you want to share the data please contact <a href="vincent.fortin@canada.ca">Vincent Fortin</a> and <a href="nicolas.gasset@canada.ca">Nicolas Gasset</a> at ECCC.
 
-The data have an hourly temporal resolution and a spatial resolution of about 15 km. It is available for the 5 years of 2010 to 2014. The dataset originally covers North and Central America. The domain of Lake Erie was cropped for this project. The variables available in the dataset are:
+The data have an hourly temporal resolution and a spatial resolution of about 15 km. It is available for the 5 years of 2010 to 2014. The dataset originally covers North and Central America. The domain of Lake Erie was cropped for this project. Data are available as NetCDF on a rotated lat-lon grid for the domain of latitudes between (38.91452407836914,45.38602828979492) [degrees north] and longitudes between (-85.86407470703125,-77.44696044921875) [degrees east]. The variables available in the dataset are:
 
 Variable          | Var.<br>name    | Long name                                     | Unit               | Level
 :---------------  | :-------------- | :-------------------------------------------- | :----------------- | :---
