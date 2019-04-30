@@ -3,7 +3,7 @@ The model inter-comparison for the participating models after phase 1 (post-cali
 ### Overview 
 The following Table gives an overview over the two phases of the project (phase 0: default model run; phase 1: automatically calibrated model run) and the two objectives of the model (objective 1: gauges with low-human impact drainage area; objective 2: most downstream gauges). 
 
-| |             | Obj. 1 <br> Phase 0 | Obj. 1 <br> Phase 1 | Obj. 2 <br> Phase 0 | Obj. 2 <br> Phase 1 |
+| Model | Lead | Obj. 1 <br> Phase 0 | Obj. 1 <br> Phase 1 | Obj. 2 <br> Phase 0 | Obj. 2 <br> Phase 1 |
 | :------------ | :--------------- | ------: | ------: | ------: | ------: |
 | [RAVEN-GR4J-lp](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Mai       | 0.08    | 0.63    | 0.07    | 0.67    |
 | [RAVEN-GR4J-sd](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Tolson    | 0.07    | 0.64    | 0.06    | 0.67    |
