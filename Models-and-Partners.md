@@ -415,21 +415,23 @@ Notes:
     </tr>
     <tr>
         <td align="left">Language </td>
-        <td align="left">???</td>
+        <td align="left">Fortran</td>
     </tr>
     <tr>
         <td align="left">Sample data </td>
-        <td align="left">???</td>
+        <td align="left"><a href="https://swat.tamu.edu/workshops/instructional-videos/example/">Sample data link</a></td>
     </tr>
     <tr>
         <td align="left">Forcings/ output </td>
-        <td align="left">Input and output in CF-compliant NetCDF format???</td>
+        <td align="left">Input and output in CF-compliant NetCDF format</td>
     </tr>
     <tr>
         <td align="left">Contact </td>
-        <td align="left">??? for general technical support <br> <a href="mailto:ni.xiaojing@epa.gov">Xiaojing Ni</a> for setup of SWAT</td>
+        <td align="left"><a href="mailto:ni.xiaojing@epa.gov">Xiaojing Ni</a> for general technical support <br> 
+                         <a href="mailto:ni.xiaojing@epa.gov">Xiaojing Ni</a> for setup of SWAT</td>
     </tr>
 </table>
 
 Notes: 
-* ????
+* SWAT has original source code as Fortran, but users set up and run with GUI or executable as more convenient options.
+* Semi-distributed (lumped) model
