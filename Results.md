@@ -9,7 +9,7 @@ and the two objectives of the project:
 * Objective 1: gauges with low-human impact drainage area
 * Objective 2: most downstream gauges. 
 
-Major improvements of all models were achieved by the automatic calibration (phase 0 vs. phase 1). All **models calibrated at individual gauges** (RAVEN-GR4J and LBRM) **outperform the models that are calibrated at all _N_ gauging stations together** (all other models). The latter leads to one final model setup (one parameter set) while the individual calibrations lead to _N_ model setups (_N_ parameter sets) and are hence more difficult to be transferred to other domains.
+Major improvements of all models were achieved by the automatic calibration. All **models calibrated at individual gauges** (RAVEN-GR4J and LBRM) **outperform the models that are calibrated at all _N_ gauging stations together** (all other models). The latter leads to one final model setup (one parameter set) while the individual calibrations lead to _N_ model setups (_N_ parameter sets) and are hence more difficult to be transferred to other domains.
 
 | Model | Lead | Obj. 1 <br> Phase 0 | Obj. 1 <br> Phase 1 | Obj. 2 <br> Phase 0 | Obj. 2 <br> Phase 1 |
 | :------------ | :--------------- | ------: | ------: | ------: | ------: |
