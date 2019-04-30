@@ -1,5 +1,24 @@
 The model inter-comparison for the participating models after phase 1 (post-calibration) are shown below. The models and gauges are sorted such that patterns in performance can be seen more easily. A hierarchical clustering algorithm for the sorting. 
 
+### Overview 
+The following Table gives an overview over the two phases of the project (phase 0: default model run; phase 1: automatically calibrated model run) and the two objectives of the model (objective 1: gauges with low-human impact drainage area; objective 2: most downstream gauges). 
+
+| |             | Obj. 1 <br> Phase 0 | Obj. 1 <br> Phase 1 | Obj. 2 <br> Phase 0 | Obj. 2 <br> Phase 1 |
+| :------------ | :--------------- | ------: | ------: | ------: | ------: |
+| [RAVEN-GR4J-lp](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Mai       | 0.08    | 0.63    | 0.07    | 0.67    |
+| [RAVEN-GR4J-sd](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Tolson    | 0.07    | 0.64    | 0.06    | 0.67    |
+| [LBRM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#large-basin-runoff-model--lbrm) | Fry & Bradley    | 0.41    | 0.66    | 0.57    | 0.72    |
+| [HYPE](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-predictions-for-the-environment--hype-model)          | Awoye & Stadnyk  | 0.37    | 0.50    | 0.36    | 0.46    |
+| [VIC](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)           | Shen & Tolson    | 0.22    | 0.38    | 0.37    | 0.42    |
+| [VIC-GRU](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)       | Gharari          | 0.23    | 0.41    | 0.35    | 0.47    |
+| [SWAT](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model)          | Ni & Yuan        | -0.17   | 0.19    | -0.22   | pending |
+| [GEM-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#global-environmental-multi-scale-hydrology---gem-hydro-model) | Gaborit          | 0.30    | 0.30    | 0.30    | 0.34    |
+| [MESH-CLASS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)    | Princz & Haghn.  | 0.01    | pending | 0.00    | pending |
+| [MESH-SVS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | Princz & Gaborit | 0.28    | 0.38    | 0.25    | 0.39    |
+| [WATFLOOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#watflood-model)      | Seglenieks       | -1.09   | 0.33    | -0.50   | 0.32    |
+| [WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#weather-research-and-forecasting-model-hydrological-modeling-system---wrf-hydro-model)     | Read & Gronewold | pending | pending | pending | pending |
+
+### Results for Objective 1 After Calibration
 For **objective 1** stations ([definition](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points)), models such as VIC, VIC-GRU, SWAT, GEM-Hydro, MESH-SVS, and WATFLOOD have consistently problems to simulate 6 stations. The models that do individual calibrations for each station (RAVEN-GR4J and LBRM) do not suffer from this and have a median performance of NSE > 0.6. SWAT seems to have problems to model almost all US stations (gauge names starting with '04').
 
 <figure>
@@ -11,9 +30,9 @@ For **objective 1** stations ([definition](https://github.com/julemai/GRIP-E/wik
     </figcaption>
     </font>
 </figure>
-<br>
-<br>
 
+
+### Results for Objective 2 After Calibration
 For **objective 2** ([definition](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-2-modelling-only-inflows-to-lake-erie-watershed)), the overall performance of almost all models is slightly better than for objective 1. The more complex, distributed models (VIC, VIC-GRU, WATFLOOD, MESH-SVS, GEM-Hydro) seem to consistently problems to model 5 stations. RAVEN-GR4J (lumped and semi-distributed) and LBRM are again calibrated at each gauge and have hence a better performance than the other models.
 
 <figure>
