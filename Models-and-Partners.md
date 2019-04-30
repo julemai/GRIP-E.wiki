@@ -13,6 +13,7 @@ Model     | Partner         | Institution
 [WATFLOOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#watflood-model) | <a href="mailto:frank.seglenieks@canada.ca">Frank Seglenieks</a> | ECCC
 [WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#weather-research-and-forecasting-model-hydrological-modeling-system---wrf-hydro-model) | <a href="mailto:drewgron@noaa.gov">Drew Gronewold</a><br><a href="mailto:lread@ucar.edu">Lauren Read</a><br><a href="mailto:katelynw@ucar.edu">Katelyn Fitzgerald</a> | UMichigan <br> NCAR <br> NCAR
 [SWAT](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model) | <a href="mailto:ni.xiaojing@epa.gov">Xiaojing Ni</a><br><a href="mailto:Yuan.Yongping@epa.gov">Yuan Yongping</a>| U.S. EPA<br>U.S. EPA
+[RAVEN](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model) | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a>| UWaterloo 
 
 The details on the models can be found in the following sections. At least the version and a download link of model source code should be given. The specification of example data to test the model can be given as well.
 
@@ -435,3 +436,42 @@ Notes:
 Notes: 
 * SWAT has original source code as Fortran, but users set up and run with GUI or executable as more convenient options.
 * Semi-distributed (lumped) model
+
+## RAVEN modeling framework
+
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="http://raven.uwaterloo.ca">Webpage link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Version </td>
+        <td align="left">???</td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left"><a href="http://raven.uwaterloo.ca/files/v2.9/RavenSource2.9.zip">Source code link (v 2.9)<br>Revision used upon request of SVN registration</a></td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left">C++</td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left"><a href="http://raven.uwaterloo.ca/files/RavenTutorialFiles.zip">Sample data link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left">Input and output in CF-compliant NetCDF format or ASCII</td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left"><a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a> for model setup <br> 
+                         <a href="mailto:jrcraig@uwaterloo.ca">James Craig</a> for general technical support<br> 
+                         <a href="mailto:juliane.mai@uwaterloo.ca">Juliane Mai</a> for NetCDF support</td>
+    </tr>
+</table>
+
+Notes: 
+* Actual code version used here is not released yet and can be requested from <a href="mailto:jrcraig@uwaterloo.ca">James Craig</a> or via registration for the RAVEN SVN.
+* RAVEN is a modeling framework. It was setup in lumped (lp) and semi-distributed (sd) GR4J mode. Please contact <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a> for details.
