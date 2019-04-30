@@ -1,7 +1,15 @@
 The model inter-comparison for the participating models after phase 1 (post-calibration) are shown below. The models and gauges are sorted such that patterns in performance can be seen more easily. A hierarchical clustering algorithm for the sorting. 
 
 ### Overview 
-The following table gives an overview over the two phases of the project (phase 0: default model run; phase 1: automatically calibrated model run) and the two objectives of the model (objective 1: gauges with low-human impact drainage area; objective 2: most downstream gauges). Major improvements of all models were achieved by the automatic calibration (phase 0 vs. phase 1). All models calibrated at individual gauges (RAVEN-GR4J and LBRM) outperform the models that calibrate all gauging stations at once (all other models). The latter leads to one final model setup (one parameter set) while the individual calibrations lead to N model setups (parameter sets) and are hence more difficult to be transferred to other domains.
+The following table gives an overview over the two phases of the project:
+* Phase 0: default model run
+* Phase 1: automatically calibrated model run
+
+and the two objectives of the project:
+* Objective 1: gauges with low-human impact drainage area
+* Objective 2: most downstream gauges. 
+
+Major improvements of all models were achieved by the automatic calibration (phase 0 vs. phase 1). All **models calibrated at individual gauges** (RAVEN-GR4J and LBRM) **outperform the models that are calibrated at all _N_ gauging stations together** (all other models). The latter leads to one final model setup (one parameter set) while the individual calibrations lead to _N_ model setups (_N_ parameter sets) and are hence more difficult to be transferred to other domains.
 
 | Model | Lead | Obj. 1 <br> Phase 0 | Obj. 1 <br> Phase 1 | Obj. 2 <br> Phase 0 | Obj. 2 <br> Phase 1 |
 | :------------ | :--------------- | ------: | ------: | ------: | ------: |
