@@ -13,7 +13,7 @@ For objective 1 stations ([definition](https://github.com/julemai/GRIP-E/wiki/Ob
 </figure>
 <br>
 <br>
-For objective 2 ([definition](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-2-modelling-only-inflows-to-lake-erie-watershed)), the overall performance of almost all models is slightly better than for objective 1. The more complex, distributed models (VIC, VIC-GRU, WATFLOOD, MESH-SVS, GEM-Hydro) seem to consistently problems to model 5 stations. RAVEN-GR4J (lumped and semi-distributed) and LBRM are again calibrated at each gauge and have hence a better performance than the other models.
+For objective 2 ([definition](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points)), the overall performance of almost all models is slightly better than for objective 1. The more complex, distributed models (VIC, VIC-GRU, WATFLOOD, MESH-SVS, GEM-Hydro) seem to consistently problems to model 5 stations. RAVEN-GR4J (lumped and semi-distributed) and LBRM are again calibrated at each gauge and have hence a better performance than the other models.
 
 <figure>
     <p align="center">
