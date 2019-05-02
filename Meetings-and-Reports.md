@@ -9,7 +9,7 @@ Dec 4, 2018     | Conference call | n/a        | <a href="https://github.com/jul
 Dec 12, 2018    | AGU             | Washington, DC | <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2018_12_10-14_AGU_poster.pdf" download="2018_12_10-14_AGU_poster.pdf">poster</a>
 Jan 8, 2019     | Conference call | n/a        | <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2019_01_08_GRIP-E_conference_call_agenda.pdf" download="2019_01_08_GRIP-E_conference_call_agenda.pdf">agenda</a> <br> <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2019_01_08_GRIP-E_conference_call.pdf" download="2019_01_08_GRIP-E_conference_call.pdf">slides</a>
 Apr 2, 2019     | Conference call | n/a        | <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2019_04_02_GRIP-E_conference_call_agenda.pdf" download="2019_04_02_GRIP-E_conference_call_agenda.pdf">agenda</a> <br> <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2019_04_02_GRIP-E_conference_call.pdf" download="2019_04_02_GRIP-E_conference_call.pdf">slides</a>
-May 7, 2019     | Conference call     | n/a           | agenda <br> slides
+May 7, 2019     | Conference call     | n/a           | <a href="https://github.com/julemai/GRIP-E/wiki/meetings/2019_05_07_GRIP-E_conference_call_agenda.pdf" download="2019_05_07_GRIP-E_conference_call_agenda.pdf">agenda</a> <br> slides
 May 15-17, 2019 | GWF Science meeting | Saskatoon, SK | slides   
 Jun 12-13, 2019 | IMPC meeting        | Saskatoon, SK | slides
 
