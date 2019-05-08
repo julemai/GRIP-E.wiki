@@ -16,7 +16,7 @@ Major improvements of all models were achieved by the automatic calibration. All
 | [RAVEN-GR4J-lp](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Mai       | 0.08    | 0.63    | 0.07    | 0.67    |
 | [RAVEN-GR4J-sd](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Tolson    | 0.07    | 0.64    | 0.06    | 0.67    |
 | [LBRM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#large-basin-runoff-model--lbrm) | Fry & Bradley    | 0.41    | 0.66    | 0.57    | 0.72    |
-| [HYPE](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-predictions-for-the-environment--hype-model)          | Awoye & Stadnyk  | 0.37    | 0.50    | 0.36    | 0.46    |
+| [HYPE](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-predictions-for-the-environment--hype-model)          | Awoye & Stadnyk  | pending  | 0.52    | pending  | 0.48    |
 | [VIC](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)           | Shen & Tolson    | 0.22    | 0.38    | 0.37    | 0.43    |
 | [VIC-GRU](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)       | Gharari          | 0.23    | 0.41    | 0.35    | 0.47    |
 | [SWAT](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model)          | Ni & Yuan        | -0.17   | 0.19    | -0.22   | pending |
