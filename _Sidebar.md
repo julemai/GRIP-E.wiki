@@ -9,9 +9,9 @@ Table of contents
 
 - [[Home]]
 - [[Objectives]]
+- [[User Survey]]
 - [[Models and Partners]]
 - [[Datasets]]
 - [[Meetings and Reports]]
 - [[Scripts]]
-- [[User Survey]]
 - [[Results]]
