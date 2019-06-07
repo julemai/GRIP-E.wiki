@@ -47,9 +47,12 @@ We used the modelling domain of Lake Erie as specified by the Great Lakes Aquati
 
 We used the conditioned SRTM Digital Elevation Model (DEM) from <a href="https://hydrosheds.cr.usgs.gov/index.php"> HydroSHEDS</a>. 
 
+### Common dataset (used for all models for Phase 2 and onwards)
 It has a 3'' resolution which corresponds to about 90 m at the equator. Data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00041580200195, 44.99958419799805) [degrees north] and longitudes between (-85.99958038330078,-77.00041961669922) [degrees east].
 
-It also has a 15'' resolution which corresponds to about 500 m at the equator. Data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.381248474121094, 44.23125076293945) [degrees north] and longitudes between (-85.32765197753906,-78.27348327636719) [degrees east].
+### Individual dataset (used for VIC, VIC-GRU, HYPE, GR4J-lp, and GR4J-sd in Phase 0 & 1)
+It also has a 15'' resolution which corresponds to about 500 m at the equator. This dataset is upscaled hydrologically consistent from the 5'' dataset. Hence, they basically count as the same dataset at different resolutions.
+Data are available in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.381248474121094, 44.23125076293945) [degrees north] and longitudes between (-85.32765197753906,-78.27348327636719) [degrees east].
 
 <figure>
     <p align="center">
