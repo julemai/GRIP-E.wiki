@@ -3,9 +3,10 @@ Content:
 2. [Digital elevation model](https://github.com/julemai/GRIP-E/wiki/Datasets#digital-elevation-model)
 3. [Flow direction and accumulation](https://github.com/julemai/GRIP-E/wiki/Datasets#flow-direction-and-accumulation)
 4. [Soil data](https://github.com/julemai/GRIP-E/wiki/Datasets#soil-data)
-5. [Land cover data](https://github.com/julemai/GRIP-E/wiki/Datasets#land-cover-data)
-6. [Meteorologic forcings](https://github.com/julemai/GRIP-E/wiki/Datasets#meteorologic-forcings)
-7. [Data to calibrate and validate models](https://github.com/julemai/GRIP-E/wiki/Datasets#data-to-calibrate-and-validate-models)
+5. [Groundwater table depth](https://github.com/julemai/GRIP-E/wiki/Datasets#groundwater-table-depth-data)
+6. [Land cover data](https://github.com/julemai/GRIP-E/wiki/Datasets#land-cover-data)
+7. [Meteorologic forcings](https://github.com/julemai/GRIP-E/wiki/Datasets#meteorologic-forcings)
+8. [Data to calibrate and validate models](https://github.com/julemai/GRIP-E/wiki/Datasets#data-to-calibrate-and-validate-models)
 
 ## Modelling domain
 
@@ -50,14 +51,14 @@ We used the conditioned SRTM Digital Elevation Model (DEM) from <a href="https:/
 ### Common dataset
 This dataset is used for all models for Phase 2 and onwards.
 
-The HydroSHEDS DEM has a 3'' resolution which corresponds to about 90 m at the equator. Data are available in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00041580200195, 44.99958419799805) [degrees north] and longitudes between (-85.99958038330078,-77.00041961669922) [degrees east].
+The HydroSHEDS DEM has a 3'' resolution which corresponds to about 90 m at the equator. The data can be downloaded [here](https://hydrosheds.cr.usgs.gov/dataavail.php). A documentation can be found [here](https://hydrosheds.cr.usgs.gov/webappcontent/HydroSHEDS_TechDoc_v10.pdf). Data for the Lake Erie Basin are available on GitHub in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00041580200195, 44.99958419799805) [degrees north] and longitudes between (-85.99958038330078,-77.00041961669922) [degrees east].
 
 ### Individual dataset 
 
 This dataset is used for VIC, VIC-GRU, HYPE, GR4J-lp, and GR4J-sd in Phase 0 and 1.
 
 The HydroSHEDS DEM also has a 15'' resolution which corresponds to about 500 m at the equator. This dataset is upscaled hydrologically consistent from the 5'' dataset. Hence, they basically count as the same dataset at different resolutions.
-Data are available in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.381248474121094, 44.23125076293945) [degrees north] and longitudes between (-85.32765197753906,-78.27348327636719) [degrees east].
+Data are available on GitHub in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.381248474121094, 44.23125076293945) [degrees north] and longitudes between (-85.32765197753906,-78.27348327636719) [degrees east].
 
 <figure>
     <p align="center">
@@ -76,13 +77,13 @@ The above mentioned DEM was used to derive the flow direction and accumulation w
 ### Common dataset
 This dataset is used for all models for Phase 2 and onwards.
 
-The 3'' data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00041580200195, 44.99958419799805) [degrees north] and longitudes between (-85.99958038330078,-77.00041961669922) [degrees east].
+The 3'' data for the Lake Erie basin are available on GitHub in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00041580200195, 44.99958419799805) [degrees north] and longitudes between (-85.99958038330078,-77.00041961669922) [degrees east].
 
 ### Individual dataset 
 
 This dataset is used for VIC, VIC-GRU, HYPE, GR4J-lp, and GR4J-sd in Phase 0 and 1.
 
-The 15'' data are available in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.381248474121094, 44.23125076293945) [degrees north] and longitudes between (-85.32765197753906,-78.27348327636719) [degrees east].
+The 15'' data for the Lake Erie Basin are available on GitHub in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.381248474121094, 44.23125076293945) [degrees north] and longitudes between (-85.32765197753906,-78.27348327636719) [degrees east].
 
 <figure>
     <p align="center">
@@ -107,7 +108,7 @@ As a common soil dataset for all models we used the Global Soil Dataset for Eart
 
 This dataset is used for VIC, VIC-GRU, and HYPE in Phase 0 and 1.
 
-These models took the FAO Harmonized World Soil Database (<a href="http://www.fao.org/soils-portal/soil-survey/soil-maps-and-databases/harmonized-world-soil-database-v12/en/">HWSD</a>) v1.2 as our soil database. This data are at a 30'' resolution which corresponds to about 1km at the equator. Data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00416564941406,44.99583435058594) [degrees north] and longitudes between (-85.99583435058594,-77.00416564941406) [degrees east].
+These models took the FAO Harmonized World Soil Database (<a href="http://www.fao.org/soils-portal/soil-survey/soil-maps-and-databases/harmonized-world-soil-database-v12/en/">HWSD</a>) v1.2 as our soil database. This data are at a 30'' resolution which corresponds to about 1km at the equator. Data are available for the Lake Erie Basin on GitHub in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00416564941406,44.99583435058594) [degrees north] and longitudes between (-85.99583435058594,-77.00416564941406) [degrees east].
 
 <figure>
     <p align="center">
@@ -118,6 +119,14 @@ These models took the FAO Harmonized World Soil Database (<a href="http://www.fa
     </figcaption>
     </font>
 </figure>
+
+## Groundwater table depth data
+
+### Common dataset
+
+This dataset is used for all models for Phase 2 and onwards. However, currently only HYPE is using this data.
+
+As the common dataset for groundwater table depths we used the Global patterns of groundwater table depth (30'' ≈ 1 km) distributed by GLOWASIS at Deltares as download [here](https://glowasis.deltares.nl/thredds/catalog/opendap/opendap/Equilibrium_Water_Table/catalog.html). A documentation can be found in a publication by Fan et al. (2013) [here](https://doi.org/10.1126/science.1229881). Provided information are average of observed values at well sites and simulated water table depth at 30'' and 0.25° resolution.
 
 ## Land cover data
 
@@ -131,7 +140,7 @@ As a common landcover dataset for all models we used the NALCMS product includin
 
 This dataset is used for VIC in Phase 0 and 1.
 
-The land cover classes were derived from the MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V006 (MCD12Q1_006) provided by the <a href="https://lpdaac.usgs.gov/news/release-modis-version-6-land-cover-dynamics-data-product/">USGS</a>. This global product has a 500 m resolution. Only the data images of 2016 have been used for the initial land cover parametrization. Data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00264358520508,44.996395111083984) [degrees north] and longitudes between (-85.99735260009766,-77.0043716430664) [degrees east].
+The land cover classes were derived from the MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V006 (MCD12Q1_006) provided by the <a href="https://lpdaac.usgs.gov/news/release-modis-version-6-land-cover-dynamics-data-product/">USGS</a>. This global product has a 500 m resolution. Only the data images of 2016 have been used for the initial land cover parametrization. Data are available for Lake Erie basin on GitHub in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00264358520508,44.996395111083984) [degrees north] and longitudes between (-85.99735260009766,-77.0043716430664) [degrees east].
 
 Hongren Shen (Waterloo) did a rough comparison among the MODIS land cover data set and other similar products, such as  GlobCover 2009, NALCMS 2010, UMD land cover 1990s, and GLAHF 2011-2012. The main reason why he has decided to use MODIS are two as follows:
 1. Acceptable spatial resolutions and it is the latest product, which makes it potentially available if we want to extend our study to the nearest years.
