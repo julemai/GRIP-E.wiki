@@ -47,11 +47,16 @@ We used the modelling domain of Lake Erie as specified by the Great Lakes Aquati
 
 We used the conditioned SRTM Digital Elevation Model (DEM) from <a href="https://hydrosheds.cr.usgs.gov/index.php"> HydroSHEDS</a>. 
 
-### Common dataset (used for all models for Phase 2 and onwards)
-It has a 3'' resolution which corresponds to about 90 m at the equator. Data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00041580200195, 44.99958419799805) [degrees north] and longitudes between (-85.99958038330078,-77.00041961669922) [degrees east].
+### Common dataset
+This dataset is used for all models for Phase 2 and onwards.
 
-### Individual dataset (used for VIC, VIC-GRU, HYPE, GR4J-lp, and GR4J-sd in Phase 0 & 1)
-It also has a 15'' resolution which corresponds to about 500 m at the equator. This dataset is upscaled hydrologically consistent from the 5'' dataset. Hence, they basically count as the same dataset at different resolutions.
+The HydroSHEDS DEM has a 3'' resolution which corresponds to about 90 m at the equator. Data are available in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00041580200195, 44.99958419799805) [degrees north] and longitudes between (-85.99958038330078,-77.00041961669922) [degrees east].
+
+### Individual dataset 
+
+This dataset is used for VIC, VIC-GRU, HYPE, GR4J-lp, and GR4J-sd in Phase 0 and 1.
+
+The HydroSHEDS DEM also has a 15'' resolution which corresponds to about 500 m at the equator. This dataset is upscaled hydrologically consistent from the 5'' dataset. Hence, they basically count as the same dataset at different resolutions.
 Data are available in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.381248474121094, 44.23125076293945) [degrees north] and longitudes between (-85.32765197753906,-78.27348327636719) [degrees east].
 
 <figure>
@@ -66,11 +71,18 @@ Data are available in Esri raster format and NetCDF on a regular lat-lon grid fo
 
 ## Flow direction and accumulation
 
-The DEM was used to derive the flow direction and accumulation using ArcGIS. 
+The above mentioned DEM was used to derive the flow direction and accumulation with ArcGIS. 
+
+### Common dataset
+This dataset is used for all models for Phase 2 and onwards.
 
 The 3'' data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00041580200195, 44.99958419799805) [degrees north] and longitudes between (-85.99958038330078,-77.00041961669922) [degrees east].
 
-The 15'' data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.381248474121094, 44.23125076293945) [degrees north] and longitudes between (-85.32765197753906,-78.27348327636719) [degrees east].
+### Individual dataset 
+
+This dataset is used for VIC, VIC-GRU, HYPE, GR4J-lp, and GR4J-sd in Phase 0 and 1.
+
+The 15'' data are available in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.381248474121094, 44.23125076293945) [degrees north] and longitudes between (-85.32765197753906,-78.27348327636719) [degrees east].
 
 <figure>
     <p align="center">
@@ -85,7 +97,17 @@ The 15'' data are available in ESRI raster format and NetCDF on a regular lat-lo
 
 ## Soil data
 
-We took the FAO Harmonized World Soil Database (<a href="http://www.fao.org/soils-portal/soil-survey/soil-maps-and-databases/harmonized-world-soil-database-v12/en/">HWSD</a>) v1.2 as our soil database. This data are at a 30'' resolution which corresponds to about 1km at the equator. Data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00416564941406,44.99583435058594) [degrees north] and longitudes between (-85.99583435058594,-77.00416564941406) [degrees east].
+### Common dataset
+
+This dataset is used for all models for Phase 2 and onwards.
+
+As a common soil dataset for all models we used the Global Soil Dataset for Earth System Models (GSDE) (30'' ~ 1km) containing 8 layers of soil to a depth of 2.3m. The data can be downloaded [here](http://globalchange.bnu.edu.cn/research/soilw). A publication of this product is available [here](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2013MS000293). It contains also a comparison of the HWSD and GSDE (see Figures 4 to 6).
+
+### Individual dataset
+
+This dataset is used for VIC, VIC-GRU, and HYPE in Phase 0 and 1.
+
+These models took the FAO Harmonized World Soil Database (<a href="http://www.fao.org/soils-portal/soil-survey/soil-maps-and-databases/harmonized-world-soil-database-v12/en/">HWSD</a>) v1.2 as our soil database. This data are at a 30'' resolution which corresponds to about 1km at the equator. Data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00416564941406,44.99583435058594) [degrees north] and longitudes between (-85.99583435058594,-77.00416564941406) [degrees east].
 
 <figure>
     <p align="center">
@@ -98,6 +120,16 @@ We took the FAO Harmonized World Soil Database (<a href="http://www.fao.org/soil
 </figure>
 
 ## Land cover data
+
+### Common dataset
+
+This dataset is used for all models for Phase 2 and onwards.
+
+As a common landcover dataset for all models we used the NALCMS product including 19 land cover classes for North America (30m, Landsat, 2010 from Mexico and Canada, 2011 for U.S.). The data can be downloaded [here](http://www.cec.org/sites/default/files/Atlas/Files/2010nalcms30m/na_landcover_2010_30m.rar) and a documentation can be found [here](http://www.cec.org/tools-and-resources/map-files/land-cover-2010-landsat-30m).
+
+### Individual dataset
+
+This dataset is used for VIC in Phase 0 and 1.
 
 The land cover classes were derived from the MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V006 (MCD12Q1_006) provided by the <a href="https://lpdaac.usgs.gov/news/release-modis-version-6-land-cover-dynamics-data-product/">USGS</a>. This global product has a 500 m resolution. Only the data images of 2016 have been used for the initial land cover parametrization. Data are available in ESRI raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00264358520508,44.996395111083984) [degrees north] and longitudes between (-85.99735260009766,-77.0043716430664) [degrees east].
 
