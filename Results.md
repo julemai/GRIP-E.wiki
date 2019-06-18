@@ -2,8 +2,10 @@ The model inter-comparison for the participating models after phase 1 (post-cali
 
 ### Overview 
 The following table gives an overview over the two phases of the project:
-* Phase 0: default model run
-* Phase 1: automatically calibrated model run
+* Phase 0: default model run over Lake Erie using individual datasets (only meteorology is shared)
+* Phase 1: automatically calibrated model run over Lake Erie using individual datasets (only meteorology is shared)
+* Phase 2: model setup and calibration using common dataset (meteorology and geophysical datasets are shared)
+* Phase 3: model setup over Great Lakes using common dataset (meteorology and geophysical datasets are shared)
 
 and the two objectives of the project:
 * Objective 1: gauges with low-human impact drainage area
