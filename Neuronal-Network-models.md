@@ -5,9 +5,9 @@ Neuronal network models are built by Martin Gauch and Jimmy Lin (both U of Water
 ### Data 
 
 The Input data used mimic the setups of several models:
-1. LBRM: Lumped forcing data (independent variables) and streamflow data at 21 USACE sub-watersheds (dependent variable) ([here](https://github.com/julemai/GRIP-E/tree/master/data/neuronal_network_data/LBRM/))
-2. GR4J-Raven-lp: Lumped forcing data (independent variables) and streamflow data at 46 sub-watersheds draining to streamflow gauges of objectives 1 and 2 (dependent variable) ([here](https://github.com/julemai/GRIP-E/tree/master/data/neuronal_network_data/GR4J-Raven-lp/))
-3. VIC, MESH, etc.: Gridded forcing data (independent variables; sent upon request), sub-basin shape-files (to aggregate forcings to sub-watersheds) and streamflow data at 46 sub-watersheds draining to streamflow gauges of objectives 1 and 2 (dependent variable) ([here](https://github.com/julemai/GRIP-E/tree/master/data/neuronal_network_data/VIC/))
+1. LBRM: Lumped forcing data (independent variables) and streamflow data at 21 USACE sub-watersheds (dependent variable) ([here](https://github.com/julemai/GRIP-E/tree/master/data/neuronal_network_data/1_LBRM/))
+2. GR4J-Raven-lp: Lumped forcing data (independent variables) and streamflow data at 46 sub-watersheds draining to streamflow gauges of objectives 1 and 2 (dependent variable) ([here](https://github.com/julemai/GRIP-E/tree/master/data/neuronal_network_data/2_GR4J-Raven-lp/))
+3. VIC, MESH, etc.: Gridded forcing data (independent variables; sent upon request), sub-basin shape-files (to aggregate forcings to sub-watersheds) and streamflow data at 46 sub-watersheds draining to streamflow gauges of objectives 1 and 2 (dependent variable) ([here](https://github.com/julemai/GRIP-E/tree/master/data/neuronal_network_data/3_VIC/))
 
 ### Literature
 
