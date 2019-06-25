@@ -16,6 +16,7 @@ Some interesting publications on this topic are:
 * Best (2015): _"The Plumbing of Land Surface Models: Benchmarking Model Performance"_ comparing several Land-Surface models demonstrating that regression models outperform all of them (<a href="https://github.com/julemai/GRIP-E/tree/master/literature/ANN/Best_2015_The_Plumbing_of_Land_Surface_Models_Benchmarking_Model_Performance.pdf" download="Best_2015_The_Plumbing_of_Land_Surface_Models_Benchmarking_Model_Performance.pdf">pdf</a>)
 * Papacharalampous & Tyralis (2018): _"Evaluation of random forests and Prophet for daily streamflow forecasting"_
  comparing different ANN methods for streamflow forecasting (<a href="https://github.com/julemai/GRIP-E/tree/master/literature/ANN/Papacharalampous_2018_Evaluation_of_random_forests_and_Prophet_for_daily.pdf" download="Papacharalampous_2018_Evaluation_of_random_forests_and_Prophet_for_daily.pdf">pdf</a>)
+* Shen et al. (2018): _"HESS Opinions: Incubating deep-learning-powered hydrologic science advances as a community"_ Hydrol. Earth Syst. Sci., 22, 5639-5656 (<a href="https://doi.org/10.5194/hess-22-5639-2018">link</a>)
 * Feel free to add...
 
 ### Models
