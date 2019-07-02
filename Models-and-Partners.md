@@ -4,7 +4,7 @@ The participating models are listed below. The partners responsible for setting 
 Model     | Partner         | Institution
 :-------  | :-------------  | :-------- 
 [GEM-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#global-environmental-multi-scale-hydrology---gem-hydro-model) | <a href="mailto:etienne.gaborit@canada.ca">Étienne Gaborit</a> (Setup and Watroute)<br> <a href="mailto:maria.abrahamowicz@canada.ca">Maria Abrahamowicz</a> (SVS) <br> <a href="mailto:dorothy.durnford@canada.ca">Dorothy Durnford</a> (Watroute) <br> <a href="mailto:younglan.shin@canada.ca">Young Lan Shin</a> (Watroute) <br>| ECCC <br> ECCC <br> ECCC <br> ECCC
-[HYPE](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-predictions-for-the-environment--hype-model) | <a href="mailto:Tricia.Stadnyk@umanitoba.ca">Tricia Stadnyk </a> <br> <a href="mailto:Oyemonbade.Awoye@umanitoba.ca">Hervé Awoye </a>    | UManitoba <br> UManitoba 
+[HYPE](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-predictions-for-the-environment--hype-model) | <a href="mailto:tricia.stadnyk@ucalgary.ca">Tricia Stadnyk </a> <br> <a href="mailto:Oyemonbade.Awoye@umanitoba.ca">Hervé Awoye </a>    | UCalgary <br> UManitoba 
 [LBRM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#large-basin-runoff-model--lbrm)      | <a href="mailto:lauren.m.fry@usace.army.mil">Lauren Fry</a><br><a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a><br><a href="mailto:drewgron@umich.edu">Drew Gronewold</a>      | USACE <br> NOAA-GLERL <br> UMichigan
 [MESH-CLASS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | <a href="mailto:amin.haghnegahdar@usask.ca">Amin Haghnegahdar</a><br><a href="mailto:daniel.princz@usask.ca">Daniel Princz</a>            | USask<br>USask       
 [MESH-SVS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | <a href="mailto:etienne.gaborit@canada.ca">Étienne Gaborit</a><br><a href="mailto:daniel.princz@usask.ca">Daniel Princz</a>            | ECCC<br>USask       
@@ -14,6 +14,7 @@ Model     | Partner         | Institution
 [WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#weather-research-and-forecasting-model-hydrological-modeling-system---wrf-hydro-model) | <a href="mailto:drewgron@noaa.gov">Drew Gronewold</a><br><a href="mailto:lread@ucar.edu">Lauren Read</a><br><a href="mailto:katelynw@ucar.edu">Katelyn Fitzgerald</a> | UMichigan <br> NCAR <br> NCAR
 [SWAT](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model) | <a href="mailto:ni.xiaojing@epa.gov">Xiaojing Ni</a><br><a href="mailto:Yuan.Yongping@epa.gov">Yuan Yongping</a>| U.S. EPA<br>U.S. EPA
 [RAVEN](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a>| UWaterloo 
+[Neuronal Network](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#neuronal-network-model) | <a href="mailto:martin.gauch@uwaterloo.ca">Martin Gauch</a><br><a href="mailto:jimmylin@uwaterloo.ca">Jimmy Lin</a><br><a href="mailto:raphael.tang@uwaterloo.ca">Raphael Tang</a><br><a href="mailto:rodrigonogueira@nyu.edu">Rodrigo Nogueira</a>| UWaterloo <br>UWaterloo <br>UWaterloo <br>NYU
 
 The details on the models can be found in the following sections. At least the version and a download link of model source code should be given. The specification of example data to test the model can be given as well.
 
@@ -475,3 +476,39 @@ Notes:
 Notes: 
 * Actual code version used here is not released yet and can be requested from <a href="mailto:jrcraig@uwaterloo.ca">James Craig</a> or via registration for the RAVEN SVN.
 * RAVEN is a modeling framework. It was setup in lumped (lp) and semi-distributed (sd) GR4J mode. Please contact <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a> for details.
+
+## Neuronal Network Model
+
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="https://github.com/julemai/GRIP-E/wiki/Neuronal-Network-models">Webpage link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Version </td>
+        <td align="left"></td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left"></td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left"></td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left"></td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left"></td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left"><a href="mailto:martin.gauch@uwaterloo.ca">Martin Gauch</a> for model setup 
+    </tr>
+</table>
+
+Notes: 
+* None.
