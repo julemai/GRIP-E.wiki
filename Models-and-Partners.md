@@ -513,3 +513,39 @@ Notes:
 
 Notes: 
 * None.
+
+## Noah-MP
+
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="https://ral.ucar.edu/solutions/products/noah-multiparameterization-land-surface-model-noah-mp-lsm">Webpage link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Version </td>
+        <td align="left"></td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left"></td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left"></td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left"></td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left"></td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left"><a href="mailto:mnajafi7@uwo.ca">Mohammad Reza Najafi</a> for general questions<br><a href="mailto:mrahimim@uwo.ca">Melika Rahimim</a> for model setup 
+    </tr>
+</table>
+
+Notes: 
+* None.
