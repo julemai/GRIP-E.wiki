@@ -523,23 +523,23 @@ Notes:
     </tr>
     <tr>
         <td align="left">Version </td>
-        <td align="left"></td>
+        <td align="left">Noah-MP Version 1.6</td>
     </tr>
     <tr>
         <td align="left">Source </td>
-        <td align="left"></td>
+        <td align="left"><a href="https://github.com/julemai/GRIP-E/wiki/data/noah-mp_version_1.6.zip" download="noah-mp_version_1.6.zip">Source code download</a></td>
     </tr>
     <tr>
         <td align="left">Language </td>
-        <td align="left"></td>
+        <td align="left">Mostly Fortran90/95 (minor C)</td>
     </tr>
     <tr>
         <td align="left">Sample data </td>
-        <td align="left"></td>
+        <td align="left"><a href="https://github.com/julemai/GRIP-E/wiki/data/noah-mp_sample_data.zip" download="noah-mp_sample_data.zip">Sample data download</a></td>
     </tr>
     <tr>
         <td align="left">Forcings/ output </td>
-        <td align="left"></td>
+        <td align="left">Input and output in CF-compliant NetCDF format</td>
     </tr>
     <tr>
         <td align="left">Contact </td>
