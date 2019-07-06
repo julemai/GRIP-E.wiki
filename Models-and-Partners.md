@@ -519,7 +519,7 @@ Notes:
 <table align="left">
     <tr>
         <td align="left">Webpage </td>
-        <td align="left"><a href="https://ral.ucar.edu/solutions/products/noah-multiparameterization-land-surface-model-noah-mp-lsm">Webpage link</a></td>
+        <td align="left"><a href="https://ral.ucar.edu/solutions/products/noah-multiparameterization-land-surface-model-noah-mp-lsm">Webpage link (overview and code of 2D driver)<br></a><a href="http://www.jsg.utexas.edu/noah-mp">Webpage link (users' site)</a></td>
     </tr>
     <tr>
         <td align="left">Version </td>
@@ -531,7 +531,7 @@ Notes:
     </tr>
     <tr>
         <td align="left">Language </td>
-        <td align="left">Mostly Fortran90/95 (minor C)</td>
+        <td align="left">Fortran90/95 (small amount C code)</td>
     </tr>
     <tr>
         <td align="left">Sample data </td>
