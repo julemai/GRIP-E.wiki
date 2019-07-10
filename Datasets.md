@@ -12,6 +12,8 @@ Content:
 
 We used the modelling domain of Lake Erie as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org)). It the domain is shown in the figure below. It is a 103,666 km<sup>2</sup> domain including the lake area and 76,352 km<sup>2</sup> excluding all the water bodies.
 
+The shape files for the Great Lakes Basin (incl. Ottawa River and St Lawrence River) were provided by <a href="mailto:frank.seglenieks@canada.ca">Frank Seglenieks</a> (ECCC).
+
 <figure>
     <p align="center">
     <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_lake-erie_cities_rivers.png" width="70%" height="70%" />
