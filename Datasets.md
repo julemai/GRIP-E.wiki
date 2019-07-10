@@ -26,13 +26,16 @@ We used the modelling domain of Lake Erie as specified by the Great Lakes Aquati
 
 <br>There are several shape files available for your convenience [here](https://github.com/julemai/GRIP-E/tree/master/data/shapefiles).
 1. Shapefile of whole modeling domain (1 shape: land and lake together) <br> 
-   <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/1_LEB_boundary_mainland+lake.zip" download="1_LEB_boundary_mainland+lake.zip">data/shapefiles/1_LEB_boundary_mainland+lake.zip</a>
+   Lake Erie: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/1_LEB_boundary_mainland+lake.zip" download="1_LEB_boundary_mainland+lake.zip">data/shapefiles/1_LEB_boundary_mainland+lake.zip</a> <br> 
+   Great Lakes: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/1_GLB_boundary_mainland+lake.zip" download="1_GLB_boundary_mainland+lake.zip">data/shapefiles/1_GLB_boundary_mainland+lake.zip</a>
 2. Shapefile of only land area (2 shapes: land split into US and Canadian portion) <br>
-   <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/2_LEB_boundary_mainland_only.zip" download="2_LEB_boundary_mainland_only.zip">data/shapefiles/2_LEB_boundary_mainland_only.zip</a>
+   Lake Erie: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/2_LEB_boundary_mainland_only.zip" download="2_LEB_boundary_mainland_only.zip">data/shapefiles/2_LEB_boundary_mainland_only.zip</a> <br> 
+   Great Lakes: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/2_GLB_boundary_mainland_only.zip" download="2_GLB_boundary_mainland_only.zip">data/shapefiles/2_GLB_boundary_mainland_only.zip</a>
 3. Shapefile of only lake area (1 shape: Lake Erie and St. Clair combined) <br> 
-   <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/3_LEB_boundary_lake_only.zip" download="3_LEB_boundary_lake_only.zip">data/shapefiles/3_LEB_boundary_lake_only.zip</a>
+   Lake Erie: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/3_LEB_boundary_lake_only.zip" download="3_LEB_boundary_lake_only.zip">data/shapefiles/3_LEB_boundary_lake_only.zip</a> <br> 
+   Great Lakes: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/3_GLB_boundary_lake_only.zip" download="3_GLB_boundary_lake_only.zip">data/shapefiles/3_GLB_boundary_lake_only.zip</a>
 4. Shapefile of subwatersheds (621 shapes: 621 subwatersheds) <br>
-   <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/4_LEB_boundary_subwatershed.zip" download="4_LEB_boundary_subwatershed.zip">data/shapefiles/4_LEB_boundary_subwatershed.zip</a>
+   Lake Erie: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/4_LEB_boundary_subwatershed.zip" download="4_LEB_boundary_subwatershed.zip">data/shapefiles/4_LEB_boundary_subwatershed.zip</a>
 
 <figure>
     <p align="center">
