@@ -49,6 +49,17 @@ The shape files for the Great Lakes Basin (incl. Ottawa River and St Lawrence Ri
     </font>
 </figure>
 
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_great-lakes-st-lawrence.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 3</b>: The visualization of the (a) Lake Erie watershed and (b) the forcing data over Lake Erie watershed as well as for the (c) whole Great Lakes watershed (incl. Ottawa River and St. Lawrence River) and (d) the forcing data over this domain. The forcing data are both precipitation for one point in time (Jan 1, 2012 6pm UTC). See section on [Meteorologic forcings](https://github.com/julemai/GRIP-E/wiki/Datasets#meteorologic-forcings) for details.
+    </figcaption>
+    </font>
+</figure>
+
+
 ## Digital elevation model
 
 We used the conditioned SRTM Digital Elevation Model (DEM) from <a href="https://hydrosheds.cr.usgs.gov/index.php"> HydroSHEDS</a>. 
@@ -70,7 +81,7 @@ Data are available on GitHub in Esri raster format and NetCDF on a regular lat-l
     <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_dem.png" width="50%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 3</b>: The Digital Elevation Model used in this study highlighting the Lake Erie watershed modelling domain.<br>
+    <figcaption width="50%"> <b>Figure 4</b>: The Digital Elevation Model used in this study highlighting the Lake Erie watershed modelling domain.<br>
     </figcaption>
     </font>
 </figure>
@@ -96,7 +107,7 @@ The 15'' data for the Lake Erie Basin are available on GitHub in Esri raster for
     <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_flowacc.png" width="45%" height="45%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 4</b>: The ArcGIS derived flow direction (left) and flow accumulation (right) used in this study highlighting the Lake Erie watershed modelling domain.<br>
+    <figcaption width="50%"> <b>Figure 5</b>: The ArcGIS derived flow direction (left) and flow accumulation (right) used in this study highlighting the Lake Erie watershed modelling domain.<br>
     </figcaption>
     </font>
 </figure>
@@ -120,7 +131,7 @@ These models took the FAO Harmonized World Soil Database (<a href="http://www.fa
     <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_soil.png" width="50%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 5</b>: The soil classes based on the Harmonized World Soil Database are shown highlighting the Lake Erie watershed modelling domain.<br>
+    <figcaption width="50%"> <b>Figure 6</b>: The soil classes based on the Harmonized World Soil Database are shown highlighting the Lake Erie watershed modelling domain.<br>
     </figcaption>
     </font>
 </figure>
@@ -156,7 +167,7 @@ Hongren Shen (Waterloo) did a rough comparison among the MODIS land cover data s
     <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_landcover.png" width="50%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 6</b>: The land cover classes based on a 500m resolved MODIS product.<br>
+    <figcaption width="50%"> <b>Figure 7</b>: The land cover classes based on a 500m resolved MODIS product.<br>
     </figcaption>
     </font>
 </figure>
@@ -187,7 +198,7 @@ The full details of the product are available as a <a href="https://github.com/j
     <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_lake-erie_two_RDRS_variables.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 7</b>: The domain of Lake Erie is cropped from the reforecast dataset provided by ECCC- CMC (Gasset et al., 2017, in prep.). The panel (a) shows the temperature (TT 40m) and panel (b) shows the precipitation (PR0_SFC) of a randomly selected time step (2012-01-01 12:00 UTC noon).<br>
+    <figcaption width="50%"> <b>Figure 8</b>: The domain of Lake Erie is cropped from the reforecast dataset provided by ECCC- CMC (Gasset et al., 2017, in prep.). The panel (a) shows the temperature (TT 40m) and panel (b) shows the precipitation (PR0_SFC) of a randomly selected time step (2012-01-01 12:00 UTC noon).<br>
     </figcaption>
     </font>
 </figure>
@@ -207,7 +218,7 @@ The data are available in the raw data format (<a href="https://github.com/julem
     <img src="https://github.com/julemai/GRIP-E/wiki/images/objective_1_daily_all_gauges.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 8</b>: Daily discharge data for all gauging stations of objective #1 for the period of 2010 to 2014.
+    <figcaption width="50%"> <b>Figure 9</b>: Daily discharge data for all gauging stations of objective #1 for the period of 2010 to 2014.
     </figcaption>
     </font>
 </figure>
@@ -225,7 +236,7 @@ The data are available in the raw data format (<a href="https://github.com/julem
     <img src="https://github.com/julemai/GRIP-E/wiki/images/objective_2_daily_all_gauges.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 9</b>: Daily discharge data for all gauging stations of objective #2 for the period of 2010 to 2014.
+    <figcaption width="50%"> <b>Figure 10</b>: Daily discharge data for all gauging stations of objective #2 for the period of 2010 to 2014.
     </figcaption>
     </font>
 </figure>
@@ -245,7 +256,7 @@ The latter files are all much smaller than the files containing all samples.
     <img src="https://github.com/julemai/GRIP-E/wiki/images/data_monthly_nbs_inflows_samples.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 10</b>: 3000 MCMC samples of posterior distributions of net basin supply (NBS) and inflow to Lake Erie and Lake St. Clair. The monthly data are covering the time period from January 1950 to December 2015.
+    <figcaption width="50%"> <b>Figure 11</b>: 3000 MCMC samples of posterior distributions of net basin supply (NBS) and inflow to Lake Erie and Lake St. Clair. The monthly data are covering the time period from January 1950 to December 2015.
     </figcaption>
     </font>
 </figure>
@@ -255,7 +266,7 @@ The latter files are all much smaller than the files containing all samples.
     <img src="https://github.com/julemai/GRIP-E/wiki/images/data_monthly_nbs_inflows_summary.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 11</b>: The summary statistics (median, 2.5 percentile and 97.5 percentile) of the 3000 MCMC samples of posterior distributions of net basin supply (NBS) and inflow to Lake Erie and Lake St. Clair. The monthly data are covering the time period from January 1950 to December 2015.
+    <figcaption width="50%"> <b>Figure 12</b>: The summary statistics (median, 2.5 percentile and 97.5 percentile) of the 3000 MCMC samples of posterior distributions of net basin supply (NBS) and inflow to Lake Erie and Lake St. Clair. The monthly data are covering the time period from January 1950 to December 2015.
     </figcaption>
     </font>
 </figure>
