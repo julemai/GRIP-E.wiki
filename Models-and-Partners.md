@@ -15,7 +15,7 @@ Model     | Partner         | Institution
 [SWAT](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model) | <a href="mailto:ni.xiaojing@epa.gov">Xiaojing Ni</a><br><a href="mailto:Yuan.Yongping@epa.gov">Yuan Yongping</a>| U.S. EPA<br>U.S. EPA
 [RAVEN](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a>| UWaterloo 
 [Neuronal Network](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#neuronal-network-model) | <a href="mailto:martin.gauch@uwaterloo.ca">Martin Gauch</a><br><a href="mailto:jimmylin@uwaterloo.ca">Jimmy Lin</a><br><a href="mailto:raphael.tang@uwaterloo.ca">Raphael Tang</a><br><a href="mailto:rodrigonogueira@nyu.edu">Rodrigo Nogueira</a>| UWaterloo <br>UWaterloo <br>UWaterloo <br>NYU
-[Noah-MP](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#noah-mp) | <a href="mailto:mnajafi7@uwo.ca">Mohammad Reza Najafi</a><br><a href="mailto:mrahimim@uwo.ca">Melika Rahimim</a>| Western U <br>Western U
+[Noah-MP](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#noah-mp) | <a href="mailto:mnajafi7@uwo.ca">Mohammad Reza Najafi</a><br><a href="mailto:mrahimim@uwo.ca">Melika Rahimimovaghar </a>| Western U <br>Western U
 
 The details on the models can be found in the following sections. At least the version and a download link of model source code should be given. The specification of example data to test the model can be given as well.
 
@@ -543,7 +543,7 @@ Notes:
     </tr>
     <tr>
         <td align="left">Contact </td>
-        <td align="left"><a href="mailto:mnajafi7@uwo.ca">Mohammad Reza Najafi</a> for general questions<br><a href="mailto:mrahimim@uwo.ca">Melika Rahimim</a> for model setup 
+        <td align="left"><a href="mailto:mnajafi7@uwo.ca">Mohammad Reza Najafi</a> for general questions<br><a href="mailto:mrahimim@uwo.ca">Melika Rahimimovaghar </a> for model setup 
     </tr>
 </table>
 
