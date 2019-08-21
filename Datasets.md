@@ -207,9 +207,9 @@ The full details of the product are available as a <a href="https://github.com/j
 
 ### Objective 1: Modelling Every Location of Lake Erie Watershed (naturalized monitoring points)
 
-[Objective #1](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points) used only stations monitoring daily discharge of naturalized watersheds. This is in total 15 Canadian and 13 US American stations (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/gauge_info.csv">gauge info</a>). 
+[Objective #1](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points) used only stations monitoring daily discharge of naturalized watersheds. This is in total 15 Canadian and 13 US American stations (<a href="https://github.com/julemai/GRIP-E/blob/master/data/lake-erie/objective_1/gauge_info.csv">gauge info</a>). 
 
-The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/csv">csv/txt</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/netcdf">NetCDF</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
+The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/lake-erie/objective_1/csv">csv/txt</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/lake-erie/objective_1/netcdf">NetCDF</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
 
 *Julie is currently working on the hourly data*
 
@@ -225,9 +225,9 @@ The data are available in the raw data format (<a href="https://github.com/julem
 
 ### Objective 2: Modelling only inflows to Lake Erie watershed
 
-[Objective #2](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-2-modelling-only-inflows-to-lake-erie-watershed) is focussing only on getting the inflows to Lake Erie correct. Therefore stations of either naturalized or managed watersheds are used. Only the most downstream gauging stations are considered here. This is 10 Canadian and 21 US American stations (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/gauge_info.csv">gauge info</a>).
+[Objective #2](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-2-modelling-only-inflows-to-lake-erie-watershed) is focussing only on getting the inflows to Lake Erie correct. Therefore stations of either naturalized or managed watersheds are used. Only the most downstream gauging stations are considered here. This is 10 Canadian and 21 US American stations (<a href="https://github.com/julemai/GRIP-E/blob/master/data/lake-erie/objective_2/gauge_info.csv">gauge info</a>).
 
-The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/csv">csv/txt</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/netcdf">NetCDF</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
+The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/lake-erie/objective_2/csv">csv/txt</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/lake-erie/objective_2/netcdf">NetCDF</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
 
 *Julie is currently working on the hourly data*
 
@@ -243,7 +243,7 @@ The data are available in the raw data format (<a href="https://github.com/julem
 
 ### Objective 3: Monthly inflows and net basin supplies to Lake Erie and Lake St. Clair
 
-The monthly inflow and net basin supply data were provided by <a href="mailto:joeseph@umich.edu">Joeseph Smith</a> (University of Michigan). They can be found <a href="https://github.com/julemai/GRIP-E/tree/master/data/objective_3"> here</a>. The data are used for modelling [objective #3](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-3-modelling-inflows-and-net-basin-supply-to-lake-erie-and-st-clair). The description of the post processing of the data received from Joeseph can also be found there.
+The monthly inflow and net basin supply data were provided by <a href="mailto:joeseph@umich.edu">Joeseph Smith</a> (University of Michigan). They can be found <a href="https://github.com/julemai/GRIP-E/tree/master/data/lake-erie/objective_3"> here</a>. The data are used for modelling [objective #3](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-3-modelling-inflows-and-net-basin-supply-to-lake-erie-and-st-clair). The description of the post processing of the data received from Joeseph can also be found there.
 
 Two types of data are provided: 
 1. The 3000 individual MCMC samples describing the posterior distribution of the inflows and net basin supply (NBS) and 
