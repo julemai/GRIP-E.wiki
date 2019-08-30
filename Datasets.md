@@ -218,7 +218,7 @@ The data are available in the raw data format (<a href="https://github.com/julem
     <img src="https://github.com/julemai/GRIP-E/wiki/images/lake-erie_objective_1_daily_all_gauges.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 9</b>: Daily discharge data for all gauging stations of objective #1 for the period of 2010 to 2014.
+    <figcaption width="50%"> <b>Figure 9</b>: Daily discharge data for all gauging stations of Lake Erie watershed including Lake St Clair of objective #1 for the period of 2010 to 2014 (GRIP-E study).
     </figcaption>
     </font>
 </figure>
@@ -227,6 +227,16 @@ The data are available in the raw data format (<a href="https://github.com/julem
 [Objective #1](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points) used only stations monitoring daily discharge of naturalized watersheds. This is in total 66 streamflow gauge stations that can be used for model calibration (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/great-lakes/gauge_info.csv">gauge info</a>). Another 33 gauge stations have been saved for validation. The meta-data can be found in the (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/great-lakes/gauge_info.csv">gauge info</a>); the data are not made available yet.
 
 The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/great-lakes/csv">csv/txt</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/great-lakes/netcdf">NetCDF</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/greatlakes_objective_1_daily_all_gauges.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 10</b>: Daily discharge data of 66 streamflow gauge stations within the Great Lakes watershed including Ottawa River for calibration of objective #1 (GRIP-GL study). Only the period of 2010 to 2014 is plotted although data are available for 2000 to 2017. 
+    </figcaption>
+    </font>
+</figure>
 
 ### Objective 2: Modelling only inflows to Lake Erie watershed
 
@@ -249,6 +259,16 @@ The data are available in the raw data format (<a href="https://github.com/julem
 [Objective #2](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-2-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points) used most downstream gauge stations. This is in total 104 streamflow gauge stations that can be used for model calibration (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/great-lakes/gauge_info.csv">gauge info</a>). Another 52 gauge stations have been saved for validation. The meta-data can be found in the (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/great-lakes/gauge_info.csv">gauge info</a>); the data are not made available yet.
 
 The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/great-lakes/csv">csv/txt</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/great-lakes/netcdf">NetCDF</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/greatlakes_objective_2_daily_all_gauges.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 12</b>: Daily discharge data of 104 streamflow gauge stations within the Great Lakes watershed including Ottawa River for calibration of objective #2 (GRIP-GL study). Only the period of 2010 to 2014 is plotted although data are available for 2000 to 2017. 
+    </figcaption>
+    </font>
+</figure>
 
 ### Objective 3: Monthly inflows and net basin supplies
 
