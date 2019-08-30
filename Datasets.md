@@ -230,7 +230,7 @@ The data are available in the raw data format (<a href="https://github.com/julem
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/greatlakes_objective_1_daily_all_gauges.png" width="70%" height="70%" />
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/great-lakes_objective_1_daily_all_gauges.png" width="70%" height="70%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 10</b>: Daily discharge data of 66 streamflow gauge stations within the Great Lakes watershed including Ottawa River for calibration of objective #1 (GRIP-GL study). Only the period of 2010 to 2014 is plotted although data are available for 2000 to 2017. 
@@ -262,7 +262,7 @@ The data are available in the raw data format (<a href="https://github.com/julem
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/greatlakes_objective_2_daily_all_gauges.png" width="70%" height="70%" />
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/great-lakes_objective_2_daily_all_gauges.png" width="70%" height="70%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 12</b>: Daily discharge data of 104 streamflow gauge stations within the Great Lakes watershed including Ottawa River for calibration of objective #2 (GRIP-GL study). Only the period of 2010 to 2014 is plotted although data are available for 2000 to 2017. 
