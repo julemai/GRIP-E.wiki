@@ -8,6 +8,15 @@ domain](https://github.com/julemai/GRIP-E/wiki/Datasets#modelling-domain)
 6. [Land cover data](https://github.com/julemai/GRIP-E/wiki/Datasets#land-cover-data)
 7. [Meteorologic forcings](https://github.com/julemai/GRIP-E/wiki/Datasets#meteorologic-forcings)
 8. [Data to calibrate and validate models](https://github.com/julemai/GRIP-E/wiki/Datasets#data-to-calibrate-and-validate-models)
+   * [Objective 1](#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points): Low-human impact watersheds
+     * [Lake Erie](#lake-erie-domain) domain including Lake St Clair 
+     * [Great Lakes](#great-lakes-domain) domain including Ottawa River
+   * [Objective 2](#objective-2-modelling-only-inflows-to-lake-erie-watershed): Watersheds draining into most downstream gauge stations
+     * [Lake Erie](#lake-erie-domain-1) domain including Lake St Clair 
+     * [Great Lakes](#great-lakes-domain-1) domain including Ottawa River
+   * [Objective 3](#objective-3-monthly-inflows-and-net-basin-supplies): Lake inflows and net basin supply
+     * [Lake Erie](#lake-erie-domain-2) domain including Lake St Clair 
+     * [Great Lakes](#great-lakes-domain-2) domain including Ottawa River
 
 ## Modelling domain
 
