@@ -1,4 +1,4 @@
-A suite of Machine Learning models are built by Martin Gauch and Jimmy Lin (both U of Waterloo).
+A suite of Machine Learning models are built by <a href="mailto:martin.gauch@uwaterloo.ca">Martin Gauch</a> and <a href="mailto:jimmylin@uwaterloo.ca">Jimmy Lin</a> (both U of Waterloo).
 
 ### Data 
 
