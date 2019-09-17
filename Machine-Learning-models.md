@@ -15,11 +15,23 @@ Machine Learning model based on linear regression.
 
 Results for Lake Erie are can be found [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_1/lake-erie/model/ML-LinReg) (objective 1) and [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_2/lake-erie/model/ML-LinReg) (objective 2). 
 
+#### ML-ConvLSTM-wo-LC
+
+Machine Learning model based on Convoluted Long Short Term Memory (ConvLSTM). In this kind of architecture, the model passes the previous hidden state to the next step of the sequence. Therefore holding information on previous data the network has seen before and using it to make decisions. The model is using no land cover information (wo-LC); only meorological forcings are used as independent variables.
+
+Results are pending.
+
 #### ML-ConvLSTM-w-LC
 
 Machine Learning model based on Convoluted Long Short Term Memory (ConvLSTM). In this kind of architecture, the model passes the previous hidden state to the next step of the sequence. Therefore holding information on previous data the network has seen before and using it to make decisions. The model is using besides meteorological forcings also land cover (w-LC) information.
 
 Results for Lake Erie are can be found [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_1/lake-erie/model/ML-ConvLSTM-w-LC) (objective 1) and [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_2/lake-erie/model/ML-ConvLSTM-w-LC) (objective 2). 
+
+#### ML-XGBoost
+
+XGBoost is a sophisticated Machine Learning approach that trains gradient-boosted regression trees (GBRTs). GBRTs iteratively train _K_ regression trees _f<sub>k</sub>_ and generate an overall predictions as the sum of their outputs.
+
+Results are pending.
 
 ### Literature
 
