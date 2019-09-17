@@ -276,7 +276,7 @@ Notes:
     </tr>
     <tr>
         <td align="left">Contact </td>
-        <td align="left"><a href="mailto:juliane.mai@uwaterloo.ca">???</a> for setting up Lake Erie <br> <a href="mailto:daniel.princz@usask.ca">Daniel Princz</a> for code questions</td>
+        <td align="left"><a href="mailto:mohamed.elshamy@usask.ca">Mohamed Elshamy</a> for setting up Lake Erie (CLASS)<br> <a href="mailto:etienne.gaborit@canada.ca">Étienne Gaborit</a> for setting up Lake Erie (SVS)<br> <a href="mailto:daniel.princz@usask.ca">Daniel Princz</a> for code questions</td>
     </tr>
 </table>
 
