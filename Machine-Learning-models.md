@@ -1,5 +1,3 @@
-## Machine Learning models
-
 A suite of Machine Learning models are built by Martin Gauch and Jimmy Lin (both U of Waterloo).
 
 ### Data 
