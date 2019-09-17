@@ -478,7 +478,7 @@ Notes:
 * Actual code version used here is not released yet and can be requested from <a href="mailto:jrcraig@uwaterloo.ca">James Craig</a> or via registration for the RAVEN SVN.
 * RAVEN is a modeling framework. It was setup in lumped (lp) and semi-distributed (sd) GR4J mode. Please contact <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a> for details.
 
-## Neuronal Network Model
+## Machine Learning Models
 
 <table align="left">
     <tr>
