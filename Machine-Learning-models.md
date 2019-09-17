@@ -17,13 +17,13 @@ Results for Lake Erie are can be found [here](https://github.com/julemai/GRIP-E/
 
 #### ML-ConvLSTM-wo-LC
 
-Machine Learning model based on Convoluted Long Short Term Memory (ConvLSTM). In this kind of architecture, the model passes the previous hidden state to the next step of the sequence. Therefore holding information on previous data the network has seen before and using it to make decisions. The model is using no land cover information (wo-LC); only meorological forcings are used as independent variables.
+Machine Learning model based on Convolutional Long Short Term Memory (ConvLSTM). In this kind of architecture, the model passes the previous hidden state to the next step of the sequence. Therefore holding information on previous data the network has seen before and using it to make decisions. The model is using no land cover information (wo-LC); only meteorological forcings are used as independent variables.
 
 Results are pending.
 
 #### ML-ConvLSTM-w-LC
 
-Machine Learning model based on Convoluted Long Short Term Memory (ConvLSTM). In this kind of architecture, the model passes the previous hidden state to the next step of the sequence. Therefore holding information on previous data the network has seen before and using it to make decisions. The model is using besides meteorological forcings also land cover (w-LC) information.
+Machine Learning model based on Convolutional Long Short Term Memory (ConvLSTM). In this kind of architecture, the model passes the previous hidden state to the next step of the sequence. Therefore holding information on previous data the network has seen before and using it to make decisions. The model is using besides meteorological forcings also land cover (w-LC) information.
 
 Results for Lake Erie are can be found [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_1/lake-erie/model/ML-ConvLSTM-w-LC) (objective 1) and [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_2/lake-erie/model/ML-ConvLSTM-w-LC) (objective 2). 
 
