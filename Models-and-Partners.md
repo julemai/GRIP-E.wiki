@@ -483,7 +483,7 @@ Notes:
 <table align="left">
     <tr>
         <td align="left">Webpage </td>
-        <td align="left"><a href="https://github.com/julemai/GRIP-E/wiki/Neuronal-Network-models">Webpage link</a></td>
+        <td align="left"><a href="https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models">Webpage link</a></td>
     </tr>
     <tr>
         <td align="left">Version </td>
