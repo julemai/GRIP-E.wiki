@@ -1,6 +1,6 @@
-## Neuronal Network models
+## Machine Learning models
 
-Neuronal network models are built by Martin Gauch and Jimmy Lin (both U of Waterloo).
+A suite of Machine Learning models are built by Martin Gauch and Jimmy Lin (both U of Waterloo).
 
 ### Data 
 
@@ -21,8 +21,14 @@ Some interesting publications on this topic are:
 
 ### Models
 
-Martin, feel free to fill in some information here...
+#### ML-LinReg
 
-### Results
+Machine Learning model based on Linear regression. 
 
-Martin, feel free to add some results here...
+Results for Lake Erie are can be found [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_1/lake-erie/model/ML-LinReg) (objective 1) and [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_2/lake-erie/model/ML-LinReg) (objective 2). 
+
+#### ML-ConvLSTM-w-LC
+
+Machine Learning model based on Convoluted Long Short Term Memory (ConvLSTM). In this kind of architecture, the model passes the previous hidden state to the next step of the sequence. Therefore holding information on previous data the network has seen before and using it to make decisions. The model is using besides meteorological forcings also land cover (w-LC) information.
+
+Results for Lake Erie are can be found [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_1/lake-erie/model/ML-ConvLSTM-w-LC) (objective 1) and [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_2/lake-erie/model/ML-ConvLSTM-w-LC) (objective 2). 
