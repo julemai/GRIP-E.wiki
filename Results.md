@@ -23,7 +23,7 @@ Major improvements of all models were achieved by the automatic calibration. All
 | [VIC-GRU](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)       | Gharari          | 0.23    | 0.41    | 0.35    | 0.47    |
 | [SWAT](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model)          | Ni & Yuan        | -0.17   | 0.19    | -0.22   | pending |
 | [GEM-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#global-environmental-multi-scale-hydrology---gem-hydro-model) | Gaborit          | 0.30    | 0.30    | 0.30    | 0.34    |
-| [MESH-CLASS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)    | Princz & Haghn.  | 0.01    | pending | 0.00    | pending |
+| [MESH-CLASS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)    | Elshamy & Princz  | -0.05    | pending | 0.16    | pending |
 | [MESH-SVS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | Princz & Gaborit | 0.28    | 0.38    | 0.25    | 0.39    |
 | [WATFLOOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#watflood-model)      | Seglenieks       | -1.09   | 0.33    | -0.50   | 0.32    |
 | [WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#weather-research-and-forecasting-model-hydrological-modeling-system---wrf-hydro-model)     | Read & Gronewold | pending | pending | pending | pending |
