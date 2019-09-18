@@ -21,7 +21,7 @@ Major improvements of all models were achieved by the automatic calibration. All
 | [HYPE](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-predictions-for-the-environment--hype-model)          | Awoye & Stadnyk  | 0.08  | 0.52    | 0.08  | 0.48    |
 | [VIC](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)           | Shen & Tolson    | 0.22    | 0.41    | 0.37    | 0.43    |
 | [VIC-GRU](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)       | Gharari          | 0.23    | 0.41    | 0.35    | 0.47    |
-| [SWAT](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model)          | Ni & Yuan        | -0.17   | 0.19    | -0.22   | pending |
+| [SWAT](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model)          | Ni & Yuan        | -0.17   | 0.19    | -0.22   | n/a |
 | [GEM-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#global-environmental-multi-scale-hydrology---gem-hydro-model) | Gaborit          | 0.30    | 0.30    | 0.30    | 0.34    |
 | [MESH-CLASS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)    | Elshamy & Princz  | -0.05    | pending | 0.16    | pending |
 | [MESH-SVS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | Princz & Gaborit | 0.28    | 0.38    | 0.25    | 0.39    |
