@@ -19,7 +19,7 @@ Results for Lake Erie are can be found [here](https://github.com/julemai/GRIP-E/
 
 Machine Learning model based on Convolutional Long Short Term Memory (ConvLSTM). In this kind of architecture, the model passes the previous hidden state to the next step of the sequence. Therefore holding information on previous data the network has seen before and using it to make decisions. The model is only using meteorological forcings as independent variables.
 
-Results are pending.
+Results for Lake Erie are can be found [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_1/lake-erie/model/ML-ConvLSTM) (objective 1) and [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_2/lake-erie/model/ML-ConvLSTM) (objective 2). 
 
 #### ML-ConvLSTM-DEM
 
@@ -52,7 +52,7 @@ An overview of the performance of all models is shown in the following table. Al
 | Model | Lead | Obj. 1 <br> Phase 0 | Obj. 1 <br> Phase 1 | Obj. 2 <br> Phase 0 | Obj. 2 <br> Phase 1 |
 | :------------ | :--------------- | ------: | ------: | ------: | ------: |
 | [ML-LinReg](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-linreg) | Gauch | n/a | 0.46 | n/a | 0.50    |
-| [ML-ConvLSTM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm) | Gauch | n/a | ?? | n/a | ?? |
+| [ML-ConvLSTM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm) | Gauch | n/a | 0.67 | n/a | 0.67 |
 | [ML-ConvLSTM<br>with DEM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-dem) | Gauch | n/a | 0.67 | n/a | 0.68 |
 | [ML-ConvLSTM<br>with LC](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-lc) | Gauch | n/a | 0.64 | n/a | 0.65 |
 | [ML-ConvLSTM<br>with LC+DEM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-lc-dem) | Gauch | n/a | 0.66 | n/a | 0.69 |
