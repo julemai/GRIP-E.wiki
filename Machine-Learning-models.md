@@ -52,6 +52,10 @@ An overview of the performance of all models is shown in the following table. Al
 | Model | Lead | Obj. 1 <br> Phase 0 | Obj. 1 <br> Phase 1 | Obj. 2 <br> Phase 0 | Obj. 2 <br> Phase 1 |
 | :------------ | :--------------- | ------: | ------: | ------: | ------: |
 | [ML-LinReg](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-linreg) | Gauch | n/a | 0.46 | n/a | 0.50    |
+| [ML-ConvLSTM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm) | Gauch | n/a | ?? | n/a | ?? |
+| [ML-ConvLSTM-DEM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-dem) | Gauch | n/a | ?? | n/a | ?? |
+| [ML-ConvLSTM-LC](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-lc) | Gauch | n/a | ?? | n/a | ?? |
+| [ML-ConvLSTM-LC-DEM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-lc-dem) | Gauch | n/a | ?? | n/a | ?? |
 | [ML-XGBoost](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-xgboost) | Gauch | n/a | 0.70 | n/a | 0.71 |
 
 ### Literature
