@@ -47,7 +47,7 @@ Results for Lake Erie are can be found [here](https://github.com/julemai/GRIP-E/
 
 ### Results
 
-An overview of the performance of all models is shown in the following table. All models are setup for Lake Erie following the requirements for phase 1.
+An overview of the performance of all models is shown in the following table. All models are setup for Lake Erie following the requirements for phase 1. The models are trained on 2010 to 2012. 2013 and 2014 were NOT used for calibration of the Machine Learning models. 
 
 | Model | Lead | Obj. 1 <br> Phase 0 | Obj. 1 <br> Phase 1 | Obj. 2 <br> Phase 0 | Obj. 2 <br> Phase 1 |
 | :------------ | :--------------- | ------: | ------: | ------: | ------: |
