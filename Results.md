@@ -27,6 +27,12 @@ Major improvements of all models were achieved by the automatic calibration. All
 | [MESH-SVS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | Princz & Gaborit | 0.28    | 0.38    | 0.25    | 0.39    |
 | [WATFLOOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#watflood-model)      | Seglenieks       | -1.09   | 0.33    | -0.50   | 0.32    |
 | [WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#weather-research-and-forecasting-model-hydrological-modeling-system---wrf-hydro-model)     | Read & Gronewold | pending | pending | pending | pending |
+| [ML-LinReg](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-linreg) | Gauch | n/a | 0.46 | n/a | 0.50    |
+| [ML-ConvLSTM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm) | Gauch | n/a | ?? | n/a | ?? |
+| [ML-ConvLSTM-DEM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-dem) | Gauch | n/a | ?? | n/a | ?? |
+| [ML-ConvLSTM-LC](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-lc) | Gauch | n/a | ?? | n/a | ?? |
+| [ML-ConvLSTM-LC-DEM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-lc-dem) | Gauch | n/a | ?? | n/a | ?? |
+| [ML-XGBoost](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-xgboost) | Gauch | n/a | 0.70 | n/a | 0.71 |
 
 ### Results for Objective 1 After Calibration
 For **objective 1** stations ([definition](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points)), models such as VIC, VIC-GRU, SWAT, GEM-Hydro, MESH-SVS, and WATFLOOD have consistently problems to simulate 6 stations. The models that do individual calibrations for each station (GR4J and LBRM) do not suffer from this and have a median performance of NSE > 0.6. SWAT seems to have problems to model almost all US stations (gauge names starting with '04').
