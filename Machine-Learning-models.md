@@ -66,4 +66,5 @@ Some interesting publications on this topic are:
 * Papacharalampous & Tyralis (2018): _"Evaluation of random forests and Prophet for daily streamflow forecasting"_
  comparing different ANN methods for streamflow forecasting (<a href="https://github.com/julemai/GRIP-E/tree/master/literature/ANN/Papacharalampous_2018_Evaluation_of_random_forests_and_Prophet_for_daily.pdf" download="Papacharalampous_2018_Evaluation_of_random_forests_and_Prophet_for_daily.pdf">pdf</a>)
 * Shen et al. (2018): _"HESS Opinions: Incubating deep-learning-powered hydrologic science advances as a community"_ Hydrol. Earth Syst. Sci., 22, 5639-5656 (<a href="https://github.com/julemai/GRIP-E/tree/master/literature/ANN/Shen_2018_Incubating_deep-learning-powered_hydrologic_science_advances_as_a_community.pdf" download="Shen_2018_Incubating_deep-learning-powered_hydrologic_science_advances_as_a_community.pdf">pdf</a>)
+* Kratzert et al. (2019): _"Benchmarking a Catchment-Aware Long Short-Term Memory Network (LSTM) for Large-Scale Hydrological Modeling"_ submitted to Hydrol. Earth Syst. Sci. Discussions
 * Feel free to add...
