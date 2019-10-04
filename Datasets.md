@@ -59,6 +59,9 @@ The shape files for the Great Lakes Basin (incl. Ottawa River and St Lawrence Ri
     </font>
 </figure>
 
+<div class="paragraph"><p><br>
+<br></p></div>
+
 <figure>
     <p align="center">
     <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_great-lakes-st-lawrence.png" width="70%" height="70%" />
