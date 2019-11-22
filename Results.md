@@ -27,6 +27,7 @@ Major improvements of all models were achieved by the automatic calibration. All
 | [MESH-SVS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | Princz & Gaborit | 0.28    | 0.38    | 0.25    | 0.39    |
 | [WATFLOOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#watflood-model)      | Seglenieks       | -1.09   | 0.33    | -0.50   | 0.32    |
 | [WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#weather-research-and-forecasting-model-hydrological-modeling-system---wrf-hydro-model)     | Read & Gronewold | pending | pending | pending | pending |
+| [Noah-MP](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#noah-mp)  | Rahimimovaghar & Najafi | pending | pending | pending | pending |
 | [ML-LinReg](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-linreg) | Gauch | n/a | 0.46 | n/a | 0.50    |
 | [ML-ConvLSTM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm) | Gauch | n/a | 0.67 | n/a | 0.67 |
 | [ML-ConvLSTM<br>with DEM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-dem) | Gauch | n/a | 0.67 | n/a | 0.68 |
