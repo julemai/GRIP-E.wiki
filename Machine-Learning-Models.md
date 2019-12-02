@@ -39,9 +39,12 @@ Results for Lake Erie can be found [here](https://github.com/julemai/GRIP-E/tree
 
 #### Great Lakes
 
-##### ML-EA-LSTM
+##### ML-LSTM
+In this kind of architecture, the model passes the previous hidden state to the next step of the sequence, "remembering" information on data the network has seen before and using it to make decisions. The model is using meteorological forcings and static catchment attributes (`["Area2", "Lat_outlet", "Lon_outlet", "RivSlope", "Rivlen","BasinSlope", "BkfWidth", "BkfDepth", "MeanElev", "FloodP_n", "Q_Mean", "Ch_n", "Perim_m"]`) as independent variables.
 1. **EA-LSTM**<a name="ml-ealstm-gl"></a>
-Machine Learning model derived from a Long Short Term Memory (LSTM), as described in [Kratzert et al. (2019)](https://arxiv.org/pdf/1907.08456). In this kind of architecture, the model passes the previous hidden state to the next step of the sequence, "remembering" information on data the network has seen before and using it to make decisions. The model is using meteorological forcings and static catchment attributes (`["Area2", "Lat_outlet", "Lon_outlet", "RivSlope", "Rivlen","BasinSlope", "BkfWidth", "BkfDepth", "MeanElev", "FloodP_n", "Q_Mean", "Ch_n", "Perim_m"]`) as independent variables.
+Machine Learning model derived from a Long Short Term Memory (LSTM), as described in [Kratzert et al. (2019)](https://arxiv.org/pdf/1907.08456).
+2. **LSTM**<a name="ml-lstm-gl"></a>
+Traditional LSTM model. The static catchment attributes are concatenated to each daily forcing step.
 
 ### Results
 
