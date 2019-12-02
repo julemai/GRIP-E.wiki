@@ -39,7 +39,7 @@ Results for Lake Erie can be found [here](https://github.com/julemai/GRIP-E/tree
 
 #### Great Lakes
 
-##### ML-LSTM-GL
+##### ML-EA-LSTM
 1. **EA-LSTM**<a name="ml-ealstm-gl"></a>
 Machine Learning model derived from a Long Short Term Memory (LSTM), as described in [Kratzert et al. (2019)](https://arxiv.org/pdf/1907.08456). In this kind of architecture, the model passes the previous hidden state to the next step of the sequence, "remembering" information on data the network has seen before and using it to make decisions. The model is using meteorological forcings and static catchment attributes (`["Area2", "Lat_outlet", "Lon_outlet", "RivSlope", "Rivlen","BasinSlope", "BkfWidth", "BkfDepth", "MeanElev", "FloodP_n", "Q_Mean", "Ch_n", "Perim_m"]`) as independent variables.
 
@@ -56,6 +56,13 @@ An overview of the performance of all models is shown in the following table. Al
 | [ML-ConvLSTM<br>with LC](#ml-convlstm-lc-erie) | Gauch | n/a | 0.64 | n/a | 0.65 |
 | [ML-ConvLSTM<br>with LC+DEM](#ml-convlstm-lc-dem-erie) | Gauch | n/a | 0.66 | n/a | 0.69 |
 | [ML-XGBoost](#ml-xgboost-erie) | Gauch | n/a | 0.70 | n/a | 0.71 |
+
+#### Great Lakes
+
+| Model | Lead | Obj. 1 <br> Calibr. | Obj. 1 <br> Valid. (temp.) | Obj. 1 <br> Valid. (spat.) | Obj. 2 <br> Calibr. | Obj. 2 <br> Valid. (temp.) | Obj. 2 <br> Valid. (spat.) |
+| :------------ | :--------------- | ------: | ------: | ------: | ------: | ------: | ------: |
+| [ML-EA-LSTM](#ml-ea-lstm) | Gauch | ?? | ?? | ?? | ?? | ?? | ?? |
+
 
 ### Literature
 
