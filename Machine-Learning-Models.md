@@ -19,16 +19,16 @@ Results for Lake Erie can be found [here](https://github.com/julemai/GRIP-E/tree
 
 Machine Learning model based on Convolutional Long Short Term Memory (ConvLSTM). In this kind of architecture, the model passes the previous hidden state to the next step of the sequence. Therefore holding information on previous data the network has seen before and using it to make decisions. The model is using meteorological forcings as independent variables.
 
-1. **Not using DEM or Land Cover data**:<a name="ml-convlstm"></a>
+1. **Not using DEM or Land Cover data**:<a name="ml-convlstm-none-erie"></a>
 Results for Lake Erie can be found [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_1/lake-erie/model/ML-ConvLSTM) (objective 1) and [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_2/lake-erie/model/ML-ConvLSTM) (objective 2). 
 
-2. **Using Digital Elevation Model (DEM) data** as independent variables:<a name="ml-convlstm-dem"></a>
+2. **Using Digital Elevation Model (DEM) data** as independent variables:<a name="ml-convlstm-dem-erie"></a>
 Results for Lake Erie can be found [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_1/lake-erie/model/ML-ConvLSTM-DEM) (objective 1) and [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_2/lake-erie/model/ML-ConvLSTM-DEM) (objective 2). 
 
-3. **Using Land Cover data** as independent variables:<a name="ml-convlstm-lc"></a>
+3. **Using Land Cover data** as independent variables:<a name="ml-convlstm-lc-erie"></a>
 Results for Lake Erie can be found [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_1/lake-erie/model/ML-ConvLSTM-LC) (objective 1) and [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_2/lake-erie/model/ML-ConvLSTM-LC) (objective 2). 
 
-4. **Using Digital Elevation Model (DEM) and Land Cover data** as independent variables:<a name="ml-convlstm-lc-dem"></a>
+4. **Using Digital Elevation Model (DEM) and Land Cover data** as independent variables:<a name="ml-convlstm-lc-dem-erie"></a>
 Results for Lake Erie can be found [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_1/lake-erie/model/ML-ConvLSTM-LC-DEM) (objective 1) and [here](https://github.com/julemai/GRIP-E/tree/master/data/objective_2/lake-erie/model/ML-ConvLSTM-LC-DEM) (objective 2). 
 
 ##### ML-XGBoost-Erie
@@ -46,16 +46,16 @@ Machine Learning model derived from a Long Short Term Memory (LSTM), as describe
 ### Results
 
 #### Lake Erie
-An overview of the performance of all models is shown in the following table. All models are setup for Lake Erie following the requirements for phase 1. The models are trained on 2010 to 2012. 2013 and 2014 were NOT used for calibration of the Machine Learning models. 
+An overview of the performance of all models is shown in the following table. All models are set up for Lake Erie following the requirements for phase 1. The models are trained on 2010 to 2012. 2013 and 2014 were NOT used for calibration of the Machine Learning models. 
 
 | Model | Lead | Obj. 1 <br> Phase 0 | Obj. 1 <br> Phase 1 | Obj. 2 <br> Phase 0 | Obj. 2 <br> Phase 1 |
 | :------------ | :--------------- | ------: | ------: | ------: | ------: |
-| [ML-LinReg](#ml-linreg) | Gauch | n/a | 0.46 | n/a | 0.50    |
-| [ML-ConvLSTM](#ml-convlstm) | Gauch | n/a | 0.67 | n/a | 0.67 |
-| [ML-ConvLSTM<br>with DEM](#ml-convlstm-dem) | Gauch | n/a | 0.67 | n/a | 0.68 |
-| [ML-ConvLSTM<br>with LC](#ml-convlstm-lc) | Gauch | n/a | 0.64 | n/a | 0.65 |
-| [ML-ConvLSTM<br>with LC+DEM](#ml-convlstm-lc-dem) | Gauch | n/a | 0.66 | n/a | 0.69 |
-| [ML-XGBoost](#ml-xgboost) | Gauch | n/a | 0.70 | n/a | 0.71 |
+| [ML-LinReg](#ml-linreg-erie) | Gauch | n/a | 0.46 | n/a | 0.50    |
+| [ML-ConvLSTM](#ml-convlstm-none-erie) | Gauch | n/a | 0.67 | n/a | 0.67 |
+| [ML-ConvLSTM<br>with DEM](#ml-convlstm-dem-erie) | Gauch | n/a | 0.67 | n/a | 0.68 |
+| [ML-ConvLSTM<br>with LC](#ml-convlstm-lc-erie) | Gauch | n/a | 0.64 | n/a | 0.65 |
+| [ML-ConvLSTM<br>with LC+DEM](#ml-convlstm-lc-dem-erie) | Gauch | n/a | 0.66 | n/a | 0.69 |
+| [ML-XGBoost](#ml-xgboost-erie) | Gauch | n/a | 0.70 | n/a | 0.71 |
 
 ### Literature
 
