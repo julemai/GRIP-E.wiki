@@ -44,7 +44,11 @@ In this kind of architecture, the model passes the previous hidden state to the 
 1. **EA-LSTM**<a name="ml-ealstm-gl"></a>
 Machine Learning model derived from a Long Short Term Memory (LSTM), as described in [Kratzert et al. (2019)](https://arxiv.org/pdf/1907.08456).
 2. **LSTM**<a name="ml-lstm-gl"></a>
-Traditional LSTM model. The static catchment attributes are concatenated to each daily forcing step.
+Vanilla LSTM model. The static catchment attributes are concatenated to each daily forcing step.
+
+##### ML-XGBoost-GL
+XGBoost is a sophisticated Machine Learning approach that trains gradient-boosted regression trees (GBRTs). GBRTs iteratively train _K_ regression trees _f<sub>k</sub>_ and generate an overall predictions as the sum of their outputs. This model uses lumped forcings and and static catchment attributes (`["Area2", "Lat_outlet", "Lon_outlet", "RivSlope", "Rivlen","BasinSlope", "BkfWidth", "BkfDepth", "MeanElev", "FloodP_n", "Q_Mean", "Ch_n", "Perim_m"]`) as independent variables.
+
 
 ### Results
 
