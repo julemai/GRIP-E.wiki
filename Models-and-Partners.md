@@ -13,7 +13,7 @@ Model     | Partner         | Institution
 [WATFLOOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#watflood-model) | <a href="mailto:frank.seglenieks@canada.ca">Frank Seglenieks</a> | ECCC
 [WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#weather-research-and-forecasting-model-hydrological-modeling-system---wrf-hydro-model) | <a href="mailto:drewgron@noaa.gov">Drew Gronewold</a><br><a href="mailto:lread@ucar.edu">Lauren Read</a><br><a href="mailto:katelynw@ucar.edu">Katelyn Fitzgerald</a> | UMichigan <br> NCAR <br> NCAR
 [SWAT](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model) | <a href="mailto:ni.xiaojing@epa.gov">Xiaojing Ni</a><br><a href="mailto:Yuan.Yongping@epa.gov">Yuan Yongping</a>| U.S. EPA<br>U.S. EPA
-[RAVEN](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a>| UWaterloo 
+[GR4J-Raven](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a>| UWaterloo 
 [Machine Learning](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#machine-learning-models) | <a href="mailto:martin.gauch@uwaterloo.ca">Martin Gauch</a><br><a href="mailto:jimmylin@uwaterloo.ca">Jimmy Lin</a><br><a href="mailto:raphael.tang@uwaterloo.ca">Raphael Tang</a><br><a href="mailto:rodrigonogueira@nyu.edu">Rodrigo Nogueira</a>| UWaterloo <br>UWaterloo <br>UWaterloo <br>NYU
 [Noah-MP](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#noah-mp) | <a href="mailto:mnajafi7@uwo.ca">Mohammad Reza Najafi</a><br><a href="mailto:mrahimim@uwo.ca">Melika Rahimimovaghar </a>| UWO <br>UWO
 
