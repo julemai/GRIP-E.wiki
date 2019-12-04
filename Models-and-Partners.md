@@ -551,3 +551,79 @@ Notes:
 
 Notes: 
 * None.
+
+## mHM-local
+
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="www.ufz.de/mhm">Webpage link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Version </td>
+        <td align="left">Version 5.10</td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left"><a href="https://git.ufz.de/mhm/mhm">Git access</a></td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left">Fortran90 and beyond</td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left"><a href="https://git.ufz.de/mhm/mhm/tree/develop/test_domain">Sample data on Git</a></td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left">Input in NetCDF format, Output in NetCDF or ASCII</td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left"><a href="mailto:mhm-developers@ufz.de">mHM developers</a> for general questions<br><a href="mailto:mmmcleod@edu.uwaterloo.ca">Meghan McLeod</a> for model setup 
+    </tr>
+</table>
+
+Notes: 
+* mHM operates on grid cells and is using a Muskingum routing.
+* it uses additional geology/lithology dataset for baseflow generation 
+(<a href="https://www.geo.uni-hamburg.de/en/geologie/forschung/geochemie/glim.html">GLIM</a>).
+
+## mHM-global
+
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="www.ufz.de/mhm">Webpage link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Version </td>
+        <td align="left">Version 5.10</td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left"><a href="https://git.ufz.de/mhm/mhm">Git access</a></td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left">Fortran90 and beyond</td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left"><a href="https://git.ufz.de/mhm/mhm/tree/develop/test_domain">Sample data on Git</a></td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left">Input in NetCDF format, Output in NetCDF or ASCII</td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left"><a href="mailto:mhm-developers@ufz.de">mHM developers</a> for general questions<br><a href="mailto:oldrich.rakovec@ufz.de">Oldrich Rakovec</a> for model setup 
+    </tr>
+</table>
+
+Notes: 
+* mHM operates on grid cells and is using a Muskingum routing.
+* it uses additional geology/lithology dataset for baseflow generation 
+(<a href="https://www.geo.uni-hamburg.de/en/geologie/forschung/geochemie/glim.html">GLIM</a>).
