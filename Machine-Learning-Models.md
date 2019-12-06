@@ -68,8 +68,8 @@ An overview of the performance of all models is shown in the following table. Al
 
 | Model | Lead | Obj. 1 <br> Calibr. | Obj. 1 <br> Valid. (temp.) | Obj. 1 <br> Valid. (spat.) | Obj. 2 <br> Calibr. | Obj. 2 <br> Valid. (temp.) | Obj. 2 <br> Valid. (spat.) |
 | :-------------------------- | :---- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [ML-EA-LSTM](#ml-ealstm-gl) | Gauch | 0.82 | 0.56 | 0.53 | 0.82 | 0.53 | 0.37 |
-| [ML-LSTM](#ml-lstm-gl)      | Gauch | 0.87 | 0.55 | 0.54 | 0.87 | 0.53 | 0.35 |
+| [ML-EA-LSTM](#ml-ealstm-gl) | Gauch | 0.86 | 0.58 | 0.51 | 0.84 | 0.55 | 0.36 |
+| [ML-LSTM](#ml-lstm-gl)      | Gauch | 0.89 | 0.56 | 0.49 | 0.88 | 0.55 | 0.37 |
 | [ML-XGBoost](#ml-xgboost)   | Gauch | 0.43 | 0.40 | 0.37 | 0.39 | 0.34 | 0.27 |
 
 
