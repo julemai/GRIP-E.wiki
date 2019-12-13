@@ -67,7 +67,7 @@ The shape files for the Great Lakes Basin (incl. Ottawa River and St Lawrence Ri
     <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_great-lakes-st-lawrence_rdrs.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 3</b>: The visualization of the (a) Lake Erie watershed and (b) the forcing data over Lake Erie watershed as well as for the (c) whole Great Lakes watershed (incl. Ottawa River and St. Lawrence River) and (d) the forcing data over this domain. The forcing data are both precipitation for one point in time (Jan 1, 2012 6pm UTC). See section on "Meteorologic forcings" for details.
+    <figcaption width="50%"> <b>Figure 3</b>: The visualization of the (a) Lake Erie watershed and (b) the forcing data over Lake Erie watershed as well as for the (c) whole Great Lakes watershed (incl. Ottawa River) and (d) the forcing data over this domain. The forcing data are both precipitation for one point in time (Jan 1, 2012 6pm UTC). See section on "Meteorologic forcings" for details.
     </figcaption>
     </font>
 </figure>
