@@ -56,7 +56,7 @@ For **objective 2** ([definition](https://github.com/julemai/GRIP-E/wiki/Objecti
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/compare_models_phase_1_objective_1_lake-erie_2011-01-01_2014-12-31_NSE.png" width="90%" height="90%" />
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/compare_models_phase_1_objective_2_lake-erie_2011-01-01_2014-12-31_NSE.png" width="90%" height="90%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 2</b>: The performance of the participating models for each gauge station of objective 2 is shown as coloured tiles. The colour indicated the Nash-Sutcliffe efficiency (NSE) per gauge and model while the median NSE over all 31 gauge stations of objective 2 is displayed on the right. The black horizontal lines separate i) Machine Learning models from ii) models that are calibrated at each individual streamflow gauge from iii) models that are calibrated over the entire domain calibrating all streamflow gauges simultaneously.
