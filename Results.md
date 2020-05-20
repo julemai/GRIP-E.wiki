@@ -20,6 +20,7 @@ Major improvements of all models were achieved by the automatic calibration. All
 | [ML-ConvLSTM<br>with DEM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-dem) | Gauch | - |  n/a | 0.67 | n/a | 0.68 |
 | [ML-ConvLSTM<br>with LC](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-lc) | Gauch | - |  n/a | 0.64 | n/a | 0.65 |
 | [ML-ConvLSTM<br>with LC+DEM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-lc-dem) | Gauch | - |  n/a | 0.66 | n/a | 0.69 |
+| [ML-LSTM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-lstm) | Gauch | - |  n/a | 0.73 | n/a | 0.54 |
 | [ML-XGBoost](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-xgboost) | Gauch | - |  n/a | 0.70 | n/a | 0.71 |
 | [LBRM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#large-basin-runoff-model--lbrm) | Fry & Bradley    | single | 0.41    | 0.66    | 0.57    | 0.72    |
 | [GR4J-Raven-lp](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Mai       | single | 0.08    | 0.63    | 0.07    | 0.67    |
