@@ -19,6 +19,7 @@ Model     | Partner         | Institution
 [Noah-MP](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#noah-mp) | <a href="mailto:mnajafi7@uwo.ca">Mohammad Reza Najafi</a><br><a href="mailto:mrahimim@uwo.ca">Melika Rahimimovaghar </a>| UWO <br>UWO
 [mHM-Waterloo](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-Waterloo) | <a href="mailto:mmmcleod@edu.uwaterloo.ca">Meghan McLeod</a><br><a href="mailto:oldrich.rakovec@ufz.de">Oldrich Rakovec</a><br><a href="mailto:rohini.kumar@ufz.de">Rohini Kumar</a><br><a href="mailto:nandita.basu@uwaterloo.ca">Nandita Basu</a><br><a href="mailto:sabine.attinger@ufz.de">Sabine Attinger</a><br><a href="mailto:luis.samaniego@ufz.de">Luis Samaniego</a>| UWaterloo <br>UFZ <br>UFZ <br>UWaterloo <br>UFZ <br>UFZ
 [mHM-UFZ](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-UFZ) | <a href="mailto:oldrich.rakovec@ufz.de">Oldrich Rakovec</a><br><a href="mailto:rohini.kumar@ufz.de">Rohini Kumar</a><br><a href="mailto:sabine.attinger@ufz.de">Sabine Attinger</a><br><a href="mailto:luis.samaniego@ufz.de">Luis Samaniego</a>| UFZ <br>UFZ <br>UFZ <br>UFZ
+[HYMOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hymod) | <a href="mailto:roy@unl.edu">Tirthankar Roy</a><br><a href="mailto:sungwookwi@ecs.umass.edu">Sungwook Wi</a>| UNebraskaLincoln <br>UMass
 
 The details on the models can be found in the following sections. At least the version and a download link of model source code should be given. The specification of example data to test the model can be given as well.
 
@@ -628,3 +629,41 @@ Notes:
 * mHM operates on grid cells and is using a Muskingum routing.
 * it uses additional geology/lithology dataset for baseflow generation 
 (<a href="https://www.geo.uni-hamburg.de/en/geologie/forschung/geochemie/glim.html">GLIM</a>).
+
+## HYdrological MODel – HYMOD
+
+<table align="left">
+    <tr>
+        <td align="left">Webpage </td>
+        <td align="left"><a href="https://www.hydroshare.org/resource/4fa250f7954e4cda9021b6c722cce8d6/">Webpage link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Version </td>
+        <td align="left">Version 2 (2017)</td>
+    </tr>
+    <tr>
+        <td align="left">Source </td>
+        <td align="left"><a href="https://www.hydroshare.org/resource/4fa250f7954e4cda9021b6c722cce8d6/">Source code link</a></td>
+    </tr>
+    <tr>
+        <td align="left">Language </td>
+        <td align="left">Matlab</td>
+    </tr>
+    <tr>
+        <td align="left">Sample data </td>
+        <td align="left">???</td>
+    </tr>
+    <tr>
+        <td align="left">Forcings/ output </td>
+        <td align="left">???</td>
+    </tr>
+    <tr>
+        <td align="left">Contact </td>
+        <td align="left"><a href="mailto:roy@unl.edu">Tirthankar Roy</a> for setup <br> 
+                         <a href="mailto:roy@unl.edu">Tirthankar Roy</a> for general HYMOD questions</td>
+    </tr>
+</table>
+
+Notes: 
+* lumped model
+* model calibrated at each individual gauge station 
