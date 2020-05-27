@@ -655,7 +655,7 @@ Notes:
     </tr>
     <tr>
         <td align="left">Forcings/ output </td>
-        <td align="left">???</td>
+        <td align="left">Distributed inputs used here. Model version available where lumped inputs are used. Forcing provided in ASCII format. Outputs are in Matlab (*.mat) format.</td>
     </tr>
     <tr>
         <td align="left">Contact </td>
