@@ -25,7 +25,7 @@ Major improvements of all models were achieved by the automatic calibration. All
 | [LBRM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#large-basin-runoff-model--lbrm) | Fry & Bradley    | single | 0.41    | 0.66    | 0.57    | 0.72    |
 | [GR4J-Raven-lp](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Mai       | single | 0.08    | 0.63    | 0.07    | 0.67    |
 | [GR4J-Raven-sd](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Tolson    | single | 0.07    | 0.64    | 0.06    | 0.67    |
-| [HYMOD2-DS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-model--hymod2-ds) | Roy & Wi | single | -0.07   | n/a    | -0.15   | n/a |
+| [HYMOD2-DS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-model--hymod2-ds) | Roy & Wi | single | -1.52   | 0.74    | -0.19   | 0.73 |
 | [SWAT-EPA](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model)          | Ni & Yuan        | single | -0.17   | 0.19    | -0.22   | n/a |
 | [SWAT-Guelph](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model)          | Shrestha & Daggupati       | single | -0.19   | 0.55    | -0.39   | 0.59 |
 | [mHM-Waterloo](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-Waterloo)| McLeod & Kumar      | single | 0.35   | 0.76    | 0.37    | 0.78 |
@@ -45,7 +45,7 @@ For **objective 1** stations ([definition](https://github.com/julemai/GRIP-E/wik
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/compare_models_phase_1_objective_1_lake-erie_2011-01-01_2014-12-31_NSE.png" width="90%" height="90%" />
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/compare_models_phase_1_objective_1_lake-erie_2011-01-01_2014-12-31_calibration_NSE.png" width="90%" height="90%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 1</b>: The performance of the participating models for each gauge station of objective 1 is shown as coloured tiles. The colour indicated the Nash-Sutcliffe efficiency (NSE) per gauge and model while the median NSE over all 28 gauge stations of objective 1 is displayed on the right. The black horizontal lines separate i) Machine Learning models from ii) models that are calibrated at each individual streamflow gauge from iii) models that are calibrated over the entire domain calibrating all streamflow gauges simultaneously.
@@ -59,7 +59,7 @@ For **objective 2** ([definition](https://github.com/julemai/GRIP-E/wiki/Objecti
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/compare_models_phase_1_objective_2_lake-erie_2011-01-01_2014-12-31_NSE.png" width="90%" height="90%" />
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/compare_models_phase_1_objective_2_lake-erie_2011-01-01_2014-12-31_calibration_NSE.png" width="90%" height="90%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 2</b>: The performance of the participating models for each gauge station of objective 2 is shown as coloured tiles. The colour indicated the Nash-Sutcliffe efficiency (NSE) per gauge and model while the median NSE over all 31 gauge stations of objective 2 is displayed on the right. The black horizontal lines separate i) Machine Learning models from ii) models that are calibrated at each individual streamflow gauge from iii) models that are calibrated over the entire domain calibrating all streamflow gauges simultaneously.
