@@ -19,7 +19,7 @@ Model     | Partner         | Institution
 [Noah-MP](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#noah-mp) | <a href="mailto:mnajafi7@uwo.ca">Mohammad Reza Najafi</a><br><a href="mailto:mrahimim@uwo.ca">Melika Rahimimovaghar </a>| UWO <br>UWO
 [mHM-Waterloo](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-Waterloo) | <a href="mailto:mmmcleod@edu.uwaterloo.ca">Meghan McLeod</a><br><a href="mailto:oldrich.rakovec@ufz.de">Oldrich Rakovec</a><br><a href="mailto:rohini.kumar@ufz.de">Rohini Kumar</a><br><a href="mailto:nandita.basu@uwaterloo.ca">Nandita Basu</a><br><a href="mailto:sabine.attinger@ufz.de">Sabine Attinger</a><br><a href="mailto:luis.samaniego@ufz.de">Luis Samaniego</a>| UWaterloo <br>UFZ <br>UFZ <br>UWaterloo <br>UFZ <br>UFZ
 [mHM-UFZ](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-UFZ) | <a href="mailto:oldrich.rakovec@ufz.de">Oldrich Rakovec</a><br><a href="mailto:rohini.kumar@ufz.de">Rohini Kumar</a><br><a href="mailto:sabine.attinger@ufz.de">Sabine Attinger</a><br><a href="mailto:luis.samaniego@ufz.de">Luis Samaniego</a>| UFZ <br>UFZ <br>UFZ <br>UFZ
-[HYMOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-model--hymod) | <a href="mailto:roy@unl.edu">Tirthankar Roy</a><br><a href="mailto:sungwookwi@ecs.umass.edu">Sungwook Wi</a>| UNebraskaLincoln <br>UMass
+[HYMOD2-DS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-model--hymod2-ds) | <a href="mailto:roy@unl.edu">Tirthankar Roy</a><br><a href="mailto:sungwookwi@ecs.umass.edu">Sungwook Wi</a>| UNebraskaLincoln <br>UMass
 
 The details on the models can be found in the following sections. At least the version and a download link of model source code should be given. The specification of example data to test the model can be given as well.
 
@@ -630,7 +630,7 @@ Notes:
 * it uses additional geology/lithology dataset for baseflow generation 
 (<a href="https://www.geo.uni-hamburg.de/en/geologie/forschung/geochemie/glim.html">GLIM</a>).
 
-## HYdrological MODel – HYMOD
+## HYdrological MODel – HYMOD2-DS
 
 <table align="left">
     <tr>
