@@ -25,7 +25,7 @@ Major improvements of all models were achieved by the automatic calibration. All
 | [LBRM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#large-basin-runoff-model--lbrm) | Fry & Bradley    | single | 0.41    | 0.66    | 0.57    | 0.72    |
 | [GR4J-Raven-lp](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Mai       | single | 0.08    | 0.63    | 0.07    | 0.67    |
 | [GR4J-Raven-sd](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Tolson    | single | 0.07    | 0.64    | 0.06    | 0.67    |
-| [HYMOD2-DS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-model--hymod2ds) | Roy & Wi | single | -0.07   | n/a    | -0.15   | n/a |
+| [HYMOD2-DS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-model--hymod2-ds) | Roy & Wi | single | -0.07   | n/a    | -0.15   | n/a |
 | [SWAT-EPA](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model)          | Ni & Yuan        | single | -0.17   | 0.19    | -0.22   | n/a |
 | [SWAT-Guelph](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model)          | Shrestha & Daggupati       | single | -0.19   | 0.55    | -0.39   | 0.59 |
 | [mHM-Waterloo](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-Waterloo)| McLeod & Kumar      | single | 0.35   | 0.76    | 0.37    | 0.78 |
