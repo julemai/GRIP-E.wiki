@@ -660,7 +660,8 @@ Notes:
     <tr>
         <td align="left">Contact </td>
         <td align="left"><a href="mailto:roy@unl.edu">Tirthankar Roy</a> for setup <br> 
-                         <a href="mailto:roy@unl.edu">Tirthankar Roy</a> for general HYMOD questions</td>
+                         <a href="mailto:roy@unl.edu">Tirthankar Roy</a> for general HYMOD questions <br>
+                         <a href="mailto:sungwookwi@ecs.umass.edu">Sungwook Wi</a> for input data processing</td>
     </tr>
 </table>
 
