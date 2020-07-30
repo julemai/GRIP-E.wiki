@@ -9,19 +9,15 @@ The input data used mimic the setups of several models:
 
 ### Models
 ##### ML-LSTM
-In this kind of architecture, the model passes the previous hidden state to the next step of the sequence, "remembering" information on data the network has seen before and using it to make decisions. The model is using meteorological forcings and static catchment attributes (`["Area2", "Lat_outlet", "Lon_outlet", "RivSlope", "Rivlen","BasinSlope", "BkfWidth", "BkfDepth", "MeanElev", "FloodP_n", "Q_Mean", "Ch_n", "Perim_m", "Regulation"]`)\* as independent variables.
+In this kind of architecture, the model passes the previous hidden state to the next step of the sequence, "remembering" information on data the network has seen before and using it to make decisions. The model is using meteorological forcings and static catchment attributes (`["Area2", "Lat_outlet", "Lon_outlet", "RivSlope", "Rivlen","BasinSlope", "BkfWidth", "BkfDepth", "MeanElev", "FloodP_n", "Q_Mean", "Ch_n", "Perim_m", "Regulation"]`) as independent variables.
 `Regulation` merges the information fom `Regulation` and `Reference` (`ref -> natural`, `no-ref -> regulated`) into one [one-hot-encoded](https://en.wikipedia.org/wiki/One-hot) attribute.
 1. **EA-LSTM**<a name="ml-ealstm-gl"></a>
 Machine Learning model derived from a Long Short Term Memory (LSTM), as described in [Kratzert et al. (2019)](https://arxiv.org/pdf/1907.08456).
 2. **LSTM**<a name="ml-lstm-gl"></a>
 Vanilla LSTM model. The static catchment attributes are concatenated to each daily forcing step.
 
-\* For Lake Erie, we don't use "Perim_m".
-
 ##### ML-XGBoost
-XGBoost is a sophisticated Machine Learning approach that trains gradient-boosted regression trees (GBRTs). GBRTs iteratively train _K_ regression trees _f<sub>k</sub>_ and generate an overall predictions as the sum of their outputs. This model uses lumped forcings and and static catchment attributes (`["Area2", "Lat_outlet", "Lon_outlet", "RivSlope", "Rivlen","BasinSlope", "BkfWidth", "BkfDepth", "MeanElev", "FloodP_n", "Q_Mean", "Ch_n", "Perim_m"]`)\* as independent variables.
-
-\* For Lake Erie, we don't use "Perim_m", but we do use "Regulation" as in ML-LSTM.
+XGBoost is a sophisticated Machine Learning approach that trains gradient-boosted regression trees (GBRTs). GBRTs iteratively train _K_ regression trees _f<sub>k</sub>_ and generate an overall predictions as the sum of their outputs. This model uses lumped forcings and and static catchment attributes (`["Area2", "Lat_outlet", "Lon_outlet", "RivSlope", "Rivlen","BasinSlope", "BkfWidth", "BkfDepth", "MeanElev", "FloodP_n", "Q_Mean", "Ch_n", "Perim_m"]`) as independent variables.
 
 ##### Other Models
 see [below](#the-museum-of-ancient-models)
