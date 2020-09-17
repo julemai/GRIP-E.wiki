@@ -15,11 +15,6 @@ Major improvements of all models were achieved by the automatic calibration. All
 
 | Model | Lead | Calibr. <br> Stations |Obj. 1 <br> Phase 0 | Obj. 1 <br> Phase 1 | Obj. 2 <br> Phase 0 | Obj. 2 <br> Phase 1 |
 | :------------ | :--------------- | :--------------- | ------: | ------: | ------: | ------: |
-| [ML-LinReg](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-linreg) | Gauch | single | n/a | 0.46 | n/a | 0.50    |
-| [ML-ConvLSTM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm) | Gauch | single | n/a | 0.67 | n/a | 0.67 |
-| [ML-ConvLSTM<br>with DEM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-dem) | Gauch | single |  n/a | 0.67 | n/a | 0.68 |
-| [ML-ConvLSTM<br>with LC](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-lc) | Gauch | single |  n/a | 0.64 | n/a | 0.65 |
-| [ML-ConvLSTM<br>with LC+DEM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-lc-dem) | Gauch | single |  n/a | 0.66 | n/a | 0.69 |
 | [ML-LSTM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-lstm) | Gauch | all |  n/a | 0.79 | n/a | 0.79 |
 | [ML-XGBoost](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-xgboost) | Gauch | all |  n/a | 0.36 | n/a | 0.26 |
 | [LBRM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#large-basin-runoff-model--lbrm) | Fry & Bradley    | single | 0.41    | 0.66    | 0.57    | 0.72    |
