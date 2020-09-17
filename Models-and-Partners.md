@@ -30,6 +30,7 @@ GEM-Hydro consists of taking the GEM model outputs to force the SPS system (surf
 For land, the SVS land-surface scheme (or ISBA, but it is meant to be deprecated eventually and for hydrology SVS is preferred anyway) is used. This will then force the Watroute routing scheme. Therefore, we need these 4 systems: GEM, SPS, SVS, and Watroute.
 
 ### a) Global Environmental Multi-scale model - GEM
+
 <table align="left">
     <tr>
         <td align="left">Webpage </td>
@@ -61,9 +62,20 @@ For land, the SVS land-surface scheme (or ISBA, but it is meant to be deprecated
     </tr>
 </table>
 
-
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ### b) Surface Prediction System - SPS
+
 <table align="left">
     <tr>
         <td align="left">Webpage </td>
@@ -95,16 +107,24 @@ For land, the SVS land-surface scheme (or ISBA, but it is meant to be deprecated
     </tr>
 </table>
 
-
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * example data on Pegasus are under:<br>
   `/users/dor/armn/ega/data2/sps/experiments/GRIPO_CAPA4/pilot_aggr5_done`<br>
   `/users/dor/armn/ega/data2/sps/experiments/Champlain`
 * for source code follow instructions on hydrology wiki page to download, compile and use the SPS code, but refer to the SPS webpage and SVS source code <a href="https://wiki.cmc.ec.gc.ca/wiki/Hydrology#Additional_available_Land_Surface_Schemes_.28LSS.29">Webpage (CMC internal)</a> to use the latest versions of both
-
-
-
 
 ### c) Land-surface scheme - SVS
 <table align="left">
@@ -137,6 +157,19 @@ Notes:
         <td align="left"><a href="mailto:maria.abrahamowicz@canada.ca">Maria Abrahamowicz</a></td>
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * example data on Pegasus are under:<br>
@@ -176,6 +209,21 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * working experiment setup to use SVS forcing files on Pegasus are under:<br>
   `/users/dor/armn/ega/data2/dataloc2/watr_exp/Champlain`
@@ -214,6 +262,22 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * lumped model
 * compiles and runs under Unix after minor revision of file units and line termination
@@ -250,6 +314,21 @@ Notes:
         <td align="left"><a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a> <br> <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a></td>
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * contact <a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a> to obtain code
@@ -292,6 +371,22 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * needs equi-distant inputs
 * compiles and runs under Unix
@@ -333,6 +428,23 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * distributed inputs possible
 * version has no routing
@@ -372,6 +484,20 @@ www.watflood.ca">Webpage link</a></td>
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * None.
 
@@ -407,6 +533,22 @@ Notes:
         <td align="left"><a href="mailto:wrfhydro@ucar.edu">Support</a> for general technical support <br> <a href="mailto:lread@ucar.edu">Lauren Read</a> for setup of WRF-Hydro and code development<br> <a href="mailto:katelynw@ucar.edu">Katelyn Fitzgerald</a> for setup of WRF-Hydro and code development<br> <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a> for setup of WRF-Hydro</td>
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * beta version of source code has been made available to beta users only (e.g., GLERL)
@@ -447,9 +589,25 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * SWAT has original source code as Fortran, but users set up and run with GUI or executable as more convenient options.
 * Semi-distributed (lumped) model
+
+
 
 ## RAVEN modeling framework
 
@@ -485,6 +643,22 @@ Notes:
                          <a href="mailto:juliane.mai@uwaterloo.ca">Juliane Mai</a> for NetCDF support</td>
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * Actual code version used here is not released yet and can be requested from <a href="mailto:jrcraig@uwaterloo.ca">James Craig</a> or via registration for the RAVEN SVN.
@@ -523,6 +697,19 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * None.
 
@@ -559,6 +746,21 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * None.
 
@@ -594,6 +796,20 @@ Notes:
         <td align="left"><a href="mailto:mhm-developers@ufz.de">mHM developers</a> for general questions<br><a href="mailto:mmmcleod@edu.uwaterloo.ca">Meghan McLeod</a> for model setup 
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * mHM operates on grid cells and is using a Muskingum routing.
@@ -632,6 +848,20 @@ Notes:
         <td align="left"><a href="mailto:mhm-developers@ufz.de">mHM developers</a> for general questions<br><a href="mailto:oldrich.rakovec@ufz.de">Oldrich Rakovec</a> for model setup 
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * mHM operates on grid cells and is using a Muskingum routing.
@@ -672,6 +902,18 @@ Notes:
                          <a href="mailto:sungwookwi@ecs.umass.edu">Sungwook Wi</a> for input data processing</td>
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * lumped model
