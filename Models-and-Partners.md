@@ -61,6 +61,8 @@ For land, the SVS land-surface scheme (or ISBA, but it is meant to be deprecated
     </tr>
 </table>
 
+
+
 ### b) Surface Prediction System - SPS
 <table align="left">
     <tr>
@@ -93,11 +95,16 @@ For land, the SVS land-surface scheme (or ISBA, but it is meant to be deprecated
     </tr>
 </table>
 
+
+
 Notes: 
 * example data on Pegasus are under:<br>
   `/users/dor/armn/ega/data2/sps/experiments/GRIPO_CAPA4/pilot_aggr5_done`<br>
   `/users/dor/armn/ega/data2/sps/experiments/Champlain`
 * for source code follow instructions on hydrology wiki page to download, compile and use the SPS code, but refer to the SPS webpage and SVS source code <a href="https://wiki.cmc.ec.gc.ca/wiki/Hydrology#Additional_available_Land_Surface_Schemes_.28LSS.29">Webpage (CMC internal)</a> to use the latest versions of both
+
+
+
 
 ### c) Land-surface scheme - SVS
 <table align="left">
