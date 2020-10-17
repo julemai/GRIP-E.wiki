@@ -15,30 +15,23 @@ Major improvements of all models were achieved by the automatic calibration. All
 
 | Model | Lead | Calibr. <br> Stations |Obj. 1 <br> Phase 0 | Obj. 1 <br> Phase 1 | Obj. 2 <br> Phase 0 | Obj. 2 <br> Phase 1 |
 | :------------ | :--------------- | :--------------- | ------: | ------: | ------: | ------: |
-| [ML-LinReg](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-linreg) | Gauch | single | n/a | 0.46 | n/a | 0.50    |
-| [ML-ConvLSTM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm) | Gauch | single | n/a | 0.67 | n/a | 0.67 |
-| [ML-ConvLSTM<br>with DEM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-dem) | Gauch | single |  n/a | 0.67 | n/a | 0.68 |
-| [ML-ConvLSTM<br>with LC](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-lc) | Gauch | single |  n/a | 0.64 | n/a | 0.65 |
-| [ML-ConvLSTM<br>with LC+DEM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-convlstm-lc-dem) | Gauch | single |  n/a | 0.66 | n/a | 0.69 |
-| [ML-LSTM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-lstm) | Gauch | all |  n/a | 0.79 | n/a | 0.79 |
-| [ML-XGBoost](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-xgboost) | Gauch | all |  n/a | 0.36 | n/a | 0.26 |
+| [ML-LSTM](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-lstm) | Gauch & Lin | all |  n/a | 0.79 | n/a | 0.79 |
+| [ML-XGBoost](https://github.com/julemai/GRIP-E/wiki/Machine-Learning-models#ml-xgboost) | Gauch & Lin | all |  n/a | 0.36 | n/a | 0.26 |
 | [LBRM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#large-basin-runoff-model--lbrm) | Fry & Bradley    | single | 0.41    | 0.66    | 0.57    | 0.72    |
-| [GR4J-Raven-lp](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Mai       | single | 0.08    | 0.63    | 0.07    | 0.67    |
+| [GR4J-Raven-lp](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Tolson       | single | 0.08    | 0.63    | 0.07    | 0.67    |
 | [GR4J-Raven-sd](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | Shen & Tolson    | single | 0.07    | 0.64    | 0.06    | 0.67    |
 | [HYMOD2-DS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-model--hymod2-ds) | Roy & Wi | single | -1.52   | 0.74    | -0.19   | 0.73 |
 | [SWAT-EPA](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model)          | Ni & Yuan        | single | -0.17   | 0.19    | -0.22   | n/a |
 | [SWAT-Guelph](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model)          | Shrestha & Daggupati       | single | -0.19   | 0.55    | -0.39   | 0.59 |
-| [mHM-Waterloo](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-Waterloo)| McLeod & Kumar      | single | 0.35   | 0.76    | 0.37    | 0.78 |
-| [mHM-UFZ](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-UFZ)          | Rakovec & Samaniego | all | 0.24   | 0.66    | 0.27    | 0.67 |
+| [mHM-Waterloo](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-Waterloo)| McLeod, Basu & Kumar      | single | 0.35   | 0.76    | 0.37    | 0.78 |
+| [mHM-UFZ](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-UFZ)          | Rakovec, Samaniego & Attinger | all | 0.24   | 0.66    | 0.27    | 0.67 |
 | [HYPE](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-predictions-for-the-environment--hype-model)          | Awoye & Stadnyk | all   | 0.08  | 0.52    | 0.08  | 0.48    |
 | [VIC](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)           | Shen & Tolson | all     | 0.22    | 0.41    | 0.37    | 0.43    |
 | [VIC-GRU](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)       | Gharari | all           | 0.21    | 0.42    | 0.32    | 0.43    |
 | [GEM-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#global-environmental-multi-scale-hydrology---gem-hydro-model) | Gaborit | all  | 0.38    | 0.51    | 0.36    | 0.44    |
-| [MESH-SVS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model) | Princz & Gaborit | all        | 0.33    | 0.44    | 0.33    | 0.45    |
-| [MESH-CLASS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model) | Elshamy & Princz | all        | -0.05   | 0.34    | 0.16    | 0.40    |
-| [WATFLOOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#watflood-model)      | Seglenieks       | all | -1.09   | 0.33    | -0.50   | 0.32    |
-| [WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#weather-research-and-forecasting-model-hydrological-modeling-system---wrf-hydro-model)     | Read & Gronewold  | all | pending | pending | pending | pending |
-| [Noah-MP](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#noah-mp)   | Rahimimovaghar & Najafi | all | pending | pending | pending | pending |
+| [MESH-SVS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model) | Gaborit & Princz | all        | 0.33    | 0.44    | 0.33    | 0.45    |
+| [MESH-CLASS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model) | Haghn., Elshamy & Princz | all        | -0.05   | 0.34    | 0.16    | 0.40    |
+| [WATFLOOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#watflood-model)      | Seglenieks & Temgoua      | all | -1.09   | 0.33    | -0.50   | 0.32    |
 
 ### Results for Objective 1 After Calibration
 For **objective 1** stations ([definition](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points)), models such as VIC, VIC-GRU, SWAT, GEM-Hydro, MESH-SVS, and WATFLOOD have consistently problems to simulate 6 stations. The models that do individual calibrations for each station (GR4J and LBRM) do not suffer from this and have a median performance of NSE > 0.6. SWAT seems to have problems to model almost all US stations (gauge names starting with '04').

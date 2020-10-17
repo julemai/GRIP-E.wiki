@@ -3,23 +3,24 @@ The participating models are listed below. The partners responsible for setting 
 
 Model     | Partner         | Institution
 :-------  | :-------------  | :-------- 
-[GEM-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#global-environmental-multi-scale-hydrology---gem-hydro-model) | <a href="mailto:etienne.gaborit@canada.ca">Étienne Gaborit</a> (Setup and Watroute)<br> <a href="mailto:maria.abrahamowicz@canada.ca">Maria Abrahamowicz</a> (SVS) <br> <a href="mailto:dorothy.durnford@canada.ca">Dorothy Durnford</a> (Watroute) <br> <a href="mailto:younglan.shin@canada.ca">Young Lan Shin</a> (Watroute) <br>| ECCC <br> ECCC <br> ECCC <br> ECCC
-[HYPE](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-predictions-for-the-environment--hype-model) | <a href="mailto:tricia.stadnyk@ucalgary.ca">Tricia Stadnyk </a> <br> <a href="mailto:Oyemonbade.Awoye@umanitoba.ca">Hervé Awoye </a>    | UCalgary <br> UManitoba 
-[LBRM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#large-basin-runoff-model--lbrm)      | <a href="mailto:lauren.m.fry@usace.army.mil">Lauren Fry</a><br><a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a><br><a href="mailto:drewgron@umich.edu">Drew Gronewold</a>      | USACE <br> NOAA-GLERL <br> UMichigan
-[MESH-CLASS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | <a href="mailto:mohamed.elshamy@usask.ca">Mohamed Elshamy</a><br><a href="mailto:daniel.princz@usask.ca">Daniel Princz</a><br><a href="mailto:amin.haghnegahdar@usask.ca">Amin Haghnegahdar</a>            | USask<br>USask<br>USask       
-[MESH-SVS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | <a href="mailto:etienne.gaborit@canada.ca">Étienne Gaborit</a><br><a href="mailto:daniel.princz@usask.ca">Daniel Princz</a>            | ECCC<br>USask       
-[VIC](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)  | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a> | UWaterloo 
-[VIC-GRU](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)  | <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari</a>  | USask   
-[WATFLOOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#watflood-model) | <a href="mailto:frank.seglenieks@canada.ca">Frank Seglenieks</a> | ECCC
-[WRF-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#weather-research-and-forecasting-model-hydrological-modeling-system---wrf-hydro-model) | <a href="mailto:drewgron@noaa.gov">Drew Gronewold</a><br><a href="mailto:lread@ucar.edu">Lauren Read</a><br><a href="mailto:katelynw@ucar.edu">Katelyn Fitzgerald</a> | UMichigan <br> NCAR <br> NCAR
+[ML-LSTM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#machine-learning-models) | <a href="mailto:martin.gauch@uwaterloo.ca">Martin Gauch</a><br><a href="mailto:jimmylin@uwaterloo.ca">Jimmy Lin</a>| UWaterloo <br>UWaterloo
+[ML-XGBoost](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#machine-learning-models) | <a href="mailto:martin.gauch@uwaterloo.ca">Martin Gauch</a><br><a href="mailto:jimmylin@uwaterloo.ca">Jimmy Lin</a>| UWaterloo <br>UWaterloo
+[LBRM](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#large-basin-runoff-model--lbrm)      | <a href="mailto:lauren.m.fry@usace.army.mil">Lauren Fry</a><br><a href="mailto:Emily.A.Bradley@usace.army.mil">Emily Bradley</a> | NOAA & USACE <br>USACE
+[GR4J-Raven-lp](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a><br><a href="mailto:btolson@uwaterloo.ca">Bryan Tolson</a>| UWaterloo <br> UWaterloo
+[GR4J-Raven-sd](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a><br><a href="mailto:btolson@uwaterloo.ca">Bryan Tolson</a>| UWaterloo <br> UWaterloo
+[HYMOD2-DS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-model--hymod2-ds) | <a href="mailto:roy@unl.edu">Tirthankar Roy</a><br><a href="mailto:sungwookwi@ecs.umass.edu">Sungwook Wi</a>| UNebraskaLincoln <br>UMass
 [SWAT-EPA](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model) | <a href="mailto:ni.xiaojing@epa.gov">Xiaojing Ni</a><br><a href="mailto:Yuan.Yongping@epa.gov">Yuan Yongping</a>| U.S. EPA<br>U.S. EPA
 [SWAT-Guelph](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#soil--water-assessment-tool---swat-model) | <a href="mailto:shresthn@uoguelph.ca">Narayan Shrestha</a><br><a href="mailto:pdaggupa@uoguelph.ca">Prasad Daggupati</a>| UGuelph<br>UGuelph
-[GR4J-Raven](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#raven-modeling-framework) | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a>| UWaterloo 
-[Machine Learning](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#machine-learning-models) | <a href="mailto:martin.gauch@uwaterloo.ca">Martin Gauch</a><br><a href="mailto:jimmylin@uwaterloo.ca">Jimmy Lin</a><br><a href="mailto:raphael.tang@uwaterloo.ca">Raphael Tang</a><br><a href="mailto:rodrigonogueira@nyu.edu">Rodrigo Nogueira</a>| UWaterloo <br>UWaterloo <br>UWaterloo <br>NYU
-[Noah-MP](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#noah-mp) | <a href="mailto:mnajafi7@uwo.ca">Mohammad Reza Najafi</a><br><a href="mailto:mrahimim@uwo.ca">Melika Rahimimovaghar </a>| UWO <br>UWO
-[mHM-Waterloo](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-Waterloo) | <a href="mailto:mmmcleod@edu.uwaterloo.ca">Meghan McLeod</a><br><a href="mailto:oldrich.rakovec@ufz.de">Oldrich Rakovec</a><br><a href="mailto:rohini.kumar@ufz.de">Rohini Kumar</a><br><a href="mailto:nandita.basu@uwaterloo.ca">Nandita Basu</a><br><a href="mailto:sabine.attinger@ufz.de">Sabine Attinger</a><br><a href="mailto:luis.samaniego@ufz.de">Luis Samaniego</a>| UWaterloo <br>UFZ <br>UFZ <br>UWaterloo <br>UFZ <br>UFZ
-[mHM-UFZ](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-UFZ) | <a href="mailto:oldrich.rakovec@ufz.de">Oldrich Rakovec</a><br><a href="mailto:rohini.kumar@ufz.de">Rohini Kumar</a><br><a href="mailto:sabine.attinger@ufz.de">Sabine Attinger</a><br><a href="mailto:luis.samaniego@ufz.de">Luis Samaniego</a>| UFZ <br>UFZ <br>UFZ <br>UFZ
-[HYMOD2-DS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-model--hymod2-ds) | <a href="mailto:roy@unl.edu">Tirthankar Roy</a><br><a href="mailto:sungwookwi@ecs.umass.edu">Sungwook Wi</a>| UNebraskaLincoln <br>UMass
+[mHM-Waterloo](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-Waterloo) | <a href="mailto:mmmcleod@uwaterloo.ca">Meghan McLeod</a><br><a href="mailto:nandita.basu@uwaterloo.ca">Nandita Basu</a><br><a href="mailto:rohini.kumar@ufz.de">Rohini Kumar</a>| UWaterloo<br> UWaterloo<br>UFZ Leipzig
+[mHM-UFZ](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#mhm-UFZ) | <a href="mailto:oldrich.rakovec@ufz.de">Oldrich Rakovec</a><br><a href="mailto:luis.samaniego@ufz.de">Luis Samaniego</a><br><a href="mailto:sabine.attinger@ufz.de">Sabine Attinger</a>| UFZ Leipzig<br> UFZ Leipzig<br>UFZ Leipzig
+[HYPE](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#hydrological-predictions-for-the-environment--hype-model) | <a href="mailto:tricia.stadnyk@ucalgary.ca">Tricia Stadnyk </a> <br> <a href="mailto:oyemonbade.awoye@ucalgary.ca">Hervé Awoye </a>    | UCalgary <br> UCalgary 
+[VIC](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)  | <a href="mailto:hongren.shen@uwaterloo.ca">Hongren Shen</a><br><a href="mailto:btolson@uwaterloo.ca">Bryan Tolson</a> | UWaterloo <br> UWaterloo
+[VIC-GRU](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)  | <a href="mailto:shervan.gharari@usask.ca">Shervan Gharari</a>  | USask  
+[GEM-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#global-environmental-multi-scale-hydrology---gem-hydro-model) | <a href="mailto:etienne.gaborit@canada.ca">Étienne Gaborit</a> | ECCC 
+[MESH-SVS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | <a href="mailto:etienne.gaborit@canada.ca">Étienne Gaborit</a><br><a href="mailto:daniel.princz@canada.ca">Daniel Princz</a>            | ECCC<br> ECCC 
+[MESH-CLASS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model)      | <a href="mailto:amin.haghnegahdar@usask.ca">Amin Haghnegahdar</a><br><a href="mailto:mohamed.elshamy@usask.ca">Mohamed Elshamy</a><br><a href="mailto:daniel.princz@canada.ca">Daniel Princz</a> | USask<br> USask <br> ECCC     
+[WATFLOOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#watflood-model) | <a href="mailto:frank.seglenieks@canada.ca">Frank Seglenieks</a> | ECCC
+
 
 The details on the models can be found in the following sections. At least the version and a download link of model source code should be given. The specification of example data to test the model can be given as well.
 
@@ -29,6 +30,7 @@ GEM-Hydro consists of taking the GEM model outputs to force the SPS system (surf
 For land, the SVS land-surface scheme (or ISBA, but it is meant to be deprecated eventually and for hydrology SVS is preferred anyway) is used. This will then force the Watroute routing scheme. Therefore, we need these 4 systems: GEM, SPS, SVS, and Watroute.
 
 ### a) Global Environmental Multi-scale model - GEM
+
 <table align="left">
     <tr>
         <td align="left">Webpage </td>
@@ -60,7 +62,20 @@ For land, the SVS land-surface scheme (or ISBA, but it is meant to be deprecated
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 ### b) Surface Prediction System - SPS
+
 <table align="left">
     <tr>
         <td align="left">Webpage </td>
@@ -91,6 +106,19 @@ For land, the SVS land-surface scheme (or ISBA, but it is meant to be deprecated
         <td align="left">See <a href="https://wiki.cmc.ec.gc.ca/wiki/SPS">Webpage (CMC internal)</a></td>
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * example data on Pegasus are under:<br>
@@ -130,6 +158,19 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * example data on Pegasus are under:<br>
   `/users/dor/armn/ega/data2/sps/experiments/GRIPO_CAPA4/pilot_aggr5_done`<br>
@@ -167,6 +208,21 @@ Notes:
         <td align="left"><a href="mailto:dorothy.durnford@canada.ca">Dorothy Durnford</a><br><a href="mailto:etienne.gaborit@canada.ca">Étienne Garborit</a><br><a href="mailto:younglan.shin@canada.ca">Shin Young</a><br></td>
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * working experiment setup to use SVS forcing files on Pegasus are under:<br>
@@ -206,6 +262,22 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * lumped model
 * compiles and runs under Unix after minor revision of file units and line termination
@@ -242,6 +314,21 @@ Notes:
         <td align="left"><a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a> <br> <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a></td>
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * contact <a href="mailto:tim.hunter@noaa.gov">Tim Hunter</a> to obtain code
@@ -284,6 +371,22 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * needs equi-distant inputs
 * compiles and runs under Unix
@@ -325,6 +428,23 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * distributed inputs possible
 * version has no routing
@@ -364,6 +484,20 @@ www.watflood.ca">Webpage link</a></td>
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * None.
 
@@ -399,6 +533,22 @@ Notes:
         <td align="left"><a href="mailto:wrfhydro@ucar.edu">Support</a> for general technical support <br> <a href="mailto:lread@ucar.edu">Lauren Read</a> for setup of WRF-Hydro and code development<br> <a href="mailto:katelynw@ucar.edu">Katelyn Fitzgerald</a> for setup of WRF-Hydro and code development<br> <a href="mailto:drew.gronewold@noaa.gov">Drew Gronewold</a> for setup of WRF-Hydro</td>
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * beta version of source code has been made available to beta users only (e.g., GLERL)
@@ -439,9 +589,25 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * SWAT has original source code as Fortran, but users set up and run with GUI or executable as more convenient options.
 * Semi-distributed (lumped) model
+
+
 
 ## RAVEN modeling framework
 
@@ -477,6 +643,22 @@ Notes:
                          <a href="mailto:juliane.mai@uwaterloo.ca">Juliane Mai</a> for NetCDF support</td>
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * Actual code version used here is not released yet and can be requested from <a href="mailto:jrcraig@uwaterloo.ca">James Craig</a> or via registration for the RAVEN SVN.
@@ -515,6 +697,19 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * None.
 
@@ -551,6 +746,21 @@ Notes:
     </tr>
 </table>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 Notes: 
 * None.
 
@@ -586,6 +796,20 @@ Notes:
         <td align="left"><a href="mailto:mhm-developers@ufz.de">mHM developers</a> for general questions<br><a href="mailto:mmmcleod@edu.uwaterloo.ca">Meghan McLeod</a> for model setup 
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * mHM operates on grid cells and is using a Muskingum routing.
@@ -624,6 +848,20 @@ Notes:
         <td align="left"><a href="mailto:mhm-developers@ufz.de">mHM developers</a> for general questions<br><a href="mailto:oldrich.rakovec@ufz.de">Oldrich Rakovec</a> for model setup 
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * mHM operates on grid cells and is using a Muskingum routing.
@@ -664,6 +902,18 @@ Notes:
                          <a href="mailto:sungwookwi@ecs.umass.edu">Sungwook Wi</a> for input data processing</td>
     </tr>
 </table>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 Notes: 
 * lumped model
