@@ -14,9 +14,6 @@ domain](https://github.com/julemai/GRIP-E/wiki/Datasets#modelling-domain)
    * [Objective 2](#objective-2-modelling-only-inflows-to-lake-erie-watershed): Watersheds draining into most downstream gauge stations
      * [Lake Erie](#lake-erie-domain-1) domain including Lake St Clair 
      * [Great Lakes](#great-lakes-domain-1) domain including Ottawa River
-   * [Objective 3](#objective-3-monthly-inflows-and-net-basin-supplies): Lake inflows and net basin supply
-     * [Lake Erie](#lake-erie-domain-2) domain including Lake St Clair 
-     * [Great Lakes](#great-lakes-domain-2) domain including Ottawa River
 
 ## Modelling domain
 
