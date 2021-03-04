@@ -26,10 +26,6 @@ The modelling domain is set as specified by the Great Lakes Aquatic Habitat Fram
 
 There are monthly conference calls scheduled to present status updates for all models and discuss project wide strategies. The meetings take place every first Tuesday of the month 3pm (EST). The notes and presentations can be found [here](https://github.com/julemai/GRIP-E/wiki/Meetings).
 
-## Scripts
-
-One main contribution of the GRIP-E project is to develop scripts that convert the different input data into the file format the different models require them. These scripts can generically used for each domain and are not specific to Lake Erie. The scripts are all coded in Python and hence are platform-independent and open-source. Details can be found [here](https://github.com/julemai/GRIP-E/wiki/Scripts).
-
 ## Results
 
 The results are constantly updated throughout the course of the project. We are looking at results of the individual models in different phases and objectives. The objectives determine where the model performance is evaluated. Details can be found [here](https://github.com/julemai/GRIP-E/wiki/Results).
