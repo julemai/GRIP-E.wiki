@@ -10,16 +10,12 @@ domain](https://github.com/julemai/GRIP-E/wiki/Datasets#modelling-domain)
 8. [Data to calibrate and validate models](https://github.com/julemai/GRIP-E/wiki/Datasets#data-to-calibrate-and-validate-models)
    * [Objective 1](#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points): Low-human impact watersheds
      * [Lake Erie](#lake-erie-domain) domain including Lake St Clair 
-     * [Great Lakes](#great-lakes-domain) domain including Ottawa River
    * [Objective 2](#objective-2-modelling-only-inflows-to-lake-erie-watershed): Watersheds draining into most downstream gauge stations
      * [Lake Erie](#lake-erie-domain-1) domain including Lake St Clair 
-     * [Great Lakes](#great-lakes-domain-1) domain including Ottawa River
 
 ## Modelling domain
 
 We used the modelling domain of Lake Erie as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org)). It the domain is shown in the figure below. It is a 103,666 km<sup>2</sup> domain including the lake area and 76,352 km<sup>2</sup> excluding all the water bodies.
-
-The shape files for the Great Lakes Basin (incl. Ottawa River and St Lawrence River) were provided by <a href="mailto:frank.seglenieks@canada.ca">Frank Seglenieks</a> (ECCC).
 
 <figure>
     <p align="center">
@@ -36,13 +32,10 @@ The shape files for the Great Lakes Basin (incl. Ottawa River and St Lawrence Ri
 <br>There are several shape files available for your convenience [here](https://github.com/julemai/GRIP-E/tree/master/data/shapefiles).
 1. Shapefile of whole modeling domain (1 shape: land and lake together) <br> 
    Lake Erie: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/1_LEB_boundary_mainland+lake.zip" download="1_LEB_boundary_mainland+lake.zip">data/shapefiles/1_LEB_boundary_mainland+lake.zip</a> <br> 
-   Great Lakes: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/1_GLB_boundary_mainland+lake.zip" download="1_GLB_boundary_mainland+lake.zip">data/shapefiles/1_GLB_boundary_mainland+lake.zip</a>
 2. Shapefile of only land area (2 shapes: land split into US and Canadian portion) <br>
    Lake Erie: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/2_LEB_boundary_mainland_only.zip" download="2_LEB_boundary_mainland_only.zip">data/shapefiles/2_LEB_boundary_mainland_only.zip</a> <br> 
-   Great Lakes: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/2_GLB_boundary_mainland_only.zip" download="2_GLB_boundary_mainland_only.zip">data/shapefiles/2_GLB_boundary_mainland_only.zip</a>
 3. Shapefile of only lake area (1 shape: Lake Erie and St. Clair combined) <br> 
    Lake Erie: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/3_LEB_boundary_lake_only.zip" download="3_LEB_boundary_lake_only.zip">data/shapefiles/3_LEB_boundary_lake_only.zip</a> <br> 
-   Great Lakes: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/3_GLB_boundary_lake_only.zip" download="3_GLB_boundary_lake_only.zip">data/shapefiles/3_GLB_boundary_lake_only.zip</a>
 4. Shapefile of subwatersheds (621 shapes: 621 subwatersheds) <br>
    Lake Erie: <a href="https://github.com/julemai/GRIP-E/blob/master/data/shapefiles/4_LEB_boundary_subwatershed.zip" download="4_LEB_boundary_subwatershed.zip">data/shapefiles/4_LEB_boundary_subwatershed.zip</a>
 
@@ -58,16 +51,6 @@ The shape files for the Great Lakes Basin (incl. Ottawa River and St Lawrence Ri
 
 <div class="paragraph"><p><br>
 <br></p></div>
-
-<figure>
-    <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_great-lakes-st-lawrence_rdrs.png" width="70%" height="70%" />
-    </p>
-    <font size="1">
-    <figcaption width="50%"> <b>Figure 3</b>: The visualization of the (a) Lake Erie watershed and (b) the forcing data over Lake Erie watershed as well as for the (c) whole Great Lakes watershed (incl. Ottawa River) and (d) the forcing data over this domain. The forcing data are both precipitation for one point in time (Jan 1, 2012 6pm UTC). See section on "Meteorologic forcings" for details.
-    </figcaption>
-    </font>
-</figure>
 
 
 ## Digital elevation model
@@ -232,21 +215,6 @@ The data are available in the raw data format (<a href="https://github.com/julem
     </font>
 </figure>
 
-#### Great Lakes domain
-[Objective #1](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points) used only stations monitoring daily discharge of naturalized watersheds. This is in total 66 streamflow gauge stations that can be used for model calibration (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/great-lakes/gauge_info.csv">gauge info</a>). Another 33 gauge stations have been saved for validation. The meta-data can be found in the (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/great-lakes/gauge_info.csv">gauge info</a>); the data are not made available yet.
-
-The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/great-lakes/csv">csv/txt</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/great-lakes/netcdf">NetCDF</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
-
-<figure>
-    <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/great-lakes_objective_1_daily_all_gauges.png" width="70%" height="70%" />
-    </p>
-    <font size="1">
-    <figcaption width="50%"> <b>Figure 10</b>: Daily discharge data of 66 streamflow gauge stations within the Great Lakes watershed including Ottawa River for calibration of objective #1 (GRIP-GL study). Only the period of 2010 to 2014 is plotted although data are available for 2000 to 2017. 
-    </figcaption>
-    </font>
-</figure>
-
 ### Objective 2: Modelling only inflows to Lake Erie watershed
 
 #### Lake Erie domain
@@ -263,53 +231,3 @@ The data are available in the raw data format (<a href="https://github.com/julem
     </figcaption>
     </font>
 </figure>
-
-#### Great Lakes domain
-[Objective #2](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-2-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points) used most downstream gauge stations. This is in total 104 streamflow gauge stations that can be used for model calibration (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/great-lakes/gauge_info.csv">gauge info</a>). Another 52 gauge stations have been saved for validation. The meta-data can be found in the (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/great-lakes/gauge_info.csv">gauge info</a>); the data are not made available yet.
-
-The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/great-lakes/csv">csv/txt</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/great-lakes/netcdf">NetCDF</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
-
-<figure>
-    <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/great-lakes_objective_2_daily_all_gauges.png" width="70%" height="70%" />
-    </p>
-    <font size="1">
-    <figcaption width="50%"> <b>Figure 12</b>: Daily discharge data of 104 streamflow gauge stations within the Great Lakes watershed including Ottawa River for calibration of objective #2 (GRIP-GL study). Only the period of 2010 to 2014 is plotted although data are available for 2000 to 2017. 
-    </figcaption>
-    </font>
-</figure>
-
-### Objective 3: Monthly inflows and net basin supplies
-
-#### Inflows and NBS to Lake Erie and Lake St. Clair
-The monthly inflow and net basin supply data were provided by <a href="mailto:joeseph@umich.edu">Joeseph Smith</a> (University of Michigan). They can be found <a href="https://github.com/julemai/GRIP-E/tree/master/data/lake-erie/objective_3"> here</a>. The data are used for modelling [objective #3](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-3-modelling-inflows-and-net-basin-supply-to-lake-erie-and-st-clair). The description of the post processing of the data received from Joeseph can also be found there.
-
-Two types of data are provided: 
-1. The 3000 individual MCMC samples describing the posterior distribution of the inflows and net basin supply (NBS) and 
-2. The summary statistics, i.e. median, 2.5 and 97.5 percentile, derived from those samples.
-
-The latter files are all much smaller than the files containing all samples.
-
-<figure>
-    <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/data_monthly_nbs_inflows_samples.png" width="70%" height="70%" />
-    </p>
-    <font size="1">
-    <figcaption width="50%"> <b>Figure 13</b>: 3000 MCMC samples of posterior distributions of net basin supply (NBS) and inflow to Lake Erie and Lake St. Clair. The monthly data are covering the time period from January 1950 to December 2015.
-    </figcaption>
-    </font>
-</figure>
-
-<figure>
-    <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/data_monthly_nbs_inflows_summary.png" width="70%" height="70%" />
-    </p>
-    <font size="1">
-    <figcaption width="50%"> <b>Figure 14</b>: The summary statistics (median, 2.5 percentile and 97.5 percentile) of the 3000 MCMC samples of posterior distributions of net basin supply (NBS) and inflow to Lake Erie and Lake St. Clair. The monthly data are covering the time period from January 1950 to December 2015.
-    </figcaption>
-    </font>
-</figure>
-
-#### Inflows and NBS to all Great Lakes
-
-Not processed yet.
