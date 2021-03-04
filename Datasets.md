@@ -190,10 +190,10 @@ Wind Direction            | WDC     | Meteorol. wind direction                  
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_lake-erie_two_RDRS_variables.png" width="70%" height="70%" />
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/figure_1.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 7</b>: The domain of Lake Erie is cropped from the reforecast dataset provided by ECCC-CMC ([Gasset et al. 2021](https://doi.org/10.5194/hess-2021-41)). The panel (a) shows the temperature (TT 40m) and panel (b) shows the precipitation (PR0_SFC) of a randomly selected time step (2012-01-01 12:00 UTC noon).<br>
+    <figcaption width="50%"> <b>Figure 7</b>: The sub-basins used in this study for (A) objective 1 (low-human impact watersheds) and (B) objective 2 (most downstream gauges) are highlighted with their colored delineated shape. Blue shapes indicate subbasins used for calibration and red shapes indicate validation basins. The Lake Erie watershed is shown as reference as a light gray shaded area. (C) The 15 km gridded forcing data are shown for one point in time (Jan 1, 2012 6pm UTC). (D) Some models processed the gridded forcings into, for example, lumped forcings per subbasin..<br>
     </figcaption>
     </font>
 </figure>
