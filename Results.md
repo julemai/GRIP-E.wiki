@@ -28,33 +28,20 @@ Major improvements of all models were achieved by the automatic calibration. All
 | [VIC](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)           | Shen & Tolson | all     | 0.22    | 0.41    | 0.37    | 0.43    |
 | [VIC-GRU](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#variable-infiltration-capacity---vic-model)       | Gharari | all           | 0.21    | 0.42    | 0.32    | 0.43    |
 | [GEM-Hydro](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#global-environmental-multi-scale-hydrology---gem-hydro-model) | Gaborit | all  | 0.38    | 0.51    | 0.36    | 0.44    |
-| [MESH-SVS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model) | Gaborit & Princz | all        | 0.33    | 0.44    | 0.33    | 0.45    |
+| [MESH-SVS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model) | Gaborit & Princz | all        | 0.33    | 0.48    | 0.33    | 0.46    |
 | [MESH-CLASS](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#modélisation-environnementale-communautaire---surface-hydrology--mesh-model) | Haghn., Elshamy & Princz | all        | -0.05   | 0.34    | 0.16    | 0.40    |
 | [WATFLOOD](https://github.com/julemai/GRIP-E/wiki/Models-and-Partners#watflood-model)      | Seglenieks & Temgoua      | all | -1.09   | 0.33    | -0.50   | 0.32    |
 
-### Results for Objective 1 After Calibration
-For **objective 1** stations ([definition](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points)), models such as VIC, VIC-GRU, SWAT, GEM-Hydro, MESH-SVS, and WATFLOOD have consistently problems to simulate 6 stations. The models that do individual calibrations for each station (GR4J and LBRM) do not suffer from this and have a median performance of NSE > 0.6. SWAT seems to have problems to model almost all US stations (gauge names starting with '04').
+### Results for both objectives and calibration/validation
+
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/compare_models_phase_1_objective_1_lake-erie_2011-01-01_2014-12-31_calibration_NSE.png" width="90%" height="90%" />
+    <img src="https://github.com/julemai/GRIP-E/wiki/images/figure_2.png" width="90%" height="90%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 1</b>: The performance of the participating models for each gauge station of objective 1 is shown as coloured tiles. The colour indicated the Nash-Sutcliffe efficiency (NSE) per gauge and model while the median NSE over all 28 gauge stations of objective 1 is displayed on the right. The black horizontal lines separate i) Machine Learning models from ii) models that are calibrated at each individual streamflow gauge from iii) models that are calibrated over the entire domain calibrating all streamflow gauges simultaneously.
+    <figcaption width="50%"> <b>Figure 1</b>: The performance of the participating models in calibration and validation (A,B and C,D respectively) for each gauging station of objective 1 and 2. The colored tiles indicated the Nash-Sutcliffe efficiency (NSE) per gauge and model while the median NSE over all gauging stations is displayed to the right. The black horizontal lines separate i) Machine Learning models from ii) models that are calibrated at each individual streamflow gauge from iii) models that are calibrated over the entire domain calibrating all streamflow gauges simultaneously. The hatched tiles (validation only) mark gauging stations that have informed the calibration of the corresponding models.
     </figcaption>
     </font>
 </figure>
 
-
-### Results for Objective 2 After Calibration
-For **objective 2** ([definition](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-2-modelling-only-inflows-to-lake-erie-watershed)), the overall performance of almost all models is slightly better than for objective 1. The more complex, distributed models (VIC, VIC-GRU, WATFLOOD, MESH-SVS, GEM-Hydro) seem to consistently problems to model 5 stations. GR4J (lumped and semi-distributed) and LBRM are again calibrated at each gauge and have hence a better performance than the other models.
-
-<figure>
-    <p align="center">
-    <img src="https://github.com/julemai/GRIP-E/wiki/images/compare_models_phase_1_objective_2_lake-erie_2011-01-01_2014-12-31_calibration_NSE.png" width="90%" height="90%" />
-    </p>
-    <font size="1">
-    <figcaption width="50%"> <b>Figure 2</b>: The performance of the participating models for each gauge station of objective 2 is shown as coloured tiles. The colour indicated the Nash-Sutcliffe efficiency (NSE) per gauge and model while the median NSE over all 31 gauge stations of objective 2 is displayed on the right. The black horizontal lines separate i) Machine Learning models from ii) models that are calibrated at each individual streamflow gauge from iii) models that are calibrated over the entire domain calibrating all streamflow gauges simultaneously.
-    </figcaption>
-    </font>
-</figure>
