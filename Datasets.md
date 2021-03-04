@@ -74,7 +74,7 @@ Data are available on GitHub in Esri raster format and NetCDF on a regular lat-l
     <img src="https://github.com/julemai/GRIP-E/wiki/images/plot_arcgis-rasterdata_lake-erie_dem.png" width="50%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 4</b>: The Digital Elevation Model used in this study highlighting the Lake Erie watershed modelling domain.<br>
+    <figcaption width="50%"> <b>Figure 3</b>: The Digital Elevation Model used in this study highlighting the Lake Erie watershed modelling domain.<br>
     </figcaption>
     </font>
 </figure>
