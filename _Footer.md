@@ -8,5 +8,5 @@
    <img src="https://github.com/julemai/GRIP-E/wiki/images/logos/IMPC_logo.png" width="6%" height="6%" hspace="5"/>
    <img src="https://github.com/julemai/GRIP-E/wiki/images/logos/GWF_logo.png" width="6%" height="6%"/>
 <br>
-   &copy; 2018-2020 - GRIP-E project - juliane.mai@uwaterloo.ca
+   &copy; 2018-2021 - GRIP-E project - juliane.mai@uwaterloo.ca
 </p>
