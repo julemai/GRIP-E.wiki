@@ -167,7 +167,11 @@ Hongren Shen (Waterloo) did a rough comparison among the MODIS land cover data s
 
 ## Meteorologic forcings
 
-The dataset we use here is the regional deterministic reforecast system (RDRS) product. To this date this dataset is unpublished and we ask everybody to keep the dataset **confidential**. In case you want to share the data please contact <a href="vincent.fortin@canada.ca">Vincent Fortin</a> and <a href="nicolas.gasset@canada.ca">Nicolas Gasset</a> at ECCC.
+One key point of this study is that all participating models had to use the same forcing dataset, here the Regional Deterministic Reanalysis System version 1 (RDRS-v1).
+
+The RDRS dataset is a preliminary sample of an atmospheric reforecast and precipitation/ land-surface reanalysis dataset that has recently been developed and released by Environment and Climate Change Canada (Gasset et al. 2017, [Gasset et al. 2021](https://doi.org/10.5194/hess-2021-41)). The data had been provided to this project already before its public release. The dataset was chosen because of its high spatial and temporal resolution and the availability of all variables required to setup hydrologic and land-surface models. A full list of variables including units and vertical level can be found in the table below. The data are available on [CaSPAr](www.caspar-data.ca) (Mai et al. 2020).
+
+This dataset was obtained from short-term (6-h to 18-h lead time) meso-scale (15~km) integrations of the Global Environmental Multiscale (GEM) atmospheric model coupled to the Canadian Land Data Assimilation system (CaLDAS) and to the Canadian Precipitation Analysis (CaPA), launched every 12 hours from initial atmospheric conditions provided by the ERA-Interim reanalysis ([Gasset et al. 2021](https://doi.org/10.5194/hess-2021-41)). A technical report is available [here](https://collaboration.cmc.ec.gc.ca/science/outgoing/capa.grib/hindcast/capa_hindcast_rdrs_v1/Evaluation_CaPA_Reanalysis_North_America_2010-2014.pdf).
 
 The data have an hourly temporal resolution and a spatial resolution of about 15 km. It is available for the 5 years of 2010 to 2014. The dataset originally covers North and Central America. The domain of Lake Erie was cropped for this project. Data are available as NetCDF on a rotated lat-lon grid for the domain of latitudes between (38.91452407836914,45.38602828979492) [degrees north] and longitudes between (-85.86407470703125,-77.44696044921875) [degrees east]. The variables available in the dataset are:
 
@@ -184,14 +188,12 @@ Corrected Wind Components | UUC,VVC | U/V-component of wind<br>(along W-E/S-N di
 Wind Speed                | UVC     | Wind Modulus                                  | [kts]              | 40m 
 Wind Direction            | WDC     | Meteorol. wind direction                      | [degree]           | 40m 
 
-The full details of the product are available as a <a href="https://github.com/julemai/GRIP-E/wiki/data/doc_RDRS.pdf" download="documentation_RDRS.pdf">PDF</a>.
-
 <figure>
     <p align="center">
     <img src="https://github.com/julemai/GRIP-E/wiki/images/shapes_lake-erie_two_RDRS_variables.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 7</b>: The domain of Lake Erie is cropped from the reforecast dataset provided by ECCC- CMC (Gasset et al., 2017, in prep.). The panel (a) shows the temperature (TT 40m) and panel (b) shows the precipitation (PR0_SFC) of a randomly selected time step (2012-01-01 12:00 UTC noon).<br>
+    <figcaption width="50%"> <b>Figure 7</b>: The domain of Lake Erie is cropped from the reforecast dataset provided by ECCC-CMC ([Gasset et al. 2021](https://doi.org/10.5194/hess-2021-41)). The panel (a) shows the temperature (TT 40m) and panel (b) shows the precipitation (PR0_SFC) of a randomly selected time step (2012-01-01 12:00 UTC noon).<br>
     </figcaption>
     </font>
 </figure>
