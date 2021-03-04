@@ -22,10 +22,6 @@ Model setups depend on the modelling objective. Not every model is appropriate f
 
 The modelling domain is set as specified by the Great Lakes Aquatic Habitat Framework ([GLAHF](https://www.glahf.org/data/)). The intention of the GRIP-E project is to setup the models with as many common datasets as possible. Shared inputs and setups between the models are the digital elevation model (DEM), the soil data and the land use data. Details can be found [here](https://github.com/julemai/GRIP-E/wiki/Datasets).
 
-## Meetings
-
-There are monthly conference calls scheduled to present status updates for all models and discuss project wide strategies. The meetings take place every first Tuesday of the month 3pm (EST). The notes and presentations can be found [here](https://github.com/julemai/GRIP-E/wiki/Meetings).
-
 ## Results
 
 The results are constantly updated throughout the course of the project. We are looking at results of the individual models in different phases and objectives. The objectives determine where the model performance is evaluated. Details can be found [here](https://github.com/julemai/GRIP-E/wiki/Results).
