@@ -55,12 +55,12 @@ We used the modelling domain of Lake Erie as specified by the Great Lakes Aquati
 
 ## Digital elevation model
 
-We used the conditioned SRTM Digital Elevation Model (DEM) from <a href="https://hydrosheds.cr.usgs.gov/index.php"> HydroSHEDS</a>. 
+We used the conditioned SRTM Digital Elevation Model (DEM) from <a href="https://www.hydrosheds.org"> HydroSHEDS</a>. 
 
 ### Common dataset
 This dataset is used for all models for Phase 2 and onwards.
 
-The HydroSHEDS DEM has a 3'' resolution which corresponds to about 90 m at the equator. The data can be downloaded [here](https://hydrosheds.cr.usgs.gov/dataavail.php). A documentation can be found [here](https://hydrosheds.cr.usgs.gov/webappcontent/HydroSHEDS_TechDoc_v10.pdf). Data for the Lake Erie Basin are available on GitHub in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00041580200195, 44.99958419799805) [degrees north] and longitudes between (-85.99958038330078,-77.00041961669922) [degrees east].
+The HydroSHEDS DEM has a 3'' resolution which corresponds to about 90 m at the equator. The data can be downloaded [here](https://www.hydrosheds.org/page/availability). A documentation can be found [here](https://www.hydrosheds.org/images/inpages/HydroSHEDS_TechDoc_v1_2.pdf). Data for the Lake Erie Basin are available on GitHub in Esri raster format and NetCDF on a regular lat-lon grid for the domain of latitudes between (40.00041580200195, 44.99958419799805) [degrees north] and longitudes between (-85.99958038330078,-77.00041961669922) [degrees east].
 
 ### Individual dataset 
 
