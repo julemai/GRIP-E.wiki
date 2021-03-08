@@ -135,7 +135,7 @@ These models took the FAO Harmonized World Soil Database (<a href="http://www.fa
 
 This dataset is used for all models for Phase 2 and onwards. However, currently only HYPE is using this data.
 
-As the common dataset for groundwater table depths we used the Global patterns of groundwater table depth (30'' ≈ 1 km) distributed by GLOWASIS at Deltares as download [here](https://glowasis.deltares.nl/thredds/catalog/opendap/opendap/Equilibrium_Water_Table/catalog.html). A documentation can be found in a publication by Fan et al. (2013) [here](https://doi.org/10.1126/science.1229881). Provided information are average of observed values at well sites and simulated water table depth at 30'' and 0.25° resolution.
+As the common dataset for groundwater table depths we used the Global patterns of groundwater table depth (30'' ≈ 1 km) available for download [here](http://thredds-gfnl.usc.es/thredds/catalog/GLOBALWTDFTP/catalog.html). A documentation can be found in a publication by Fan et al. (2013) [here](https://doi.org/10.1126/science.1229881). Provided information are average of observed values at well sites and simulated water table depth at 30'' and 0.25° resolution.
 
 ## Land cover data
 
@@ -143,7 +143,7 @@ As the common dataset for groundwater table depths we used the Global patterns o
 
 This dataset is used for all models for Phase 2 and onwards.
 
-As a common landcover dataset for all models we used the NALCMS product including 19 land cover classes for North America (30m, Landsat, 2010 from Mexico and Canada, 2011 for U.S.). The data can be downloaded [here](http://www.cec.org/sites/default/files/Atlas/Files/2010nalcms30m/na_landcover_2010_30m.rar) and a documentation can be found [here](http://www.cec.org/tools-and-resources/map-files/land-cover-2010-landsat-30m).
+As a common landcover dataset for all models we used the NALCMS product including 19 land cover classes for North America (30m, Landsat, 2010 from Mexico and Canada, 2011 for U.S.). The data can be downloaded [here](http://www.cec.org/north-american-environmental-atlas/land-cover-2010-landsat-30m/) and a documentation can be found [here](http://www.cec.org/wp-content/uploads/wpallimport/files/Atlas/Files/2010nalcms30m/nalcms_2010_30m_metadata.doc).
 
 ### Individual dataset
 
