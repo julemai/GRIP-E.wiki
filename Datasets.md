@@ -203,9 +203,9 @@ Wind Direction            | WDC     | Meteorol. wind direction                  
 ### Objective 1: Modelling Every Location of Lake Erie Watershed (naturalized monitoring points)
 
 #### Lake Erie domain
-[Objective #1](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points) used only stations monitoring daily discharge of naturalized watersheds. This is in total 15 Canadian and 13 US American stations (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/lake-erie/gauge_info.csv">gauge info</a>). 
+[Objective #1](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-1-modelling-every-location-of-lake-erie-watershed-naturalized-monitoring-points) used only stations monitoring daily discharge of naturalized watersheds. This is in total 15 Canadian and 13 US American stations (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/lake-erie/calibration/gauge_info.csv">gauge info (cal)</a> and <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/lake-erie/validationtion/gauge_info.csv">gauge info (val)</a>). 
 
-The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/lake-erie/csv">csv/txt</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/lake-erie/netcdf">NetCDF</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
+The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/lake-erie/calibration/csv">csv/txt (cal)</a>/<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/lake-erie/validation/csv">csv/txt (val)</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/lake-erie/calibration/netcdf">NetCDF (cal)</a>/<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_1/lake-erie/validation/netcdf">NetCDF (val)</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
 
 <figure>
     <p align="center">
@@ -220,9 +220,9 @@ The data are available in the raw data format (<a href="https://github.com/julem
 ### Objective 2: Modelling only inflows to Lake Erie watershed
 
 #### Lake Erie domain
-[Objective #2](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-2-modelling-only-inflows-to-lake-erie-watershed) is focussing only on getting the inflows to Lake Erie correct. Therefore stations of either naturalized or managed watersheds are used. Only the most downstream gauging stations are considered here. This is 10 Canadian and 21 US American stations (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/lake-erie/gauge_info.csv">gauge info</a>).
+[Objective #2](https://github.com/julemai/GRIP-E/wiki/Objectives#objective-2-modelling-only-inflows-to-lake-erie-watershed) is focussing only on getting the inflows to Lake Erie correct. Therefore stations of either naturalized or managed watersheds are used. Only the most downstream gauging stations are considered here. This is 10 Canadian and 21 US American stations (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/lake-erie/calibration/gauge_info.csv">gauge info (cal)</a> and <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/lake-erie/validationtion/gauge_info.csv">gauge info (val)</a>).
 
-The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/lake-erie/csv">csv/txt</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/lake-erie/netcdf">NetCDF</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
+The data are available in the raw data format (<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/lake-erie/calibration/csv">csv/txt (cal)</a>/<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/lake-erie/validation/csv">csv/txt (val)</a>) and in <a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/lake-erie/calibration/netcdf">NetCDF (cal)</a>/<a href="https://github.com/julemai/GRIP-E/blob/master/data/objective_2/lake-erie/validation/netcdf">NetCDF (val)</a> format. The latter one includes a conversion of all data into [m<sup>3</sup>/s] and a merging of all data and their metadata into one single NetCDF file.
 
 <figure>
     <p align="center">
